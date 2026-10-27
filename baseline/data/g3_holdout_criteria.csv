@@ -1,0 +1,8 @@
+criterion,estimate,ci_lo,ci_hi,threshold,verdict
+C1 cross-direct (beta=0.20),-0.2575,-0.2748,-0.2401,diff<=-0.05 & hi<0,PASS
+C2 cross-direct @ lam_trust=0,-0.0014,-0.0058,0.0030,|diff|<=0.02,PASS
+C3 backfire(b0.05)-backfire(b0.20),0.2250,0.0355,0.3750,diff>=0.10,PASS
+"C4 hub-random (cross, beta=0.20)",-0.1631,-0.1749,-0.1513,diff<=-0.02 & hi<0,PASS
+"C5 lead_time (progressive, none)",66.5263,51.8462,81.2064,lo>0 & censored<=0.20,PASS
+C6a preheat tau60 vs tau30,-0.1670,-0.1811,-0.1529,<=-0.05,PASS
+C6b preheat tau90 vs tau60,0.0052,0.0035,0.0070,>=-0.02 (saturated),PASS
