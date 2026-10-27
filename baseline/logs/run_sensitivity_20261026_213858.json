@@ -1,0 +1,72 @@
+{
+ "tag": "sensitivity",
+ "env": {
+  "model_version": "g3-baseline-v1.0.0",
+  "python": "3.13.15",
+  "numpy": "2.3.4",
+  "matplotlib": "3.10.7",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "machine": "AMD64",
+  "timestamp_utc": "2026-10-26T13:38:58+00:00"
+ },
+ "source_hash": "3ccd565f37c5fae9",
+ "w_gov": [
+  0.2,
+  0.35,
+  0.7,
+  1.0
+ ],
+ "lam_trust": [
+  0.0,
+  0.45,
+  0.75
+ ],
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "n_runs": 240,
+ "params": {
+  "N": 500,
+  "network": "ba",
+  "ba_m": 3,
+  "homophily": 0.85,
+  "rho": 0.6,
+  "kappa": 0.8,
+  "eps": 0.35,
+  "beta_adv": 0.15,
+  "theta": 0.25,
+  "alpha": 0.08,
+  "reactance": 0.12,
+  "steps": 150,
+  "w_src": 1.5,
+  "w_gov": 0.35,
+  "adv_dims": [
+   0
+  ],
+  "lam_trust": 0.75,
+  "lam_social": 0.5,
+  "tau_ext": 0.6,
+  "delta_backfire": 0.01,
+  "tau_alert": 0.55,
+  "tau_event": 0.8,
+  "init": "bimodal",
+  "init_mu": 0.45,
+  "init_sigma": 0.22,
+  "init_noise_dim1": 0.1,
+  "adv_start": 0,
+  "adv_ramp": 0,
+  "gov_stop": -1,
+  "tau_joint": 0.848528137423857,
+  "model_version": "g3-baseline-v1.0.0"
+ },
+ "out_csv": "g3_sensitivity_runs.csv"
+}
