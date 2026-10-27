@@ -1,0 +1,12 @@
+# personal folders
+.datef/1-background_sum
+.datef/2-proof & baseline
+
+# baseline
+baseline/.pytest_cache
+baseline/.venv
+
+
+# stage0
+stage0/reports/tables
+
