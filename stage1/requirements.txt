@@ -1,0 +1,8 @@
+# 阶段 1 运行依赖（Python 3.13；与 baseline 保持一致，不引入 scipy/pandas）
+#
+# 首选（可复现，含传递依赖）：  uv sync
+# 退路（不装 uv 时）：           python -m venv .venv
+#                              .venv/Scripts/python -m pip install -r requirements.txt
+numpy==2.3.4
+matplotlib==3.10.7
+pytest==8.4.2

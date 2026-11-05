@@ -1,0 +1,16 @@
+# 只用于声明运行依赖，**不打包**本目录（stage1 是实验脚本，不是可发布的库）。
+# 用法：uv sync            -> 建/更新 .venv 并生成 uv.lock（可复现）
+#       uv run run_stage1.py design
+[project]
+name = "odin-g3-stage1"
+version = "1.0.0"
+description = "G3 阶段 1：跨维桥接的机制与边界（仿真、推断、报告）"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy==2.3.4",
+    "matplotlib==3.10.7",
+    "pytest==8.4.2",
+]
+
+[tool.uv]
+package = false

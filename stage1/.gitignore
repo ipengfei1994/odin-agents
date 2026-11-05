@@ -1,0 +1,16 @@
+# 运行产物（可重建，不进版本库）
+data/
+logs/
+reports/
+configs/*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# 编辑器
+.vscode/
+.idea/
