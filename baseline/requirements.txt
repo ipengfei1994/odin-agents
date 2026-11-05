@@ -1,5 +1,0 @@
-# baseline v1 运行时依赖（Python 3.13）
-# 安装：uv venv .venv && uv pip install -r requirements.txt
-numpy==2.3.4
-matplotlib==3.10.7
-pytest==8.4.2

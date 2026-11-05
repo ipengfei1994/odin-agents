@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 测试
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 实验产物（大文件不入库）
+results/
+data/
+*.npz
+*.parquet
+
+# 本地配置与密钥
+.env
+*.local.*
+
+# 工具
+.ruff_cache/
+
+# 验证/截图产物（本地无头截图，不入库）
+previews/
+
+# 误生成的 Windows 保留名杂项文件（nul 设备名无法被安全删除钩子处理），忽略之
+nul
+
+# 代理工作区（会话记忆与临时读取产物，不入版本控制）
+.workbuddy/
+
+# 参考文档《ODIN 仿真平台技术选型与实施架构》：含内部架构信息，
+# 是否随公开仓库发布待确认，故本地保留在 docs/reference/ 但不入版本控制。
+docs/reference/
+
+# 外部项目（odin-agents）的资料与本项目的阶段性工作稿：
+# 含 odin-agents 的模型公式、参数、研究结论与本机路径，不属于 ODIN-Sim，
+# 本地保留在 docs/internal/ 供开发参考，但不入版本控制。
+docs/internal/

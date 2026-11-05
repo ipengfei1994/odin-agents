@@ -1,0 +1,22 @@
+{
+  "name": "society-rule-baselines",
+  "model": "society-v1",
+  "base": {
+    "mode": "none",
+    "placement": "layered",
+    "beta_gov": 0.0,
+    "tau": 0,
+    "scenario": "centered",
+    "param_overrides": {
+      "experiment.steps": 20,
+      "dynamics.noise": 0.01
+    }
+  },
+  "axes": {
+    "mode": ["degroot", "hk", "extended"],
+    "placement": ["layered", "ba", "sbm"]
+  },
+  "seeds": [1, 2, 3],
+  "store_trajectory": true,
+  "on_error": "abort"
+}

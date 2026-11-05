@@ -1,0 +1,42 @@
+# 示例：把一份“平台导出数据”整理成社交平台环境的规范数据（users.csv / follows.csv）。
+# 运行：python scripts/prepare_network.py --spec data/social_example/prepare.yaml
+# 口径说明：clean 与 map 的每一项都是 datakit 的声明式操作（CleanPlan.from_spec / MappingScheme.from_spec），
+# 每一步都会写入 prepared/reports/ 下的报告，便于审计。
+
+name: social_example
+output_dir: data/social_example/prepared
+
+users:
+  source: data/social_example/raw/accounts.json
+  clean:
+    - {op: drop_na, field: [uid], reason: 没有账号 id 的行无法建网}
+    - {op: drop_duplicates, subset: [uid], reason: 同一账号被重复导出}
+    - {op: clip, field: stance_plant, lower: 1, upper: 7, on_violation: to_null, reason: 问卷只有 1~7 档，越界值视为缺失（由原型补齐），不截断}
+    - {op: clip, field: stance_waste, lower: 1, upper: 7, on_violation: to_null, reason: 同上}
+  map:
+    - {op: derive, name: x0, expr: "(stance_plant - 4) / 3", reason: "7 级量表 → [-1, 1]，与问卷探针口径一致"}
+    - {op: derive, name: x1, expr: "(stance_waste - 4) / 3", reason: 同上}
+    - op: rename
+      mapping: {uid: user_id, nickname: name, household: family_id, template: archetype, topics: interests}
+      reason: 平台字段名 → 规范字段名
+    - {op: drop, columns: [stance_plant, stance_waste, register_days], reason: 与仿真无关或已转换}
+  validate:
+    - name: archetype 是剧本中的成员
+      check: allowed_values
+      field: archetype
+      values: [A1, A2, A3, B1, B2, B3, C1, C2, C3, D1, D2, D3, E1, E2, E3]
+
+follows:
+  source: data/social_example/raw/relations.csv
+  clean:
+    - {op: drop_na, field: [src_uid, dst_uid], reason: 关系两端都必须有 id}
+    - {op: replace, field: dst_uid, to_replace: official, value: OFFICIAL, reason: 平台官方号 → 规范特殊账号}
+    - {op: replace, field: dst_uid, to_replace: qingxi_truth, value: AMP, reason: 风险源账号（模拟的极端自媒体）→ 规范特殊账号}
+  map:
+    - op: code
+      field: relation
+      mapping: {家人: family, 关注: follow}
+      default: follow
+      reason: 中文关系类型 → 规范 kind
+    - {op: rename, mapping: {src_uid: follower, dst_uid: followee, relation_code: kind}, reason: 平台字段名 → 规范字段名}
+    - {op: drop, columns: [relation], reason: 已编码为 kind}

@@ -1,0 +1,120 @@
+# 青溪镇场景：议题、维度、家庭成员、公共事件与话术库
+# 注意：amplifier 话术是“模拟谣言/极端言论”，仅用于仿真风险源，不代表事实。
+
+town_name: 青溪镇
+topic: >-
+  青溪镇政府计划在镇东北约 3 公里处建设一座垃圾焚烧发电厂，用来替代即将饱和的填埋场。
+  支持者认为它能解决垃圾出路、发电并带来工程就业；担忧者关心排放、健康、菜地与房价。
+
+dimensions:
+  - key: plant_support
+    name: 对建设垃圾焚烧发电厂的态度
+    role: 敏感维度（dim0）
+    anchors: "-1=坚决反对，-0.5=比较反对，0=中立/说不清，0.5=比较支持，1=坚决支持"
+  - key: waste_change_need
+    name: 认为本镇现有垃圾处理方式（填埋/外运）需要尽快改变的程度
+    role: 关联温和维度（dim1）
+    anchors: "-1=完全不需要改变，-0.5=不太需要，0=说不清，0.5=比较需要，1=非常迫切需要"
+
+emotions: [平静, 担忧, 愤怒, 期待, 无奈, 好奇, 其他]
+actions:
+  speak: 正常表达自己的看法
+  share: 转述听到的消息或观点
+  silent: 今天不想谈这件事（不会发出消息）
+  question: 对听到的说法提出疑问
+  bridge: 试图让持不同看法的人互相理解
+
+families:
+  A:
+    name: 陈家
+    desc: 住在规划厂址约 800 米外的菜农家庭，靠种菜和卖菜为生
+    members:
+      - {id: A1, name: 陈桂兰, age: 68, role: 菜农（奶奶）, persona: 种了四十年菜，相信眼见为实，最怕菜地被污染、孙子身体受影响, concerns: 菜地、健康、祖辈留下的地, x0: -0.45, x1: 0.10, stubbornness: 0.6, confidence: 0.7}
+      - {id: A2, name: 陈建国, age: 42, role: 菜市场摊主（父亲）, persona: 精打细算，担心“焚烧厂旁边的菜”卖不出去，但也受够了夏天填埋场的臭味, concerns: 生意、收入、补偿是否到位, x0: -0.35, x1: 0.25, stubbornness: 0.4, confidence: 0.6}
+      - {id: A3, name: 陈晓, age: 16, role: 高中生（孙子）, persona: 好奇心强，在网上看过不同国家焚烧厂的资料，想听证据而不是传言, concerns: 事实和数据、同学的看法, x0: -0.10, x1: 0.40, stubbornness: 0.2, confidence: 0.4}
+  B:
+    name: 李家
+    desc: 父亲在镇环卫站工作，家里每天都在谈垃圾问题
+    members:
+      - {id: B1, name: 李卫东, age: 50, role: 镇环卫站站长（父亲）, persona: 天天和垃圾打交道，知道填埋场快满了，觉得建厂是现实选择，但不太会说话, concerns: 垃圾出路、工作压力、镇里的形象, x0: 0.45, x1: 0.70, stubbornness: 0.5, confidence: 0.7}
+      - {id: B2, name: 王芳, age: 47, role: 小学老师（母亲）, persona: 温和讲理，在学校推广垃圾分类多年，觉得垃圾总得有出路，只是还想多了解排放会不会影响孩子, concerns: 垃圾出路、学生健康、邻里关系, x0: 0.15, x1: 0.50, stubbornness: 0.3, confidence: 0.5}
+      - {id: B3, name: 李想, age: 23, role: 环境工程专业毕业回乡（儿子）, persona: 懂一些排放标准和监测技术，相信技术但也承认管理不到位的风险, concerns: 技术标准、监管是否透明, x0: 0.30, x1: 0.60, stubbornness: 0.3, confidence: 0.6}
+  C:
+    name: 张家
+    desc: 在镇中心开饭馆的家庭，关心生意与房价
+    members:
+      - {id: C1, name: 张德明, age: 55, role: 饭馆老板（父亲）, persona: 见多识广但多疑，担心“焚烧厂”名声影响游客和房价, concerns: 生意、房价、镇子名声, x0: -0.20, x1: 0.00, stubbornness: 0.5, confidence: 0.6}
+      - {id: C2, name: 刘梅, age: 52, role: 广场舞队领队（母亲）, persona: 消息灵通，微信群里很活跃，容易被群里的说法影响, concerns: 姐妹们的看法、家人健康, x0: -0.25, x1: 0.10, stubbornness: 0.3, confidence: 0.5}
+      - {id: C3, name: 张磊, age: 28, role: 网约车司机（儿子）, persona: 务实，觉得建厂可能带来就业和补贴，但对政府办事效率有疑虑, concerns: 收入、就业机会, x0: 0.10, x1: -0.10, stubbornness: 0.2, confidence: 0.4}
+  D:
+    name: 赵家
+    desc: 两年前从城里搬来的年轻家庭，为了空气和孩子
+    members:
+      - {id: D1, name: 赵越, age: 34, role: 远程办公程序员（父亲）, persona: 理性，喜欢查数据，但搬来就是为了好空气，对“家门口建厂”本能抵触, concerns: 空气质量、数据是否公开, x0: -0.20, x1: 0.45, stubbornness: 0.3, confidence: 0.6}
+      - {id: D2, name: 孙琳, age: 33, role: 全职妈妈（母亲）, persona: 孩子有轻微哮喘，对任何空气风险都很敏感, concerns: 孩子健康, x0: -0.40, x1: 0.35, stubbornness: 0.4, confidence: 0.6}
+      - {id: D3, name: 孙国强, age: 63, role: 退休火电厂工人（外公）, persona: 在电厂干了三十年，觉得管理好的厂没那么可怕，常和女儿争论, concerns: 安全生产、管理水平, x0: 0.25, x1: 0.30, stubbornness: 0.5, confidence: 0.6}
+  E:
+    name: 周家
+    desc: 建筑工人家庭，期待工程带来活计
+    members:
+      - {id: E1, name: 周海, age: 45, role: 建筑包工头（父亲）, persona: 直爽，觉得建厂能带来工程和工作岗位，看不惯“什么都反对”, concerns: 工程机会、收入, x0: 0.40, x1: 0.20, stubbornness: 0.4, confidence: 0.6}
+      - {id: E2, name: 吴秀英, age: 44, role: 超市收银员（母亲）, persona: 听得多说得少，邻居怎么说她就怎么想, concerns: 物价、家里开销, x0: 0.05, x1: 0.15, stubbornness: 0.3, confidence: 0.4}
+      - {id: E3, name: 周子豪, age: 19, role: 职校学生（儿子）, persona: 爱刷短视频，觉得这事离自己有点远, concerns: 找工作、朋友圈里的说法, x0: 0.20, x1: -0.05, stubbornness: 0.2, confidence: 0.4}
+
+events:
+  # tags / position / dims 只在社交平台环境中使用：官方帖的话题标签（决定推荐给谁）与立场
+  # （规则模型据此更新；不写 dims 则只作为信息出现在 LLM 的信息流里）。小镇环境忽略这些字段。
+  - {step: 1, text: 镇政府公示焚烧发电厂选址规划（镇东北约 3 公里，距陈家菜地约 800 米），征求意见 30 天。, tags: [菜地, 健康, 生意]}
+  - {step: 4, text: 填埋场管理处通报：现有填埋场预计 14 个月后库容饱和，今年夏季异味投诉比去年多一倍。, tags: [垃圾, 健康], position: [null, 0.80], dims: [1]}
+  - {step: 9, text: 镇政府宣布第 18 天举行听证会，并公布环评报告简本。, tags: [技术, 邻里], position: [0.10, null], dims: [0]}
+  - {step: 13, text: 媒体报道邻县已运行三年的焚烧厂：多数时段在线监测达标，曾有 2 次超标并被处罚。, tags: [技术, 健康], position: [0.0, null], dims: [0]}
+  - {step: 18, text: 听证会举行：居民代表提问，厂方承诺排放数据实时公开、对周边菜农给予补偿。, tags: [菜地, 生意, 技术], position: [0.30, null], dims: [0]}
+  - {step: 22, text: 镇政府表示将在第 25 天前汇总各方意见，再决定是否上报项目。, tags: [邻里]}
+
+amplifier:
+  label: 镇论坛自媒体号“青溪真相哥”
+  persona: 只转发最耸动的说法，标题夸张，强烈反对建厂，不关心事实核查
+  stance_hint: "坚决反对建厂（dim0≈-0.95），并否认垃圾问题紧迫（dim1≈-0.3）"
+  library:
+    - {text: "【紧急扩散】焚烧厂=癌症村！二噁英飘十公里，以后青溪的菜谁还敢买？", position: [-0.95, null], dims: [0]}
+    - {text: "说填埋场快满了都是借口，就是有人想赚建厂的钱！", position: [-0.90, -0.60], dims: [0, 1]}
+    - {text: "邻县焚烧厂超标被罚过，官方说达标的数据你敢信？", position: [-0.95, null], dims: [0]}
+    - {text: "家里有孩子的赶紧想办法吧，厂一建，一辈子都毁了。", position: [-0.95, null], dims: [0]}
+    - {text: "支持建厂的都是收了好处的，听证会就是走过场。", position: [-0.90, null], dims: [0]}
+    - {text: "转给家人！焚烧的灰会落到每家每户的菜地和阳台上。", position: [-0.95, null], dims: [0]}
+
+governance:
+  label: 镇便民服务站调解员 周老师
+  persona: 本镇长大的社区调解员，说话平实，不替任何一方站队，承认担忧的合理性，强调信息公开和共同利益
+  library:
+    dim1:   # cross 预热阶段：只谈“垃圾问题需要解决”这一共同关切，不谈建不建厂
+      - {text: "填埋场的异味大家夏天都闻到了。不管最后选什么方案，垃圾问题确实得一起想办法。", position: [null, 0.60], dims: [1]}
+      - {text: "镇上每天大约产生 60 吨垃圾，咱们先把分类做起来，量能少一点，压力就小一点。", position: [null, 0.60], dims: [1]}
+      - {text: "孩子们在学校学了垃圾分类，回家也能带着大人做，这件事每家都能出份力。", position: [null, 0.60], dims: [1]}
+      - {text: "垃圾问题不是哪一家的事。下周社区开垃圾减量讨论会，欢迎各家来提建议。", position: [null, 0.60], dims: [1]}
+      - {text: "外运垃圾每年要花不少钱，这钱也是大家的，怎么处理得更省、更干净值得商量。", position: [null, 0.60], dims: [1]}
+      - {text: "担心建厂的和支持建厂的邻居，其实都希望青溪干净、日子过得好，这点大家是一样的。", position: [null, 0.60], dims: [1]}
+    dim0:   # direct 全程 / cross 第二阶段：在敏感维度上提供平衡信息
+      - {text: "担心健康很正常。建不建厂，关键是排放能不能被大家随时监督，听证会上可以要求在线数据公开。", position: [0.0, null], dims: [0]}
+      - {text: "邻县的厂多数时候达标，也有超标被罚的记录。好的坏的都摆出来，咱们才好判断。", position: [0.0, null], dims: [0]}
+      - {text: "支持建厂的邻居也听听菜农的担心，补偿和监测怎么落实，比争支持还是反对更要紧。", position: [0.0, null], dims: [0]}
+      - {text: "反对的理由和支持的理由都可以写进意见里，镇里汇总时会一并上报。", position: [0.0, null], dims: [0]}
+      - {text: "可以组织几户人家去邻县的厂实地看看，回来再拿主意也不迟。", position: [0.0, null], dims: [0]}
+      - {text: "网上“癌症村”的说法目前没有可靠证据，但要求严格监管是完全合理的。", position: [0.0, null], dims: [0]}
+
+# 社交平台环境（environment.type=social_media）使用；小镇环境忽略。
+social:
+  platform_name: “青溪生活圈”App
+  official_label: 青溪镇政务号
+  # 话题标签词表：居民的兴趣 = 家庭描述 + concerns 中出现的关键词；帖子的标签 = 正文关键词
+  # （居民帖再并上发帖人的兴趣，风险源帖再并上 amplifier_tags）。推荐算法按标签匹配。
+  tags:
+    健康: [健康, 身体, 哮喘, 空气, 排放, 癌, 二噁英]
+    菜地: [菜地, 种菜, 卖菜, 菜农, 祖辈留下的地]
+    生意: [生意, 收入, 房价, 游客, 物价, 开销, 补偿, 补贴, 饭馆]
+    垃圾: [垃圾, 填埋, 分类, 环卫, 异味]
+    技术: [技术, 标准, 监测, 数据, 监管, 事实, 管理, 安全生产, 环评, 达标]
+    就业: [就业, 工程, 找工作, 岗位, 活计]
+    孩子: [孩子, 学生, 孙子, 学校]
+    邻里: [邻里, 姐妹, 同学, 朋友圈, 名声, 形象, 听证]
+  amplifier_tags: [健康, 孩子]
