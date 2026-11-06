@@ -1,0 +1,2 @@
+2026-11-07T01:34:33+08:00 kind=output_record file=opinion_change.csv rows=21000 days=21
+2026-11-07T01:34:33+08:00 kind=output_record file=dialogue.csv rows=108746 kind_detail=comment

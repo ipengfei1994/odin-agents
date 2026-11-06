@@ -1,0 +1,5 @@
+2026-11-07T01:31:19+08:00 kind=input_table file=person_model.csv rows=1000 empty_init_stance=1000
+2026-11-07T01:31:19+08:00 kind=input_table file=events.csv rows=600 sequels=190 secondary=400
+2026-11-07T01:31:19+08:00 kind=input_table file=person_topic_pref.csv rows=1000
+2026-11-07T01:31:19+08:00 kind=validity V_Pi=exempt V_bias=measured V_zero=not_done bias_close=1
+2026-11-07T01:31:19+08:00 kind=input_analysis file=input/分析.txt bytes=1069
