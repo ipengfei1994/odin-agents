@@ -23,8 +23,7 @@
 from __future__ import annotations
 
 import json
-import shutil
-from dataclasses import dataclass, field, replace
+from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Mapping, Sequence
 
@@ -84,16 +83,10 @@ class SweepResult:
         return not self.aborted and self.failed == 0
 
 
-def _applies(metric: Any, model_name: str | None) -> bool:
-    scope = getattr(metric, "applies_to", None)
-    return model_name is None or scope is None or model_name in scope
-
-
 def resolve_metrics(
     names: Sequence[str] | None,
     *,
     control_enabled: bool = False,
-    model_name: str | None = None,
 ) -> tuple[list[Any], list[dict[str, str]]]:
     """解析指标名。
 
@@ -101,28 +94,17 @@ def resolve_metrics(
 
     ``control_enabled`` 为 False 时，需要配对对照的指标一律跳过——此时平台
     无从知道对照是什么，跳过并记录原因优于给出无定义的数字。
-
-    指标可声明 ``applies_to``（模型名元组），表示其口径只对这些模型的轨迹有定义
-    （如取值域、所需 params）。``"all"`` 只展开适用于 ``model_name`` 的指标；
-    显式点名但不适用的指标跳过并记录原因。
     """
     if names is None:
         return [], []
 
     if len(names) == 1 and names[0] == "all":
-        names = [n for n in METRICS.names() if _applies(METRICS.get(n), model_name)]
+        names = METRICS.names()
 
     metrics = []
     skipped: list[dict[str, str]] = []
     for name in names:
         metric = METRICS.get(name)
-        if not _applies(metric, model_name):
-            skipped.append({
-                "name": name,
-                "reason": f"该指标只适用于 {tuple(metric.applies_to)}，"
-                          f"不适用于模型 {model_name}",
-            })
-            continue
         if getattr(metric, "requires_control", False) and not control_enabled:
             skipped.append({
                 "name": name,
@@ -177,25 +159,13 @@ def _execute(
     *,
     store_trajectory: bool,
     control_traj: Any = None,
-    run_dir: Path | None = None,
 ) -> tuple[dict[str, Any], list[dict[str, str]], list[str]]:
     """执行一次运行并计算指标。异常向上抛出，由调用方决定如何处理。"""
-    request = run.to_request()
-    artifacts: list[str] = []
-    caps = getattr(model, "capabilities", None)
-    if run_dir is not None and getattr(caps, "writes_artifacts", False):
-        art_dir = layout.artifacts_path(run_dir)
-        # 上次失败留下的半截日志不能混进本次产物
-        if art_dir.exists():
-            shutil.rmtree(art_dir)
-        art_dir.mkdir(parents=True)
-        request = replace(request, artifact_dir=str(art_dir))
-        artifacts.append(layout.ARTIFACTS_DIRNAME + "/")
-
-    record = run_once(model, request)
+    record = run_once(model, run.to_request())
     output = record.output
     plain_metrics, paired_metrics = _split_metrics(metrics)
 
+    artifacts: list[str] = []
     if store_trajectory:
         artifacts.append(layout.TRAJECTORY_FILENAME)
 
@@ -316,9 +286,7 @@ def run_sweep(
         model = DYNAMICS.get(spec.model)
 
     metric_objs, skipped_metrics = resolve_metrics(
-        metrics,
-        control_enabled=spec.control is not None,
-        model_name=getattr(model, "name", spec.model),
+        metrics, control_enabled=spec.control is not None
     )
     env = snapshot(packages=packages, extra={"odin_sim_version": __version__})
 
@@ -365,7 +333,6 @@ def run_sweep(
                 control_traj=_resolve_control_traj(
                     run, root, traj_cache, needed_control_ids
                 ),
-                run_dir=rd,
             )
         except Exception as exc:
             result.failed += 1

@@ -1,0 +1,36 @@
+[project]
+name = "odin-foundation"
+version = "0.1.0"
+description = "ODIN 通用数据与工具底座：稳定数据契约、校验、I/O、存储、随机性与实验元数据"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+# 核心依赖刻意保持为空：Foundation 必须能在只有 Python 基础库的环境中独立安装、
+# 独立使用，不得携带仿真引擎、扩展包、LLM Provider 或课题专用依赖。
+dependencies = []
+
+[project.optional-dependencies]
+# 可选格式支持：缺失时 io 层会抛出明确的 MissingDependencyError，而不是静默降级。
+parquet = ["pyarrow>=16,<23"]
+jsonschema = ["jsonschema>=4.20,<5"]
+dev = ["ruff>=0.8,<1.0"]
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/odin_foundation"]
+
+# 根目录 schemas/ 供非 Python 工具读取；同时随 wheel 分发，供 jsonschema 桥接使用。
+[tool.hatch.build.targets.wheel.force-include]
+"schemas" = "odin_foundation/_schema_files"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+# FIELD_DECODERS 是按类只读的解码器注册表（无注解的类属性，不是 dataclass 字段），
+# 按约定不被修改，故不强制 ClassVar 标注。
+ignore = ["RUF012"]

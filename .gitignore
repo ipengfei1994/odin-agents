@@ -1,7 +1,115 @@
+# 入库范围：能让他人复现实验的源码、配置、安装脚本和说明。
+# 不入库：虚拟环境、原始采集、含身份或正文的结构化结果、完整运行轨迹、本机路径和密钥。
+
+# --- Python ---
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+pip-wheel-metadata/
 .venv/
+venv/
+env/
 .pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.ipynb_checkpoints/
+.python-version
+
+# --- 采集、构造结果和运行产物 ---
+# 纯虚拟输入由 build-data 重新生成。真实快照含用户正文，结构化结果含聚合行为，两者都留在本机。
+data/*
+!data/README.md
+output/*
+!output/README.md
+
+# 压缩包、页面快照和本地库。即使用别的目录名存放，也不要提交。
+*.zip
+*.7z
+*.sqlite
+*.sqlite3
+*.db
+
+# 大型中间格式。
+*.npz
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+
+# --- 引擎本地残留 ---
+# odin-sim 源码要入库。不要单独忽略整个 odin-sim，否则其下新增源码会被整目录排除。
+odin-sim/.venv/
+odin-sim/results/
+odin-sim/previews/
+
+# --- 复现实验不需要的本地工具与设计稿 ---
+/docs/
+/analysis/
+/review/
+/others/
+skills-lock.json
+
+# MCP Data Science 是按说明克隆的上游仓库。
+analysis/tools/mcp/mcp-data-science/
+
+# 审查脚本生成的报告
+review/reports/
+
+# --- 本机、密钥与编辑器 ---
+.env
+.env.*
+!.env.example
+*.pem
+credentials.json
+secrets.json
+*.local.json
+
+.agents/
+.claude/
+.cursor/
+
+.vscode/*
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Node（安装 Skills 时 npx 可能留下）
+node_modules/
+npm-debug.log*
+.npm/
+
+# 日志与临时文件
+*.log
+*.tmp
+*.bak
+~$*
+
+# 旧试点路径
 pilot/runs*/
 pilot/analysis/
 pilot/data/*/prepared/
+
+
+analysis
+.vscode

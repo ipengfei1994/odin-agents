@@ -1,0 +1,40 @@
+[project]
+name = "odin-expand"
+version = "0.1.0"
+description = "ODIN 外挂扩展：可挂载的多维意见动力学、Feed、Agent、预警、治理插件与 ODIN-Sim 适配层"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+license = { text = "MIT" }
+dependencies = [
+    # 架构 v0.2：Expand 通过包依赖使用 Foundation，绝不复制其 Schema / I/O 代码。
+    "odin-foundation>=0.1.0,<0.2.0",
+    # RunOutput.traj / Network.src 等是 ndarray，与 odin-sim 的协议一致。
+    "numpy>=2.0,<3.0",
+]
+
+[project.optional-dependencies]
+# 同一虚拟环境里已装有本地 odin-sim 时无需再装；此 extra 用于表达公开 API 依赖。
+sim = ["odin-sim>=0.1.0,<0.2.0"]
+dev = ["ruff>=0.8,<1.0"]
+
+[project.scripts]
+odin-expand = "odin_expand.runners.cli:main"
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/odin_expand"]
+
+# configs/ 在仓库根目录供研究/CLI 直接编辑，同时随 wheel 分发以便安装后可用。
+[tool.hatch.build.targets.wheel.force-include]
+"configs" = "odin_expand/_configs"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+# FIELD_DECODERS / 注册表常量是只读类属性表，按约定不被修改。
+ignore = ["RUF012"]

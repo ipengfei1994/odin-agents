@@ -37,29 +37,6 @@ def _cmd_info(args: argparse.Namespace) -> int:
     return 0
 
 
-def _cmd_models(args: argparse.Namespace) -> int:
-    from .model import DYNAMICS, METRICS, builtin_registration_error, extension_errors
-
-    models = {}
-    for name in DYNAMICS.names():
-        caps = getattr(DYNAMICS.get(name), "capabilities", None)
-        models[name] = dict(vars(caps)) if caps is not None else {}
-    metrics = {}
-    for name in METRICS.names():
-        metric = METRICS.get(name)
-        scope = getattr(metric, "applies_to", None)
-        metrics[name] = {
-            "requires_control": bool(getattr(metric, "requires_control", False)),
-            "applies_to": list(scope) if scope is not None else None,
-        }
-    errors = dict(extension_errors())
-    if builtin_registration_error():
-        errors["g3"] = builtin_registration_error()
-    print(json.dumps({"models": models, "metrics": metrics, "unavailable": errors},
-                     ensure_ascii=False, indent=2))
-    return 0
-
-
 def _cmd_verify_baseline(args: argparse.Namespace) -> int:
     try:
         kernel = load_kernel(args.baseline_root)
@@ -272,7 +249,6 @@ def build_parser() -> argparse.ArgumentParser:
     sub = parser.add_subparsers(dest="command", required=True)
 
     sub.add_parser("info", help="输出运行环境与代码版本快照")
-    sub.add_parser("models", help="列出已注册的模型与指标，以及不可用模型/插件的原因")
 
     v = sub.add_parser("verify-baseline", help="对 G3 baseline 数据集做轨迹指纹回归")
     v.add_argument("--baseline-root", default=None,
@@ -460,8 +436,6 @@ def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
     if args.command == "info":
         return _cmd_info(args)
-    if args.command == "models":
-        return _cmd_models(args)
     if args.command == "verify-baseline":
         return _cmd_verify_baseline(args)
     if args.command == "verify-metrics":

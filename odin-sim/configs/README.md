@@ -21,13 +21,3 @@ uv run python -m odin_sim.cli sweep --config configs/sweep_example.json \
 ```
 
 字段口径与限制见 `docs/experiments.md`。
-
-## 规则社会（`society/`）
-
-`society/default.json` 是 `society-v1` 的默认配置。`society/rule_baselines.json` 在
-DeGroot、HK、扩展耦合和几种网络上做小规模对照。字段与命令见
-[`../docs/society.md`](../docs/society.md)。
-
-```bash
-python -m odin_sim.cli sweep --config configs/society/rule_baselines.json --out results/society_rule --metrics all
-```

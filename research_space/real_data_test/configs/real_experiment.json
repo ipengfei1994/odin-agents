@@ -1,0 +1,301 @@
+{
+  "config_version": "odin_experiment.config.v1",
+  "experiment_id": "odin-real-data-experiment-v1",
+  "design_reference": [
+    "ODIN_完整仿真实验设计与阶段实施路线图_v0.2.md",
+    "ODIN_完整仿真实验设计与阶段实施路线图_v0.3_含纯虚拟实验线.md 第一部分"
+  ],
+  "track": "H_empirically_anchored",
+  "track_by_line": {
+    "R": "R_empirical_data_driven",
+    "H": "H_empirically_anchored"
+  },
+  "active_line": "H",
+  "data_root": "data/heihe_structure_data",
+  "output_root": "output/real_data_output",
+  "analysis_root": "analysis/real",
+  "master_seed": 20261112,
+  "seeds": [101, 102, 103],
+  "n_rounds": 60,
+  "n_agents": 200,
+  "n_dims": 3,
+  "opinion_space_id": "heihe-candidate-space",
+  "opinion_dimensions": [
+    {
+      "dim_id": "d01_balance",
+      "name": "游戏平衡性改动",
+      "negative_anchor": "强烈反对该改动",
+      "positive_anchor": "强烈支持该改动",
+      "weight": 1.0
+    },
+    {
+      "dim_id": "d02_economy",
+      "name": "资源与经济系统",
+      "negative_anchor": "认为经济系统不合理",
+      "positive_anchor": "认为经济系统合理",
+      "weight": 1.0
+    },
+    {
+      "dim_id": "d03_difficulty",
+      "name": "难度曲线",
+      "negative_anchor": "认为难度过高",
+      "positive_anchor": "认为难度适中",
+      "weight": 1.0
+    }
+  ],
+  "gates": {
+    "require_G1_data_admission": true,
+    "require_G2_projection_validity_for_R": true,
+    "require_output_integrity": true,
+    "H_line_allowed_without_G2": true,
+    "H_line_label": "empirically_anchored_synthetic; opinion and content are design_scenario, not empirical"
+  },
+  "anchored_opinion_initialization": {
+    "distribution": "S1_unimodal",
+    "mu_design": 0.0,
+    "sigma_design": 0.35,
+    "source_type": "design_scenario",
+    "calibration_status": "behavior_calibrated_opinion_synthetic",
+    "note": "行为参数来自真实聚合分布；意见初值与内容均为声明的虚拟设定，绝不冒充真实立场"
+  },
+  "conditions": [
+    {
+      "condition_id": "E2_A0_F0_G0_baseline",
+      "series": "E2",
+      "scenario_id": "R_topic_779045",
+      "agent_backend": "A0_rule",
+      "feed_policy": "F0_chronological",
+      "warning_policy": "W_off",
+      "governance_policy": "G0_none"
+    },
+    {
+      "condition_id": "E2_A1_F0_G0_llm_behavior",
+      "series": "E2",
+      "scenario_id": "R_topic_779045",
+      "agent_backend": "A1_llm_behavior",
+      "feed_policy": "F0_chronological",
+      "warning_policy": "W_off",
+      "governance_policy": "G0_none"
+    },
+    {
+      "condition_id": "E3_F1_popularity",
+      "series": "E3",
+      "scenario_id": "R_topic_779045",
+      "feed_policy": "F1_popularity",
+      "warning_policy": "W_off",
+      "governance_policy": "G0_none"
+    },
+    {
+      "condition_id": "E3_F2_personalized",
+      "series": "E3",
+      "scenario_id": "R_topic_779045",
+      "feed_policy": "F2_personalized",
+      "warning_policy": "W_off",
+      "governance_policy": "G0_none"
+    },
+    {
+      "condition_id": "E3_F3_diversity",
+      "series": "E3",
+      "scenario_id": "R_topic_779045",
+      "feed_policy": "F3_diversity",
+      "warning_policy": "W_off",
+      "governance_policy": "G0_none"
+    },
+    {
+      "condition_id": "E4_W0_single_threshold",
+      "series": "E4",
+      "scenario_id": "R_topic_779045",
+      "warning_policy": "W0_single",
+      "governance_policy": "G0_none"
+    },
+    {
+      "condition_id": "E4_W1_multi_domain",
+      "series": "E4",
+      "scenario_id": "R_topic_779045",
+      "warning_policy": "W1_multi_domain",
+      "governance_policy": "G0_none"
+    },
+    {
+      "condition_id": "E4_W2_trend_enhanced",
+      "series": "E4",
+      "scenario_id": "R_topic_779045",
+      "warning_policy": "W2_trend",
+      "governance_policy": "G0_none"
+    },
+    {
+      "condition_id": "E5_G1_warning_only",
+      "series": "E5",
+      "scenario_id": "R_topic_779045",
+      "warning_policy": "W1_multi_domain",
+      "governance_policy": "G1_warning_only"
+    },
+    {
+      "condition_id": "E5_G2_bridge_exposure",
+      "series": "E5",
+      "scenario_id": "R_topic_779045",
+      "warning_policy": "W1_multi_domain",
+      "governance_policy": "G2_bridge_exposure"
+    },
+    {
+      "condition_id": "E5_G3_cross_issue_bridge",
+      "series": "E5",
+      "scenario_id": "R_topic_779045",
+      "warning_policy": "W1_multi_domain",
+      "governance_policy": "G3_cross_issue_bridge"
+    },
+    {
+      "condition_id": "E5_G4_random_control",
+      "series": "E5",
+      "scenario_id": "R_topic_779045",
+      "warning_policy": "W1_multi_domain",
+      "governance_policy": "G4_random_control"
+    },
+    {
+      "condition_id": "CAL_monitor_only",
+      "series": "E4",
+      "scenario_id": "R_topic_779045",
+      "warning_policy": "W_off",
+      "governance_policy": "G0_none",
+      "run_split": "calibration"
+    }
+  ],
+  "dynamics": {
+    "n_agents": 200,
+    "n_dims": 3,
+    "n_steps": 60,
+    "blocks": 3,
+    "scenario": "polarized",
+    "in_block_prob": 0.12,
+    "cross_prob": 0.02,
+    "confidence": 0.45,
+    "attraction": 0.35,
+    "repulsion": 0.05,
+    "repulsion_threshold": 0.75,
+    "coupling": 0.05,
+    "stubborn_fraction": 0.10,
+    "susceptibility_spread": 1.5,
+    "noise": 0.002,
+    "feed_policy": "chronological",
+    "feed_size": 5,
+    "agent_policy": "rule",
+    "like_prob": 0.20,
+    "comment_prob": 0.10,
+    "share_prob": 0.05,
+    "warning_threshold": 0.55,
+    "warning_window": 5,
+    "tau_ext": 0.80,
+    "tau_joint": 0.75,
+    "tau_event": 0.60,
+    "governance_policy": "none",
+    "bridge_strength": 0.0,
+    "budget_per_step": 0.0,
+    "max_actions_per_step": 3,
+    "mode": "governed",
+    "placement": "ba",
+    "beta_gov": 0.0,
+    "tau": 0,
+    "seed": 0
+  },
+  "warning": {
+    "single_threshold": 0.55,
+    "z_threshold": 2.0,
+    "persistence_m": 2,
+    "cooldown_c": 8,
+    "horizon": 10,
+    "target_type": "EV_BIMODAL",
+    "novelty_window": 5,
+    "calibrate_from_runs": true,
+    "calibration_split": "calibration"
+  },
+  "governance": {
+    "start_round": 5,
+    "interval_rounds": 3,
+    "max_actions_per_step": 3,
+    "total_budget": 60.0,
+    "min_distance": 0.10,
+    "max_distance": 0.75,
+    "viewport_size": 5,
+    "post_short_window": 5,
+    "post_long_window": 20,
+    "placebo_round": 30
+  },
+  "thresholds": {
+    "bc_hint": 0.5555555555555556,
+    "min_cluster_share": 0.20,
+    "min_standardized_centroid_gap": 0.60,
+    "disagreement_ratio": 1.25,
+    "extreme_ratio": 1.25,
+    "network_q_threshold": 0.30,
+    "cross_issue_rho_threshold": 0.60,
+    "persistence_windows": 3,
+    "risk_persistence_windows": 3,
+    "threshold_status": "candidate_not_locked_pending_pilot"
+  },
+  "analysis": {
+    "alpha": 0.05,
+    "control_condition_id": "E2_A0_F0_G0_baseline",
+    "primary_outcome": "final_mean_pairwise_distance"
+  },
+  "parameter_registry": [
+    {
+      "parameter_id": "n_agents",
+      "definition": "合成 Agent 数量（从 1000 个经验校准群体中确定性取前 N 个）",
+      "unit": "agents",
+      "value": 200,
+      "source_type": "engineering_default",
+      "source_reference": "MVP 工程起点，非理论标准",
+      "reason": "控制计算规模；不改变抽样配方",
+      "changed_in_experiment": false
+    },
+    {
+      "parameter_id": "n_rounds",
+      "definition": "仿真轮数；所有对照组终止轮次一致",
+      "unit": "rounds",
+      "value": 60,
+      "source_type": "engineering_default",
+      "source_reference": "pilot 规模",
+      "reason": "先导阶段；正式实验需按方差估计增加",
+      "changed_in_experiment": false
+    },
+    {
+      "parameter_id": "opinion_initial_distribution",
+      "definition": "H 线意见初值分布（设计值域 [-1,1]）",
+      "unit": "distribution",
+      "value": "S1_unimodal(mu=0,sigma=0.35)",
+      "source_type": "design_scenario",
+      "source_reference": "v0.3 §22.3 / §31",
+      "reason": "G2 未通过，经验意见分布不可评；显式声明为虚拟设定",
+      "changed_in_experiment": false
+    },
+    {
+      "parameter_id": "behavior_vector",
+      "definition": "Agent 行为倾向向量（仅 activity/posting/commenting 有观测值）",
+      "unit": "[0,1]",
+      "value": "empirical_aggregate",
+      "source_type": "empirically_calibrated",
+      "source_reference": "data/heihe_structure_data/population/population_seed.jsonl",
+      "reason": "P2 分层 bootstrap 得到的聚合行为校准",
+      "changed_in_experiment": false
+    },
+    {
+      "parameter_id": "warning_z_threshold",
+      "definition": "多域信号相对 calibration 基线的稳健 z 阈值",
+      "unit": "z",
+      "value": 2.0,
+      "source_type": "engineering_default",
+      "source_reference": "v0.2 §4.4 第一层规则器",
+      "reason": "阈值须在 calibration/development seeds 上锁定，当前为候选",
+      "changed_in_experiment": false
+    },
+    {
+      "parameter_id": "exposure_budget_per_agent_round",
+      "definition": "每个 Agent 每轮候选帖子数，所有 Feed 条件固定",
+      "unit": "posts",
+      "value": 5,
+      "source_type": "design_scenario",
+      "source_reference": "v0.3 §31 示例配置结构（非默认值）",
+      "reason": "控制排序效应与总曝光量效应不混淆",
+      "changed_in_experiment": false
+    }
+  ]
+}

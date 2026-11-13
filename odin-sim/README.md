@@ -288,11 +288,11 @@ baseline. They are not scientific findings about opinion dynamics.</sub>
 - [x] Static result plots: curves with CI bands, grouped bars, phase heatmaps (`plot`)
 - [x] Time-series persistence and evolution curves with CI bands (`curves`)
 - [x] Web research workbench: FastAPI read/submit API plus a static, offline Plotly frontend (`serve`)
-- [x] In-package rule society `society-v1` (`odin_sim.society`)
 
 **Planned**
 
 - [ ] Public integration interface for `odin-agents`
+- [ ] Platform-native opinion dynamics model (today only the adapter exists)
 - [ ] Step-wise execution so external agents can act at each step
 - [ ] Performance profiling before optimising any hotspot
 
@@ -312,8 +312,6 @@ Chinese; the layering rules are described in [`docs/README.md`](docs/README.md).
 | [`docs/architecture-v1.md`](docs/architecture-v1.md) | Architecture proposal v1 (draft) |
 | [`docs/topology-assumptions.md`](docs/topology-assumptions.md) | Parameters and RNG conventions assumed for `ws` / `sbm` — pending confirmation |
 | [`docs/experiments.md`](docs/experiments.md) | Experiment layer: config schema, `run_id` rules, storage decisions, limits |
-| [`docs/society.md`](docs/society.md) | In-package rule society `society-v1`: 1000 agents, sparse networks, multidimensional DeGroot / HK / extended dynamics (Chinese) |
-| [`docs/family-town.md`](docs/family-town.md) | Retirement note: `family-town-v1` and the pilot engine are no longer runnable |
 
 > **Project boundary.** ODIN-Sim and `odin-agents` are separate projects. This
 > repository does not contain `odin-agents` models, parameters, or research

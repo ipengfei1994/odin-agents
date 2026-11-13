@@ -63,8 +63,6 @@ def run_once(model: DynamicsModel, request: RunRequest) -> RunRecord:
             "multi_dim": bool(caps.multi_dim),
             "requires_control": bool(caps.requires_control),
         }
-        if getattr(caps, "writes_artifacts", False):
-            cap_dict["writes_artifacts"] = True
     return RunRecord(
         request=request,
         output=output,

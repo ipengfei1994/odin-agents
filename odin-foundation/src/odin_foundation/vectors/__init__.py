@@ -1,0 +1,46 @@
+"""向量空间、归一化、距离、投影器接口。"""
+from .projection import (
+    CallableProjector,
+    NullProjector,
+    ProjectionResult,
+    Projector,
+)
+from .space import (
+    DISTANCE_METRICS,
+    as_float_vector,
+    chebyshev,
+    clip,
+    cosine,
+    denormalize,
+    distance,
+    euclidean,
+    linear_project,
+    manhattan,
+    minkowski,
+    normalize,
+    pairwise_distances,
+    require_complete,
+    weighted_mean,
+)
+
+__all__ = [
+    "DISTANCE_METRICS",
+    "CallableProjector",
+    "NullProjector",
+    "ProjectionResult",
+    "Projector",
+    "as_float_vector",
+    "chebyshev",
+    "clip",
+    "cosine",
+    "denormalize",
+    "distance",
+    "euclidean",
+    "linear_project",
+    "manhattan",
+    "minkowski",
+    "normalize",
+    "pairwise_distances",
+    "require_complete",
+    "weighted_mean",
+]

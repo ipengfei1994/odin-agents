@@ -13,7 +13,6 @@ __all__ = [
     "timeseries_path",
     "final_state_path",
     "trajectory_path",
-    "artifacts_path",
     "sweep_manifest_path",
     "results_csv_path",
 ]
@@ -25,7 +24,6 @@ FINAL_STATE_FILENAME = "final_state.npz"
 TRAJECTORY_FILENAME = "trajectory.npz"
 SWEEP_MANIFEST_FILENAME = "sweep_manifest.json"
 RESULTS_FILENAME = "results.csv"
-ARTIFACTS_DIRNAME = "artifacts"
 
 
 def run_dir(root: str | Path, run_id: str) -> Path:
@@ -48,11 +46,6 @@ def final_state_path(run: str | Path) -> Path:
 def trajectory_path(run: str | Path) -> Path:
     """整条轨迹（可选产物，默认不写）。"""
     return Path(run) / TRAJECTORY_FILENAME
-
-
-def artifacts_path(run: str | Path) -> Path:
-    """模型自有明细日志目录（仅 ``writes_artifacts`` 模型使用）。"""
-    return Path(run) / ARTIFACTS_DIRNAME
 
 
 def sweep_manifest_path(root: str | Path) -> Path:

@@ -272,11 +272,11 @@ uv run odin-sim serve                 # http://127.0.0.1:8420
 - [x] 结果静态图：带置信带的曲线、分组柱状、相图热图（`plot`）
 - [x] 逐时间步序列落盘与带置信带的演化曲线（`curves`）
 - [x] Web 研究工作台：FastAPI 只读/提交 API + 静态离线 Plotly 前端（`serve`）
-- [x] 包内规则社会 `society-v1`（`odin_sim.society`）
 
 **计划中**
 
 - [ ] 面向 `odin-agents` 的公开接入接口
+- [ ] 平台原生的意见动力学模型（目前只有适配器）
 - [ ] 逐步执行，使外部智能体能在每一步行动
 - [ ] 在优化任何热点之前先做性能剖析
 - [ ] 交互式实验可视化
@@ -296,8 +296,6 @@ uv run odin-sim serve                 # http://127.0.0.1:8420
 | [`docs/architecture-v1.md`](docs/architecture-v1.md) | 架构方案 v1（草案） |
 | [`docs/topology-assumptions.md`](docs/topology-assumptions.md) | `ws` / `sbm` 假设的参数与随机数约定——待确认 |
 | [`docs/experiments.md`](docs/experiments.md) | 实验层：配置 schema、`run_id` 规则、存储决策与限制 |
-| [`docs/society.md`](docs/society.md) | 包内规则社会 `society-v1`：1000 人、稀疏网络、多维 DeGroot / HK / 扩展耦合 |
-| [`docs/family-town.md`](docs/family-town.md) | 停用说明：`family-town-v1` 与 pilot 引擎已不再运行 |
 
 ---
 

@@ -49,12 +49,6 @@ class ModelCapabilities:
     deterministic_given_seed: bool = True
     """同 (config, seed, params) 是否保证逐位可复现。"""
 
-    writes_artifacts: bool = False
-    """是否会把模型自有的明细日志（如 LLM 调用记录）写进 ``RunRequest.artifact_dir``。
-
-    为 ``True`` 时，实验层为每次运行分配 ``<run_dir>/artifacts/`` 并通过请求传入；
-    为 ``False`` 时请求中的 ``artifact_dir`` 恒为 ``None``。"""
-
 
 @dataclass(frozen=True)
 class RunRequest:
@@ -67,10 +61,6 @@ class RunRequest:
     tau: int = 0
     scenario: str = "polarized"
     param_overrides: dict[str, Any] = field(default_factory=dict)
-    artifact_dir: str | None = None
-    """模型明细日志的落盘目录（仅 ``capabilities.writes_artifacts`` 的模型会收到）。
-
-    它是产物位置而非数值输入：不进入 ``config_id``，也不参与 ``run_id``。"""
 
     @property
     def config_id(self) -> str:

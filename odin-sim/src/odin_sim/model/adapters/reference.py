@@ -171,8 +171,6 @@ class ReferenceDynamics:
 # --------------------------------------------------------------------------- #
 class _RefMetricBase:
     requires_control = False
-    # 口径假设意见取值 [0,1]、中庸点 0.5，只对这两个模型有定义
-    applies_to = (REFERENCE_NAME, "g3-baseline-v1")
 
     @staticmethod
     def _ordinary_mask(ctx: MetricContext) -> np.ndarray:

@@ -81,10 +81,6 @@ def api_sweep_schema() -> dict:
             {
                 "name": name,
                 "requires_control": bool(getattr(METRICS.get(name), "requires_control", False)),
-                "applies_to": (
-                    list(METRICS.get(name).applies_to)
-                    if getattr(METRICS.get(name), "applies_to", None) is not None else None
-                ),
             }
             for name in METRICS.names()
         ],
@@ -94,8 +90,7 @@ def api_sweep_schema() -> dict:
         "scenarios": ["polarized", "neutral"],
         "default_template": {
             "name": "my-sweep",
-            # 模板字段（decisive / ba）是 reference/G3 的取值，不能按字母序落到别的模型上
-            "model": "reference-v1",
+            "model": DYNAMICS.names()[0] if DYNAMICS.names() else "reference-v1",
             "base": {"mode": "decisive", "scenario": "polarized", "placement": "ba"},
             "axes": {"beta_gov": [0.0, 0.25, 0.5, 0.75, 1.0]},
             "seeds": [1, 2, 3, 4, 5],

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/odin-foundation/agent_record-1.0.0.json",
+  "title": "AgentRecord",
+  "description": "Agent 静态标识与外部引用；不预设人格语义。",
+  "type": "object",
+  "required": ["schema_version", "agent_id"],
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^1\\." },
+    "agent_id": { "type": "string", "minLength": 1, "maxLength": 128 },
+    "role_id": { "type": ["string", "null"] },
+    "label": { "type": ["string", "null"] },
+    "external_ref": { "type": ["string", "null"] },
+    "attributes": { "type": "object" },
+    "provenance": { "type": ["object", "null"] }
+  },
+  "additionalProperties": true
+}
