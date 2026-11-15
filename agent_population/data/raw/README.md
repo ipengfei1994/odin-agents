@@ -6,6 +6,10 @@
 
 数据集字段、规模、许可的一手依据仍来自官方数据卡、`/api/datasets/{id}` 元数据与 Dataset Viewer，见 `DATASET_AUDIT.md` 第 10 节证据清单。
 
+## 换行与校验和（Windows 注意）
+
+仓库通过 `agent_population/.gitattributes` 把 `*.jsonl` / `*.py` / `*.md` 等文本统一锁定为 **LF**。若工作区被 `core.autocrlf` 转成 CRLF，`--probe` 计算的文件 SHA-256 会与 `manifest.json` / `fetch_datasets.py` 内置的期望值不一致，导致校验链误报。clone 后若发现 `--probe` 的 SHA 不匹配，先检查换行，**不要改动期望值**。
+
 ## `spb_2508_full.jsonl`（正式源，已实测）
 
 | 项 | 值 |

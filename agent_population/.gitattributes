@@ -1,0 +1,15 @@
+# 仓库内文本统一 LF。
+# 若 Windows 侧 core.autocrlf 把 JSONL 转成 CRLF，--probe 计算的文件 SHA-256
+# 会与 manifest.json / fetch_datasets.py 内置的期望值不一致，破坏可复现性。
+*.md      text eol=lf
+*.py      text eol=lf
+*.json    text eol=lf
+*.jsonl   text eol=lf
+*.csv     text eol=lf
+*.toml    text eol=lf
+*.yaml    text eol=lf
+*.yml     text eol=lf
+*.txt     text eol=lf
+*.cfg     text eol=lf
+*.ini     text eol=lf
+.gitignore text eol=lf
