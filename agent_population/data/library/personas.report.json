@@ -1,0 +1,161 @@
+{
+  "source": "demo",
+  "steps": {
+    "1_ingestion": {
+      "mode": "INTERNAL_TECHNICAL_DEMO",
+      "records": 150,
+      "source_dataset": "INTERNAL_TECHNICAL_DEMO/offline-fixture-v1",
+      "warning": "Procedural local fixture, NOT downloaded dataset data. Not for experiments."
+    },
+    "2_normalization": {
+      "per_source": [
+        {
+          "adapter": "demo",
+          "records": 150
+        }
+      ],
+      "total": 150
+    },
+    "3_deduplication": {
+      "total": 150,
+      "kept": 150,
+      "removed": 0,
+      "threshold": 0.85,
+      "threshold_status": "suggested; must be locked in spec before acceptance use",
+      "max_pair_similarity": 0.6786,
+      "removed_examples": []
+    },
+    "4_generation": {
+      "enricher": "null",
+      "generated_fields": 0,
+      "note": "Default 'null' enricher keeps the library free of generated fields."
+    },
+    "5_validation": {
+      "passed": true,
+      "hard_gates": [
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6",
+        "V7",
+        "V9"
+      ],
+      "failures": {}
+    },
+    "6_export": {
+      "path": "data\\library\\personas.jsonl",
+      "records": 150
+    }
+  },
+  "dedup": {
+    "total": 150,
+    "kept": 150,
+    "removed": 0,
+    "threshold": 0.85,
+    "threshold_status": "suggested; must be locked in spec before acceptance use",
+    "max_pair_similarity": 0.6786,
+    "removed_examples": []
+  },
+  "validation": {
+    "passed": true,
+    "record_count": 150,
+    "checks": [
+      {
+        "code": "V1",
+        "passed": true,
+        "failures": 0,
+        "messages": [],
+        "note": null
+      },
+      {
+        "code": "V2",
+        "passed": true,
+        "failures": 0,
+        "messages": [],
+        "note": null
+      },
+      {
+        "code": "V3",
+        "passed": true,
+        "failures": 0,
+        "messages": [],
+        "note": null
+      },
+      {
+        "code": "V4",
+        "passed": true,
+        "failures": 0,
+        "messages": [],
+        "note": null
+      },
+      {
+        "code": "V5",
+        "passed": true,
+        "failures": 0,
+        "messages": [],
+        "note": null
+      },
+      {
+        "code": "V6",
+        "passed": true,
+        "failures": 0,
+        "messages": [],
+        "note": null
+      },
+      {
+        "code": "V7",
+        "passed": true,
+        "failures": 0,
+        "messages": [],
+        "note": null
+      },
+      {
+        "code": "V8",
+        "passed": true,
+        "failures": 0,
+        "messages": [],
+        "note": "Advisory only: diversity threshold is a suggested value and must be locked in the spec before use as an acceptance line."
+      },
+      {
+        "code": "V9",
+        "passed": true,
+        "failures": 0,
+        "messages": [],
+        "note": null
+      }
+    ],
+    "stats": {
+      "record_count": 150,
+      "hard_gates": [
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6",
+        "V7",
+        "V9"
+      ],
+      "advisory_gates": [
+        "V8"
+      ],
+      "high_similarity_pairs": 0,
+      "max_pair_similarity": 0.6786,
+      "similarity_threshold": 0.85,
+      "mean_field_coverage": 0.2917,
+      "source_datasets": [
+        "INTERNAL_TECHNICAL_DEMO/offline-fixture-v1"
+      ],
+      "source_verified_records": 0,
+      "generated_field_count": 0
+    }
+  },
+  "output": "data/library/personas.jsonl",
+  "output_sha256": "6db20431cc2568d4b89798d2e86da9f304f044f8484b81d1e4198c3e1d7638f5",
+  "passed": true,
+  "warnings": [
+    "Procedural local fixture, NOT downloaded dataset data. Not for experiments."
+  ]
+}

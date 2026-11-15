@@ -1,0 +1,31 @@
+{
+  "evidence_type": "PROTOCOL_CONTRACT_ONLY",
+  "real_model_used": false,
+  "stub_model_id": "local-protocol-stub-v1",
+  "endpoint": "http://127.0.0.1:5952/v1/chat/completions (in-process, shut down after run)",
+  "library": "data/library/personas.real.jsonl",
+  "out_dir": "validation_runs/protocol",
+  "checks": {
+    "request_count": 80,
+    "validation_calls": 80,
+    "request_count_matches_calls": true,
+    "all_requests_hit_chat_completions": true,
+    "all_bearer_headers_correct": true,
+    "all_requests_have_system_and_user": true,
+    "all_system_prompts_nonempty": true,
+    "distinct_system_prompts": 5,
+    "distinct_system_prompts_match_agents": true,
+    "backend_is_openai_compat": true,
+    "persona_unchanged": true,
+    "conclusion_still_closed": true
+  },
+  "passed": true,
+  "key_metrics": {
+    "identity_recall_rate": 1.0,
+    "style_upper_ratio_cv": 0.0238,
+    "memory_recall_rate": 1.0,
+    "pairwise_jaccard_mean": 0.3892
+  },
+  "limitation": "A local deterministic stub served the OpenAI Chat Completions protocol. The generated text is identical in kind to the mock backend, so this run verifies the ADAPTER AND RUNTIME CONTRACT only. No real LLM was called; no behavioural, personality-validity or anthropomorphism claim is supported. evaluation.json in this directory labels the backend 'openai_compat' by enum; the actual endpoint was this local stub.",
+  "to_run_with_a_real_model": "Set ODIN_LLM_BACKEND=openai_compat, ODIN_LLM_BASE_URL, ODIN_LLM_API_KEY, ODIN_LLM_MODEL, then run: python -m validation.run --library data/library/personas.real.jsonl --out-dir validation_runs/real_model"
+}

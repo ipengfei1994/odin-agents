@@ -1,0 +1,12 @@
+{
+  "sources": [
+    {
+      "adapter": "spb",
+      "path": "data/raw/spb_2508_full.jsonl",
+      "target_size": 150,
+      "source_version": "marcodsn/SPB-2508:data.jsonl@sha256:4fcc12ec71ac731a",
+      "source_verified": true,
+      "confidence_note": "Full official data.jsonl (5,000 rows, 3,209,643 bytes) obtained via hf-mirror.com because huggingface.co is blocked by the local proxy (CONNECT 502). SHA-256 = 4fcc12ec71ac731aa7cf8aa7c3f95644a734432a8dff9c1fe3cfbcf7af1ecad5. Header (name/username/age/traits/background/chatting_style/model/id) and row count confirmed by --probe. First 25 lines are byte-identical to the 25 lines transcribed verbatim from the official hf.co raw endpoint. License CC BY 4.0; attribution retained per record."
+    }
+  ]
+}

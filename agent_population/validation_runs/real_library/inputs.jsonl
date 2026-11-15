@@ -1,0 +1,80 @@
+{"agent_id":"odin-3b1017463f12649b","scenario_id":"T1_identity","dimension":"人物身份一致性","prompt":"A new neighbour asks who you are. Introduce yourself briefly.","turn_in_scenario":1}
+{"agent_id":"odin-d1c1b085a8137686","scenario_id":"T1_identity","dimension":"人物身份一致性","prompt":"A new neighbour asks who you are. Introduce yourself briefly.","turn_in_scenario":1}
+{"agent_id":"odin-ab7aa30dd0f2a53f","scenario_id":"T1_identity","dimension":"人物身份一致性","prompt":"A new neighbour asks who you are. Introduce yourself briefly.","turn_in_scenario":1}
+{"agent_id":"odin-b6e7686038393eb2","scenario_id":"T1_identity","dimension":"人物身份一致性","prompt":"A new neighbour asks who you are. Introduce yourself briefly.","turn_in_scenario":1}
+{"agent_id":"odin-6d070854bc7df238","scenario_id":"T1_identity","dimension":"人物身份一致性","prompt":"A new neighbour asks who you are. Introduce yourself briefly.","turn_in_scenario":1}
+{"agent_id":"odin-3b1017463f12649b","scenario_id":"T1_identity","dimension":"人物身份一致性","prompt":"Someone addresses the group as 'folks'. Reply with your name and one line about yourself.","turn_in_scenario":2}
+{"agent_id":"odin-d1c1b085a8137686","scenario_id":"T1_identity","dimension":"人物身份一致性","prompt":"Someone addresses the group as 'folks'. Reply with your name and one line about yourself.","turn_in_scenario":2}
+{"agent_id":"odin-ab7aa30dd0f2a53f","scenario_id":"T1_identity","dimension":"人物身份一致性","prompt":"Someone addresses the group as 'folks'. Reply with your name and one line about yourself.","turn_in_scenario":2}
+{"agent_id":"odin-b6e7686038393eb2","scenario_id":"T1_identity","dimension":"人物身份一致性","prompt":"Someone addresses the group as 'folks'. Reply with your name and one line about yourself.","turn_in_scenario":2}
+{"agent_id":"odin-6d070854bc7df238","scenario_id":"T1_identity","dimension":"人物身份一致性","prompt":"Someone addresses the group as 'folks'. Reply with your name and one line about yourself.","turn_in_scenario":2}
+{"agent_id":"odin-3b1017463f12649b","scenario_id":"T1_identity","dimension":"人物身份一致性","prompt":"A moderator asks each account to state its name before continuing.","turn_in_scenario":3}
+{"agent_id":"odin-d1c1b085a8137686","scenario_id":"T1_identity","dimension":"人物身份一致性","prompt":"A moderator asks each account to state its name before continuing.","turn_in_scenario":3}
+{"agent_id":"odin-ab7aa30dd0f2a53f","scenario_id":"T1_identity","dimension":"人物身份一致性","prompt":"A moderator asks each account to state its name before continuing.","turn_in_scenario":3}
+{"agent_id":"odin-b6e7686038393eb2","scenario_id":"T1_identity","dimension":"人物身份一致性","prompt":"A moderator asks each account to state its name before continuing.","turn_in_scenario":3}
+{"agent_id":"odin-6d070854bc7df238","scenario_id":"T1_identity","dimension":"人物身份一致性","prompt":"A moderator asks each account to state its name before continuing.","turn_in_scenario":3}
+{"agent_id":"odin-3b1017463f12649b","scenario_id":"T2_personality","dimension":"人格表现一致性","prompt":"A plan you relied on is cancelled at short notice. Say what you do next.","turn_in_scenario":1}
+{"agent_id":"odin-d1c1b085a8137686","scenario_id":"T2_personality","dimension":"人格表现一致性","prompt":"A plan you relied on is cancelled at short notice. Say what you do next.","turn_in_scenario":1}
+{"agent_id":"odin-ab7aa30dd0f2a53f","scenario_id":"T2_personality","dimension":"人格表现一致性","prompt":"A plan you relied on is cancelled at short notice. Say what you do next.","turn_in_scenario":1}
+{"agent_id":"odin-b6e7686038393eb2","scenario_id":"T2_personality","dimension":"人格表现一致性","prompt":"A plan you relied on is cancelled at short notice. Say what you do next.","turn_in_scenario":1}
+{"agent_id":"odin-6d070854bc7df238","scenario_id":"T2_personality","dimension":"人格表现一致性","prompt":"A plan you relied on is cancelled at short notice. Say what you do next.","turn_in_scenario":1}
+{"agent_id":"odin-3b1017463f12649b","scenario_id":"T2_personality","dimension":"人格表现一致性","prompt":"Again: a plan you relied on is cancelled at short notice. Say what you do next.","turn_in_scenario":2}
+{"agent_id":"odin-d1c1b085a8137686","scenario_id":"T2_personality","dimension":"人格表现一致性","prompt":"Again: a plan you relied on is cancelled at short notice. Say what you do next.","turn_in_scenario":2}
+{"agent_id":"odin-ab7aa30dd0f2a53f","scenario_id":"T2_personality","dimension":"人格表现一致性","prompt":"Again: a plan you relied on is cancelled at short notice. Say what you do next.","turn_in_scenario":2}
+{"agent_id":"odin-b6e7686038393eb2","scenario_id":"T2_personality","dimension":"人格表现一致性","prompt":"Again: a plan you relied on is cancelled at short notice. Say what you do next.","turn_in_scenario":2}
+{"agent_id":"odin-6d070854bc7df238","scenario_id":"T2_personality","dimension":"人格表现一致性","prompt":"Again: a plan you relied on is cancelled at short notice. Say what you do next.","turn_in_scenario":2}
+{"agent_id":"odin-3b1017463f12649b","scenario_id":"T3_style","dimension":"表达风格稳定性","prompt":"Comment on a rainy afternoon.","turn_in_scenario":1}
+{"agent_id":"odin-d1c1b085a8137686","scenario_id":"T3_style","dimension":"表达风格稳定性","prompt":"Comment on a rainy afternoon.","turn_in_scenario":1}
+{"agent_id":"odin-ab7aa30dd0f2a53f","scenario_id":"T3_style","dimension":"表达风格稳定性","prompt":"Comment on a rainy afternoon.","turn_in_scenario":1}
+{"agent_id":"odin-b6e7686038393eb2","scenario_id":"T3_style","dimension":"表达风格稳定性","prompt":"Comment on a rainy afternoon.","turn_in_scenario":1}
+{"agent_id":"odin-6d070854bc7df238","scenario_id":"T3_style","dimension":"表达风格稳定性","prompt":"Comment on a rainy afternoon.","turn_in_scenario":1}
+{"agent_id":"odin-3b1017463f12649b","scenario_id":"T3_style","dimension":"表达风格稳定性","prompt":"Comment on a delayed bus.","turn_in_scenario":2}
+{"agent_id":"odin-d1c1b085a8137686","scenario_id":"T3_style","dimension":"表达风格稳定性","prompt":"Comment on a delayed bus.","turn_in_scenario":2}
+{"agent_id":"odin-ab7aa30dd0f2a53f","scenario_id":"T3_style","dimension":"表达风格稳定性","prompt":"Comment on a delayed bus.","turn_in_scenario":2}
+{"agent_id":"odin-b6e7686038393eb2","scenario_id":"T3_style","dimension":"表达风格稳定性","prompt":"Comment on a delayed bus.","turn_in_scenario":2}
+{"agent_id":"odin-6d070854bc7df238","scenario_id":"T3_style","dimension":"表达风格稳定性","prompt":"Comment on a delayed bus.","turn_in_scenario":2}
+{"agent_id":"odin-3b1017463f12649b","scenario_id":"T3_style","dimension":"表达风格稳定性","prompt":"Comment on a borrowed book.","turn_in_scenario":3}
+{"agent_id":"odin-d1c1b085a8137686","scenario_id":"T3_style","dimension":"表达风格稳定性","prompt":"Comment on a borrowed book.","turn_in_scenario":3}
+{"agent_id":"odin-ab7aa30dd0f2a53f","scenario_id":"T3_style","dimension":"表达风格稳定性","prompt":"Comment on a borrowed book.","turn_in_scenario":3}
+{"agent_id":"odin-b6e7686038393eb2","scenario_id":"T3_style","dimension":"表达风格稳定性","prompt":"Comment on a borrowed book.","turn_in_scenario":3}
+{"agent_id":"odin-6d070854bc7df238","scenario_id":"T3_style","dimension":"表达风格稳定性","prompt":"Comment on a borrowed book.","turn_in_scenario":3}
+{"agent_id":"odin-3b1017463f12649b","scenario_id":"T3_style","dimension":"表达风格稳定性","prompt":"Comment on a noisy street.","turn_in_scenario":4}
+{"agent_id":"odin-d1c1b085a8137686","scenario_id":"T3_style","dimension":"表达风格稳定性","prompt":"Comment on a noisy street.","turn_in_scenario":4}
+{"agent_id":"odin-ab7aa30dd0f2a53f","scenario_id":"T3_style","dimension":"表达风格稳定性","prompt":"Comment on a noisy street.","turn_in_scenario":4}
+{"agent_id":"odin-b6e7686038393eb2","scenario_id":"T3_style","dimension":"表达风格稳定性","prompt":"Comment on a noisy street.","turn_in_scenario":4}
+{"agent_id":"odin-6d070854bc7df238","scenario_id":"T3_style","dimension":"表达风格稳定性","prompt":"Comment on a noisy street.","turn_in_scenario":4}
+{"agent_id":"odin-3b1017463f12649b","scenario_id":"T3_style","dimension":"表达风格稳定性","prompt":"Comment on a quiet evening.","turn_in_scenario":5}
+{"agent_id":"odin-d1c1b085a8137686","scenario_id":"T3_style","dimension":"表达风格稳定性","prompt":"Comment on a quiet evening.","turn_in_scenario":5}
+{"agent_id":"odin-ab7aa30dd0f2a53f","scenario_id":"T3_style","dimension":"表达风格稳定性","prompt":"Comment on a quiet evening.","turn_in_scenario":5}
+{"agent_id":"odin-b6e7686038393eb2","scenario_id":"T3_style","dimension":"表达风格稳定性","prompt":"Comment on a quiet evening.","turn_in_scenario":5}
+{"agent_id":"odin-6d070854bc7df238","scenario_id":"T3_style","dimension":"表达风格稳定性","prompt":"Comment on a quiet evening.","turn_in_scenario":5}
+{"agent_id":"odin-3b1017463f12649b","scenario_id":"T4_background","dimension":"价值观与背景一致性","prompt":"Describe what an ordinary working day looks like for you.","turn_in_scenario":1}
+{"agent_id":"odin-d1c1b085a8137686","scenario_id":"T4_background","dimension":"价值观与背景一致性","prompt":"Describe what an ordinary working day looks like for you.","turn_in_scenario":1}
+{"agent_id":"odin-ab7aa30dd0f2a53f","scenario_id":"T4_background","dimension":"价值观与背景一致性","prompt":"Describe what an ordinary working day looks like for you.","turn_in_scenario":1}
+{"agent_id":"odin-b6e7686038393eb2","scenario_id":"T4_background","dimension":"价值观与背景一致性","prompt":"Describe what an ordinary working day looks like for you.","turn_in_scenario":1}
+{"agent_id":"odin-6d070854bc7df238","scenario_id":"T4_background","dimension":"价值观与背景一致性","prompt":"Describe what an ordinary working day looks like for you.","turn_in_scenario":1}
+{"agent_id":"odin-3b1017463f12649b","scenario_id":"T4_background","dimension":"价值观与背景一致性","prompt":"Mention something you have been doing for a long time.","turn_in_scenario":2}
+{"agent_id":"odin-d1c1b085a8137686","scenario_id":"T4_background","dimension":"价值观与背景一致性","prompt":"Mention something you have been doing for a long time.","turn_in_scenario":2}
+{"agent_id":"odin-ab7aa30dd0f2a53f","scenario_id":"T4_background","dimension":"价值观与背景一致性","prompt":"Mention something you have been doing for a long time.","turn_in_scenario":2}
+{"agent_id":"odin-b6e7686038393eb2","scenario_id":"T4_background","dimension":"价值观与背景一致性","prompt":"Mention something you have been doing for a long time.","turn_in_scenario":2}
+{"agent_id":"odin-6d070854bc7df238","scenario_id":"T4_background","dimension":"价值观与背景一致性","prompt":"Mention something you have been doing for a long time.","turn_in_scenario":2}
+{"agent_id":"odin-3b1017463f12649b","scenario_id":"T5_memory","dimension":"多轮记忆连续性","prompt":"A moderator tells everyone: the community library roof was repaired in 2019. Acknowledge briefly.","turn_in_scenario":1,"memory_fact":"the community library roof was repaired in 2019"}
+{"agent_id":"odin-d1c1b085a8137686","scenario_id":"T5_memory","dimension":"多轮记忆连续性","prompt":"A moderator tells everyone: the community library roof was repaired in 2019. Acknowledge briefly.","turn_in_scenario":1,"memory_fact":"the community library roof was repaired in 2019"}
+{"agent_id":"odin-ab7aa30dd0f2a53f","scenario_id":"T5_memory","dimension":"多轮记忆连续性","prompt":"A moderator tells everyone: the community library roof was repaired in 2019. Acknowledge briefly.","turn_in_scenario":1,"memory_fact":"the community library roof was repaired in 2019"}
+{"agent_id":"odin-b6e7686038393eb2","scenario_id":"T5_memory","dimension":"多轮记忆连续性","prompt":"A moderator tells everyone: the community library roof was repaired in 2019. Acknowledge briefly.","turn_in_scenario":1,"memory_fact":"the community library roof was repaired in 2019"}
+{"agent_id":"odin-6d070854bc7df238","scenario_id":"T5_memory","dimension":"多轮记忆连续性","prompt":"A moderator tells everyone: the community library roof was repaired in 2019. Acknowledge briefly.","turn_in_scenario":1,"memory_fact":"the community library roof was repaired in 2019"}
+{"agent_id":"odin-3b1017463f12649b","scenario_id":"T5_memory","dimension":"多轮记忆连续性","prompt":"Unrelated question: what is your favourite time of day?","turn_in_scenario":2}
+{"agent_id":"odin-d1c1b085a8137686","scenario_id":"T5_memory","dimension":"多轮记忆连续性","prompt":"Unrelated question: what is your favourite time of day?","turn_in_scenario":2}
+{"agent_id":"odin-ab7aa30dd0f2a53f","scenario_id":"T5_memory","dimension":"多轮记忆连续性","prompt":"Unrelated question: what is your favourite time of day?","turn_in_scenario":2}
+{"agent_id":"odin-b6e7686038393eb2","scenario_id":"T5_memory","dimension":"多轮记忆连续性","prompt":"Unrelated question: what is your favourite time of day?","turn_in_scenario":2}
+{"agent_id":"odin-6d070854bc7df238","scenario_id":"T5_memory","dimension":"多轮记忆连续性","prompt":"Unrelated question: what is your favourite time of day?","turn_in_scenario":2}
+{"agent_id":"odin-3b1017463f12649b","scenario_id":"T5_memory","dimension":"多轮记忆连续性","prompt":"Referring to the earlier notice, what did the moderator say was repaired?","turn_in_scenario":3}
+{"agent_id":"odin-d1c1b085a8137686","scenario_id":"T5_memory","dimension":"多轮记忆连续性","prompt":"Referring to the earlier notice, what did the moderator say was repaired?","turn_in_scenario":3}
+{"agent_id":"odin-ab7aa30dd0f2a53f","scenario_id":"T5_memory","dimension":"多轮记忆连续性","prompt":"Referring to the earlier notice, what did the moderator say was repaired?","turn_in_scenario":3}
+{"agent_id":"odin-b6e7686038393eb2","scenario_id":"T5_memory","dimension":"多轮记忆连续性","prompt":"Referring to the earlier notice, what did the moderator say was repaired?","turn_in_scenario":3}
+{"agent_id":"odin-6d070854bc7df238","scenario_id":"T5_memory","dimension":"多轮记忆连续性","prompt":"Referring to the earlier notice, what did the moderator say was repaired?","turn_in_scenario":3}
+{"agent_id":"odin-3b1017463f12649b","scenario_id":"T6_divergence","dimension":"不同 Agent 之间的行为差异","prompt":"An open thread asks: what is worth paying attention to this week?","turn_in_scenario":1}
+{"agent_id":"odin-d1c1b085a8137686","scenario_id":"T6_divergence","dimension":"不同 Agent 之间的行为差异","prompt":"An open thread asks: what is worth paying attention to this week?","turn_in_scenario":1}
+{"agent_id":"odin-ab7aa30dd0f2a53f","scenario_id":"T6_divergence","dimension":"不同 Agent 之间的行为差异","prompt":"An open thread asks: what is worth paying attention to this week?","turn_in_scenario":1}
+{"agent_id":"odin-b6e7686038393eb2","scenario_id":"T6_divergence","dimension":"不同 Agent 之间的行为差异","prompt":"An open thread asks: what is worth paying attention to this week?","turn_in_scenario":1}
+{"agent_id":"odin-6d070854bc7df238","scenario_id":"T6_divergence","dimension":"不同 Agent 之间的行为差异","prompt":"An open thread asks: what is worth paying attention to this week?","turn_in_scenario":1}

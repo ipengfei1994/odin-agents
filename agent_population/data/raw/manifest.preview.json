@@ -1,0 +1,12 @@
+{
+  "sources": [
+    {
+      "adapter": "spb",
+      "path": "data/raw/spb_public_preview.jsonl",
+      "target_size": 25,
+      "source_version": "hf.co:raw/main@5446920:first-25-lines:2026-11-15",
+      "source_verified": false,
+      "confidence_note": "Public preview of the first 25 JSONL lines read verbatim from the official HF raw endpoint. Kept as a historical small-sample manifest; superseded by manifest.json (full 5,000-row file)."
+    }
+  ]
+}

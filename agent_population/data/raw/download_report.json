@@ -1,0 +1,21 @@
+{
+  "mirror_mode": "hf-mirror",
+  "results": [
+    {
+      "name": "spb",
+      "channel": "hf-mirror",
+      "url": "https://hf-mirror.com/datasets/marcodsn/SPB-2508/resolve/main/data.jsonl",
+      "path": "data\\raw\\spb_2508_full.jsonl",
+      "bytes": 3209643,
+      "sha256": "4fcc12ec71ac731aa7cf8aa7c3f95644a734432a8dff9c1fe3cfbcf7af1ecad5",
+      "checksum_verified_against_manifest": true,
+      "jsonl_rows": 5000,
+      "license": "CC BY 4.0",
+      "note": "5,000 structured personas. PRIMARY source for the real library."
+    }
+  ],
+  "excluded": {
+    "PIPPA": "Contains real human logs and NSFW content; excluded by DATASET_AUDIT.md.",
+    "divdata": "Agent run logs (result layer); excluded from Persona Schema by project boundary."
+  }
+}

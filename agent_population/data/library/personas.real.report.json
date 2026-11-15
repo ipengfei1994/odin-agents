@@ -1,0 +1,168 @@
+{
+  "source": "real",
+  "steps": {
+    "1_ingestion": {
+      "mode": "real",
+      "sources": [
+        {
+          "adapter": "spb",
+          "path": "data/raw/spb_2508_full.jsonl",
+          "format": "jsonl",
+          "sha256": "4fcc12ec71ac731aa7cf8aa7c3f95644a734432a8dff9c1fe3cfbcf7af1ecad5",
+          "available": 5000,
+          "sampled": 150,
+          "source_version": "marcodsn/SPB-2508:data.jsonl@sha256:4fcc12ec71ac731a",
+          "source_verified": true
+        }
+      ]
+    },
+    "2_normalization": {
+      "per_source": [
+        {
+          "adapter": "spb",
+          "records": 150
+        }
+      ],
+      "total": 150
+    },
+    "3_deduplication": {
+      "total": 150,
+      "kept": 150,
+      "removed": 0,
+      "threshold": 0.85,
+      "threshold_status": "suggested; must be locked in spec before acceptance use",
+      "max_pair_similarity": 0.2442,
+      "removed_examples": []
+    },
+    "4_generation": {
+      "enricher": "null",
+      "generated_fields": 0,
+      "note": "Default 'null' enricher keeps the library free of generated fields."
+    },
+    "5_validation": {
+      "passed": true,
+      "hard_gates": [
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6",
+        "V7",
+        "V9"
+      ],
+      "failures": {}
+    },
+    "6_export": {
+      "path": "data\\library\\personas.real.jsonl",
+      "records": 150
+    }
+  },
+  "dedup": {
+    "total": 150,
+    "kept": 150,
+    "removed": 0,
+    "threshold": 0.85,
+    "threshold_status": "suggested; must be locked in spec before acceptance use",
+    "max_pair_similarity": 0.2442,
+    "removed_examples": []
+  },
+  "validation": {
+    "passed": true,
+    "record_count": 150,
+    "checks": [
+      {
+        "code": "V1",
+        "passed": true,
+        "failures": 0,
+        "messages": [],
+        "note": null
+      },
+      {
+        "code": "V2",
+        "passed": true,
+        "failures": 0,
+        "messages": [],
+        "note": null
+      },
+      {
+        "code": "V3",
+        "passed": true,
+        "failures": 0,
+        "messages": [],
+        "note": null
+      },
+      {
+        "code": "V4",
+        "passed": true,
+        "failures": 0,
+        "messages": [],
+        "note": null
+      },
+      {
+        "code": "V5",
+        "passed": true,
+        "failures": 0,
+        "messages": [],
+        "note": null
+      },
+      {
+        "code": "V6",
+        "passed": true,
+        "failures": 0,
+        "messages": [],
+        "note": null
+      },
+      {
+        "code": "V7",
+        "passed": true,
+        "failures": 0,
+        "messages": [],
+        "note": null
+      },
+      {
+        "code": "V8",
+        "passed": true,
+        "failures": 0,
+        "messages": [],
+        "note": "Advisory only: diversity threshold is a suggested value and must be locked in the spec before use as an acceptance line."
+      },
+      {
+        "code": "V9",
+        "passed": true,
+        "failures": 0,
+        "messages": [],
+        "note": null
+      }
+    ],
+    "stats": {
+      "record_count": 150,
+      "hard_gates": [
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6",
+        "V7",
+        "V9"
+      ],
+      "advisory_gates": [
+        "V8"
+      ],
+      "high_similarity_pairs": 0,
+      "max_pair_similarity": 0.2442,
+      "similarity_threshold": 0.85,
+      "mean_field_coverage": 0.2917,
+      "source_datasets": [
+        "marcodsn/SPB-2508"
+      ],
+      "source_verified_records": 150,
+      "generated_field_count": 0
+    }
+  },
+  "output": "data/library/personas.real.jsonl",
+  "output_sha256": "66b46c28847f1b0b2b4fef542b17cace34baa26c47ffeb30795d02dcb86a7b00",
+  "passed": true,
+  "warnings": []
+}

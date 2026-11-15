@@ -1,0 +1,14 @@
+{
+  "library": "data/library/personas.jsonl",
+  "library_records": 150,
+  "example_agents": 5,
+  "turns_per_agent": 4,
+  "actions_written": 20,
+  "distinct_prompt_hashes": 20,
+  "distinct_system_prompts": 5,
+  "all_system_prompts_distinct": true,
+  "persona_unchanged": true,
+  "logged_actions": 20,
+  "output": "examples/outputs/example_agents.jsonl",
+  "note": "Offline deterministic mock backend. Mechanism demonstration, NOT an anthropomorphism claim."
+}
