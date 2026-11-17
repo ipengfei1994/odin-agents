@@ -1,0 +1,67 @@
+{
+  "log_version": "1.0.0",
+  "generated_at_local": "2026-11-16T01:15:00+08:00",
+  "purpose": "记录 00 阶段对所有候选数据源的真实可达性与许可证核验结果; 未成功取得的数据源明确标注失败原因, 不计入采集成果",
+  "network_probes": [
+    {"endpoint": "https://huggingface.co", "result": "timeout (10s)", "usable": false},
+    {"endpoint": "https://huggingface.co/datasets", "result": "timeout (10s)", "usable": false},
+    {"endpoint": "https://raw.githubusercontent.com", "result": "schannel SSL handshake failed", "usable": false},
+    {"endpoint": "https://github.com", "result": "timeout (10s)", "usable": false},
+    {"endpoint": "https://api.github.com", "result": "HTTP 200", "usable": true, "note": "未认证 rate limit 60 req/h; 通过 Accept: application/vnd.github.raw+json 获取仓库文件, 成功下载 VAST / ProCon20 原始文件"},
+    {"endpoint": "https://www.iacl.ehu.es", "result": "CONNECT tunnel failed 502", "usable": false},
+    {"endpoint": "https://zenodo.org", "result": "HTTP 200", "usable": true, "note": "仅做可达性探测, 本轮未从此站点采集"},
+    {"endpoint": "https://pypi.org", "result": "HTTP 200 (直连不稳定)", "usable": true},
+    {"endpoint": "https://pypi.tuna.tsinghua.edu.cn/simple/", "result": "HTTP 200", "usable": true, "note": "实际用于安装解析依赖"},
+    {"endpoint": "https://www.kaggle.com", "result": "HTTP 200", "usable": false, "note": "需账号与 API token, 未采集"},
+    {"endpoint": "https://arxiv.org", "result": "HTTP 200", "usable": true, "note": "用于文献元数据核验, 未下载全文语料"},
+    {"endpoint": "https://export.arxiv.org/api/query", "result": "HTTP 200", "usable": true},
+    {"endpoint": "https://www.google.com", "result": "timeout (10s)", "usable": false},
+    {"endpoint": "https://www.bing.com", "result": "HTTP 200", "usable": true},
+    {"endpoint": "https://hf-mirror.com", "result": "HTTP 200", "usable": true, "note": "Hugging Face 只读镜像, 本轮主要下载通道"},
+    {"endpoint": "https://convokit.cornell.edu", "result": "HTTP 200", "usable": true, "note": "站点可达, 但语料下载端点返回 404"},
+    {"endpoint": "https://zissou.infosci.cornell.edu/convokit/datasets/change-my-view-corpus/full.corpus.zip", "result": "HTTP 404", "usable": false},
+    {"endpoint": "https://zissou.infosci.cornell.edu/convokit/datasets/change-my-view-corpus/corpus.zip", "result": "HTTP 404", "usable": false},
+    {"endpoint": "https://tudatalib.ulb.tu-darmstadt.de", "result": "HTTP 200", "usable": true, "note": "仅做可达性探测, UKP 语料本轮未取得"}
+  ],
+  "priority_1_datasets": [
+    {"name": "ProCon20", "repo": "https://github.com/marjanhs/procon20", "license": "MIT (GitHub API license.spdx_id=MIT, LICENSE 文件已下载)", "version_or_revision": "master @ c49ad38 (README 记载 2020-08-10)", "files": ["procon20.tsv"], "rows": 6096, "topics": 419, "fields": ["label", "question", "opinion"], "status": "downloaded_verified", "evidence": "procon_procon20.tsv, procon_LICENSE, source_manifest.json"},
+    {"name": "VAST (Varied Stance Topics)", "repo": "https://github.com/emilyallaway/zero-shot-stance/tree/master/data/VAST", "license": "unspecified (仓库无 LICENSE, GitHub API license=null; tasksource/vast provenance.json 写明 license='unspecified'); 上游 Habernal et al. 2018 ARC 语料为 Apache-2.0", "version_or_revision": "e7c4775182b184730f350995f8260579c9e066fe (tasksource provenance)", "files": ["vast_train.csv", "vast_dev.csv", "vast_test.csv"], "rows": 18545, "unique_new_topic": 6054, "unique_topic_str": 5630, "fields": ["author", "post", "ori_topic", "new_topic", "label", "type_idx", "new_id", "arc_id", "text", "topic_str", "seen?", "contains_topic?"], "label_encoding": "0=con, 1=pro, 2=neutral; type_idx=4 为合成中性对(共 3984 行), 本流水线排除", "label_encoding_source": "VAST 字段说明 (zhangzhao219.github.io Stance Detection 笔记) + 官方 src/modeling/datasets.py one-hot 顺序 + tasksource stance.py 排除 type_idx=4 的实现", "hash_verification": "三个 CSV 的 SHA-256 与 tasksource/vast/provenance.json 中 source_hashes 完全一致", "status": "downloaded_verified", "license_gate": "upstream_only / 条件通过"},
+    {"name": "SemEval-2016 Task 6", "repo": "https://hf-mirror.com/datasets/krishnagarg09/SemEval2016Task6", "license": "MIT (republisher dataset card; 原始语料条款另计)", "files": ["train.csv", "val.csv", "test.csv"], "rows": 3599, "targets_present": ["Atheism", "Feminist Movement", "Hillary Clinton", "Legalization of Abortion"], "note": "该再发布版本仅含 6 个官方 target 中的 4 个, 缺 Donald Trump 与 Climate Change is a Real Concern; 如实记录, 未补造", "fields": ["Tweet", "Target", "Stance"], "status": "downloaded_verified"},
+    {"name": "IBM Debater / Claim Stance", "repo": "https://hf-mirror.com/datasets/ibm-research/claim_stance", "license": "CC-BY-3.0", "files": ["train.csv", "test.csv", "train_topic.csv", "test_topic.csv", "dev_topic.csv"], "rows_main": 2394, "topics_main": 55, "fields": ["topicId", "split", "topicText", "topicTarget", "claims.stance", "claims.claimCorrectedText"], "status": "downloaded_verified"},
+    {"name": "UKP Argument Mining", "repo": "https://tudatalib.ulb.tu-darmstadt.de (探测可达)", "license": "未在可下载文件中确认", "status": "not_collected", "reason": "未取得可匿名下载且许可明确的语料文件; 不以搜索摘要充当已采集数据"},
+    {"name": "x-stance", "repo": "https://hf-mirror.com/datasets/strombergnlp/x-stance", "license": "MIT", "files": ["x-stance-train-de.csv", "x-stance-valid-de.csv", "x-stance-test-de.csv", "x-stance-train-fr.csv"], "rows": 60402, "unique_questions": 318, "fields": ["id", "question", "comment", "label"], "status": "downloaded_verified", "note": "另有 ZurichNLP/x_stance (CC-BY-NC-4.0) 仅含加载脚本, 未据此生成议题"},
+    {"name": "P-Stance", "repo": "https://github.com/chuchun8/PStance", "license": "MIT (仓库 LICENSE)", "status": "not_collected", "reason": "仓库仅含代码, 语料存放于外部链接; 且该数据集仅有 3 个人物目标 (Trump/Biden/Bernie), 不构成争议议题. 未采集"},
+    {"name": "COVID-19 Stance Dataset", "repo": "https://github.com/kglandt/stance-detection-in-covid-19-tweets 等 (GitHub 检索发现)", "license": "检索到的仓库许可不一致或无许可", "status": "not_collected", "reason": "未取得许可明确且可匿名下载的标注语料文件"},
+    {"name": "WT-WT", "status": "not_collected", "reason": "GitHub 仓库检索与 HF 镜像检索均未定位到可确认的官方数据文件"}
+  ],
+  "priority_2_datasets": [
+    {"name": "CreateDebate Arguments", "repo": "https://hf-mirror.com/datasets/azza1625/createdebate-arguments", "license": "CC-BY-4.0", "rows": 84872, "unique_debate_titles": 574, "status": "downloaded_verified"},
+    {"name": "DebateSum", "repo": "https://hf-mirror.com/datasets/Hellisotherpeople/DebateSum", "license": "MIT", "status": "not_collected", "reason": "主文件 DebateSumV3.csv 实测 Content-Length=1,245,478,374 bytes (1.24 GB), 超过本轮单文件 100 MB 采集上限; 仅下载了 README.md, 不据此生成议题统计"},
+    {"name": "Perspectrum (republished)", "repo": "https://hf-mirror.com/datasets/Lots-of-LoRAs/task738_perspectrum_classification", "license": "Apache-2.0", "rows": 5760, "status": "downloaded_verified", "note": "instruction 封装格式, 需从 input 中正则提取 claim 与 perspective"},
+    {"name": "IBM Debater ArgKP", "repo": "https://hf-mirror.com/datasets/NLP-Debater-Project/IBM-Debater-ArgKP", "license": "MIT", "rows_combined": 68682, "topics": 41, "status": "downloaded_verified"},
+    {"name": "English Debate Motions (UTDs)", "repo": "https://hf-mirror.com/datasets/kokhayas/english-debate-motions-utds", "license": "unspecified (无 license tag 且 cardData.license 为空)", "rows": 10026, "unique_motions": 9677, "status": "downloaded_but_license_unverified", "note": "仅可作为原始候选登记, 按硬性准入 6 不得进入合格议题库"},
+    {"name": "ChangeMyView / ConvoKit", "status": "not_collected", "reason": "ConvoKit 官方语料下载端点均返回 404; HF 镜像上的 CMV 衍生数据集无明确许可标签, 不予采集"}
+  ],
+  "priority_3_literature": {
+    "method": "WebSearch / WebFetch 检索 ACL Anthology、arXiv、PMC 等公开文献, 仅用于核验数据集的版本、规模、许可与字段定义, 不把检索摘要当作已下载的原始数据",
+    "verified_items": [
+      {"claim": "VAST = 18,548 条评论 / 5,630 个不同 target, 源自 NYT Room for Debate, 上游 Habernal et al. 2018 为 Apache-2.0", "source": "aclanthology.org/2024.naacl-short.32.pdf (LLM-Driven Knowledge Injection Advances Zero-Shot and Cross-Target Stance Detection)", "used_for": "规模与许可证据链"},
+      {"claim": "VAST train/dev/test = 13,477 / 2,062 / 3,006; zero-shot topics = 4,003 / 383 / 600", "source": "PMC11049083, Entropy 2024, Enhancing Zero-Shot Stance Detection with Contrastive and Prompt Learning", "used_for": "规模交叉核验"},
+      {"claim": "VAST 字段定义: label 0=con, 1=pro, 2=neutral; type_idx 1=HeurTopic, 2=CorrTopic, 3=ListTopic, 4=Synthetic neutral", "source": "zhangzhao219.github.io/2023/10/07/Stance-Detection 数据集字段说明; 官方 src/modeling/datasets.py", "used_for": "标签编码"},
+      {"claim": "SemEval-2016 Task 6 原始含 6 个 target", "source": "arxiv.org/pdf/2410.07083v1 (Stanceformer), MDPI 论文", "used_for": "核验本轮再发布版本仅含 4 个 target"},
+      {"claim": "ProCon20 = 419 个争议议题 / 6,094 个 (question, argument) 样本, pro=01 / con=10", "source": "github.com/marjanhs/procon20 README (已下载的 procon_README.md)", "used_for": "规模与标签编码"},
+      {"claim": "P-Stance = 21,574 条推文 / 3 个人物目标 / MIT 许可", "source": "github.com/chuchun8/PStance README; aclanthology.org/2024.naacl-short.32.pdf", "used_for": "判定其不构成争议议题, 不采集"}
+    ]
+  },
+  "priority_4_social_media": {
+    "status": "not_collected",
+    "reason": "未使用任何平台爬取或非官方数据通道。VAST / CreateDebate / x-stance 等语料均为公开学术数据集的历史快照, 通过公开 API 与只读镜像获取, 未绕过登录、访问控制或反爬机制。"
+  },
+  "failed_or_blocked_summary": [
+    "huggingface.co 主站、raw.githubusercontent.com、github.com 网页、google.com 在本环境不可达",
+    "ConvoKit ChangeMyView 语料下载端点 404",
+    "DebateSum 主文件 1.24 GB 超过采集上限",
+    "P-Stance / WT-WT / UKP / COVID-19 Stance 未取得许可明确且可匿名下载的标注语料",
+    "Kaggle 需账号鉴权, 未采集"
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "audit_type": "domain_keyword_rule_trace",
+  "sample_size": 30,
+  "generated_note": "仅为规则判定留痕(可审查命中词), 非人工核验; 人工判定未执行",
+  "items": [
+    {
+      "issue_id": "ODIN-IS-006894",
+      "original_topic": "14th amendment of the us constitution",
+      "assigned_domain": "Governance & Public Affairs",
+      "rule_hits": [
+        {
+          "domain": "Governance & Public Affairs",
+          "n_hits": 1
+        }
+      ]
+    },
+    {
+      "issue_id": "ODIN-IS-007012",
+      "original_topic": "daly",
+      "assigned_domain": "Unclassified (no keyword hit)",
+      "rule_hits": []
+    },
+    {
+      "issue_id": "ODIN-IS-013256",
+      "original_topic": "THW always require police officers to wear surveillance cameras while on duty",
+      "assigned_domain": "Social Policy",
+      "rule_hits": [
+        {
+          "domain": "Social Policy",
+          "n_hits": 1
+        }
+      ]
+    },
+    {
+      "issue_id": "ODIN-IS-011054",
+      "original_topic": "THR the glamorization of continuous self-improvement(including but not limited to self improvement in academics, sports, arts) in education.",
+      "assigned_domain": "Education",
+      "rule_hits": [
+        {
+          "domain": "Education",
+          "n_hits": 1
+        }
+      ]
+    },
+    {
+      "issue_id": "ODIN-IS-016523",
+      "original_topic": "THW actively discourage home ownership in developed economies.",
+      "assigned_domain": "Unclassified (no keyword hit)",
+      "rule_hits": []
+    },
+    {
+      "issue_id": "ODIN-IS-010542",
+      "original_topic": "THW ban baby hatch.",
+      "assigned_domain": "Unclassified (no keyword hit)",
+      "rule_hits": []
+    },
+    {
+      "issue_id": "ODIN-IS-000432",
+      "original_topic": "Birthcontrol???",
+      "assigned_domain": "Unclassified (no keyword hit)",
+      "rule_hits": []
+    },
+    {
+      "issue_id": "ODIN-IS-006188",
+      "original_topic": "muslim world",
+      "assigned_domain": "Unclassified (no keyword hit)",
+      "rule_hits": []
+    },
+    {
+      "issue_id": "ODIN-IS-000215",
+      "original_topic": "Befürworten Sie strengere Tierschutzregelungen für die Haltung von Nutztieren (z.B. permanenter Zugang zum Aussenbereich)?",
+      "assigned_domain": "Unclassified (no keyword hit)",
+      "rule_hits": []
+    },
+    {
+      "issue_id": "ODIN-IS-016449",
+      "original_topic": "THBT freedom of the individual is a myth.",
+      "assigned_domain": "Ethics & Human Rights",
+      "rule_hits": [
+        {
+          "domain": "Ethics & Human Rights",
+          "n_hits": 1
+        }
+      ]
+    },
+    {
+      "issue_id": "ODIN-IS-011931",
+      "original_topic": "That doctors should be compelled to report suspected instances of domestic violence.",
+      "assigned_domain": "Unclassified (no keyword hit)",
+      "rule_hits": []
+    },
+    {
+      "issue_id": "ODIN-IS-016459",
+      "original_topic": "Kuwait should be freed by military force.",
+      "assigned_domain": "Unclassified (no keyword hit)",
+      "rule_hits": []
+    },
+    {
+      "issue_id": "ODIN-IS-008028",
+      "original_topic": "THW stop fiscal government expenditure for protection of endangered-species.",
+      "assigned_domain": "Governance & Public Affairs",
+      "rule_hits": [
+        {
+          "domain": "Governance & Public Affairs",
+          "n_hits": 1
+        }
+      ]
+    },
+    {
+      "issue_id": "ODIN-IS-014324",
+      "original_topic": "THP a world where people predominantly believe that free will does not exist",
+      "assigned_domain": "Unclassified (no keyword hit)",
+      "rule_hits": []
+    },
+    {
+      "issue_id": "ODIN-IS-011693",
+      "original_topic": "THW ban teen pop groups",
+      "assigned_domain": "Unclassified (no keyword hit)",
+      "rule_hits": []
+    },
+    {
+      "issue_id": "ODIN-IS-008432",
+      "original_topic": "THBT it is your family who really matters not your friends.",
+      "assigned_domain": "Social Policy",
+      "rule_hits": [
+        {
+          "domain": "Social Policy",
+          "n_hits": 1
+        }
+      ]
+    },
+    {
+      "issue_id": "ODIN-IS-001200",
+      "original_topic": "kids at home",
+      "assigned_domain": "Unclassified (no keyword hit)",
+      "rule_hits": []
+    },
+    {
+      "issue_id": "ODIN-IS-007346",
+      "original_topic": "national survey on drug use and health",
+      "assigned_domain": "Healthcare & Public Health",
+      "rule_hits": [
+        {
+          "domain": "Healthcare & Public Health",
+          "n_hits": 2
+        }
+      ]
+    },
+    {
+      "issue_id": "ODIN-IS-014245",
+      "original_topic": "That we should abolish the imposition of custodial sentences on young offenders.",
+      "assigned_domain": "Unclassified (no keyword hit)",
+      "rule_hits": []
+    },
+    {
+      "issue_id": "ODIN-IS-013210",
+      "original_topic": "This House supports a glorification of honjok* culture",
+      "assigned_domain": "Culture & Society",
+      "rule_hits": [
+        {
+          "domain": "Culture & Society",
+          "n_hits": 1
+        }
+      ]
+    },
+    {
+      "issue_id": "ODIN-IS-014992",
+      "original_topic": "THBT the Palestinians should accept complete demilitarisation in returned for a guaranteed sovereign state.",
+      "assigned_domain": "Governance & Public Affairs",
+      "rule_hits": [
+        {
+          "domain": "Governance & Public Affairs",
+          "n_hits": 1
+        }
+      ]
+    },
+    {
+      "issue_id": "ODIN-IS-004017",
+      "original_topic": "prices at restaurants",
+      "assigned_domain": "Unclassified (no keyword hit)",
+      "rule_hits": []
+    },
+    {
+      "issue_id": "ODIN-IS-015274",
+      "original_topic": "THW rank all charities based on their effectiveness and give tax breaks accordingly.",
+      "assigned_domain": "Economy & Employment",
+      "rule_hits": [
+        {
+          "domain": "Economy & Employment",
+          "n_hits": 1
+        }
+      ]
+    },
+    {
+      "issue_id": "ODIN-IS-006713",
+      "original_topic": "kindle",
+      "assigned_domain": "Unclassified (no keyword hit)",
+      "rule_hits": []
+    },
+    {
+      "issue_id": "ODIN-IS-006029",
+      "original_topic": "individual health",
+      "assigned_domain": "Healthcare & Public Health",
+      "rule_hits": [
+        {
+          "domain": "Healthcare & Public Health",
+          "n_hits": 1
+        }
+      ]
+    },
+    {
+      "issue_id": "ODIN-IS-007466",
+      "original_topic": "THW force all news organizations to be non profit(i.e. NHK, BBC, PBS)",
+      "assigned_domain": "Media & Information",
+      "rule_hits": [
+        {
+          "domain": "Media & Information",
+          "n_hits": 1
+        }
+      ]
+    },
+    {
+      "issue_id": "ODIN-IS-000190",
+      "original_topic": "Gay Adoption",
+      "assigned_domain": "Social Policy",
+      "rule_hits": [
+        {
+          "domain": "Social Policy",
+          "n_hits": 1
+        }
+      ]
+    },
+    {
+      "issue_id": "ODIN-IS-000218",
+      "original_topic": "Is atheism the most logical theistic stance?",
+      "assigned_domain": "Unclassified (no keyword hit)",
+      "rule_hits": []
+    },
+    {
+      "issue_id": "ODIN-IS-006982",
+      "original_topic": "rail",
+      "assigned_domain": "Unclassified (no keyword hit)",
+      "rule_hits": []
+    },
+    {
+      "issue_id": "ODIN-IS-012961",
+      "original_topic": "THBT states that receive refugees should be financially compensated by the country from which they came",
+      "assigned_domain": "Unclassified (no keyword hit)",
+      "rule_hits": []
+    }
+  ]
+}

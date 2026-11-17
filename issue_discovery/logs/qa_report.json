@@ -1,0 +1,134 @@
+{
+  "qa_version": "1.0.0",
+  "generated_at_utc": "2026-11-15T17:50:42.986556+00:00",
+  "files": [
+    {
+      "file": "issue_candidates_raw.csv",
+      "exists": true,
+      "bytes": 21092739
+    },
+    {
+      "file": "issue_database.csv",
+      "exists": true,
+      "bytes": 26981337
+    },
+    {
+      "file": "issue_evaluation.xlsx",
+      "exists": true,
+      "bytes": 5097292
+    },
+    {
+      "file": "issue_evidence.jsonl",
+      "exists": true,
+      "bytes": 66274227
+    },
+    {
+      "file": "issue_excluded.csv",
+      "exists": true,
+      "bytes": 8452515
+    },
+    {
+      "file": "issue_research_report.html",
+      "exists": true,
+      "bytes": 538994
+    },
+    {
+      "file": "issue_input_package.json",
+      "exists": true,
+      "bytes": 1160244
+    }
+  ],
+  "consistency": {
+    "raw_rows_match_stats": true,
+    "db_rows_match_stats": true,
+    "excluded_rows_match_stats": true,
+    "evidence_lines_match_db": true,
+    "pkg_count_match_recommended": true,
+    "no_fabricated_stance_proportions": true,
+    "B3_all_NA": true,
+    "manual_verification_all_false": true,
+    "model_inferred_labels_all_false": true,
+    "no_agent_opinions_in_package": true
+  },
+  "all_pass": true,
+  "stats": {
+    "raw_candidates": 17637,
+    "after_dedup": 16545,
+    "admission": {
+      "pass": 1290,
+      "fail": 15135,
+      "conditional": 120
+    },
+    "strict_pass": 1290,
+    "grades_all": {
+      "C": 1371,
+      "B": 303,
+      "D": 14871
+    },
+    "grades_eligible": {
+      "C": 1046,
+      "B": 295,
+      "D": 69
+    },
+    "recommended": 293,
+    "domains": {
+      "Culture & Society": 861,
+      "Unclassified (no keyword hit)": 9896,
+      "Healthcare & Public Health": 537,
+      "Social Policy": 750,
+      "Governance & Public Affairs": 1618,
+      "Science & Innovation": 172,
+      "Education": 729,
+      "Environment & Climate": 289,
+      "Technology & AI": 278,
+      "Ethics & Human Rights": 315,
+      "Economy & Employment": 773,
+      "Media & Information": 327
+    },
+    "domains_strict": {
+      "Culture & Society": 84,
+      "Unclassified (no keyword hit)": 817,
+      "Healthcare & Public Health": 65,
+      "Social Policy": 75,
+      "Governance & Public Affairs": 111,
+      "Science & Innovation": 10,
+      "Education": 40,
+      "Environment & Climate": 32,
+      "Technology & AI": 16,
+      "Ethics & Human Rights": 14,
+      "Economy & Employment": 17,
+      "Media & Information": 9
+    },
+    "by_dataset_raw": {
+      "VAST": 6053,
+      "PROCON20": 419,
+      "IBM_CLAIM_STANCE": 55,
+      "SEMEVAL2016T6": 4,
+      "XSTANCE": 318,
+      "CREATEDEBATE": 574,
+      "IBM_ARGKP": 41,
+      "PERSPECTRUM": 496,
+      "UTDS_MOTIONS": 9677
+    },
+    "by_dataset_strict": {
+      "CREATEDEBATE": 491,
+      "XSTANCE": 291,
+      "SEMEVAL2016T6": 3,
+      "IBM_ARGKP": 35,
+      "IBM_CLAIM_STANCE": 44,
+      "PERSPECTRUM": 184,
+      "PROCON20": 242
+    },
+    "excluded": 15135,
+    "exclusion_reason_counts": {
+      "G1_core_question_clear": 1096,
+      "G4_single_object": 93,
+      "G5_no_leading_wording": 32,
+      "G6_license_verified": 9137,
+      "G2_stance_distinguishable": 14646,
+      "G7_sufficient_evidence": 14851
+    },
+    "macro_f1_computed_count": 400,
+    "dedup_method": "char_wb_3-5gram_tfidf_cosine>=0.90_same_language"
+  }
+}
