@@ -1,0 +1,11 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000002
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Gemäss dem Konzept der integrativen Schule werden Kinder mit Lernschwierigkeiten
+  oder Behinderungen grundsätzlich in regulären Schulklassen unterrichtet. Befürworten
+  Sie dies?
+description: Gemäss dem Konzept der integrativen Schule werden Kinder mit Lernschwierigkeiten
+  oder Behinderungen grundsätzlich in regulären Schulklassen unterrichtet. Befürworten
+  Sie dies? | issue_key=ODIN-IS-F15C845C6E | source=XSTANCE | evidence_pairs=1344
+  | score=76.6 | B3=NA
+context_timeline: []

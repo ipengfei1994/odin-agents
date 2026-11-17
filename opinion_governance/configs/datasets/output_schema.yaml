@@ -1,0 +1,498 @@
+# ODIN Sprint 6 输出字段说明（字段字典 / dataset manifest）
+# 风格参考：manifest.yaml 的 apiVersion / plugin / runtime / output.tableCode / output.schema
+# 本数据集有多张表，因此扩展为 output.tables；每张表的 schema 仍是扁平的
+# {name, label, type} 字段列表，公共溯源列通过 extends: commonSchema 复用。
+# 本文件仅是字段设计说明：不参与运行、不写入 data/output/，不改变任何既有输出形式。
+# 字段名与顺序对应 src/odin_social/storage/schema.py 的 TABLE_COLUMNS。
+
+apiVersion: v1
+plugin:
+  id: odin.sprint6.governance_transition_dataset
+  name: ODIN Sprint 6 实验对照与治理训练数据集
+  version: 1.0.0
+  type: dataset
+runtime:
+  kind: python
+  version: ">=3.10"
+  entrypoint: python -m odin_social.cli run-experiment
+  config: configs/experiments/sprint6_design.yaml
+  timeout: 600
+output:
+  tableCode: governance_transitions
+  root: data/output/sprint6
+  formats: [jsonl, parquet, json]
+  primaryMetric: polarization_score.score
+  # type 取值：string / number(整数) / decimal(浮点) / boolean / datetime / json
+  # json 字段在 JSONL 中为原生 dict 或 list，导出 Parquet 时统一序列化为 JSON 字符串。
+  # 缺失值一律写 null，不补 0；NaN 与 Inf 也写 null。
+  typeLegend:
+    string: 文本或哈希字符串
+    number: 整数
+    decimal: 浮点数
+    boolean: 布尔值
+    datetime: ISO 8601 时间字符串
+    json: 原生 dict 或 list 的嵌套对象或数组
+  commonSchema: &common_schema
+    - {name: schema_version, label: 结构版本, type: string}
+    - {name: experiment_id, label: 实验ID, type: string}
+    - {name: design_id, label: 实验设计ID, type: string}
+    - {name: run_id, label: 运行ID, type: string}
+    - {name: arm_id, label: 实验组ID, type: string}
+    - {name: group_id, label: 分组ID, type: string}
+    - {name: seed, label: 主随机种子, type: number}
+    - {name: repeat_index, label: 重复序号, type: number}
+    - {name: step, label: 轮次, type: number}
+  tables:
+    - tableCode: governance_transitions
+      label: 治理训练转移样本
+      description: 主输出；(s_t, a_t, r_t, s_t+1, done) 一行一样本，no_op 也生成且标记
+      primaryKey: [transition_id]
+      extends: commonSchema
+      files: {jsonl: governance_transitions.jsonl, parquet: governance_transitions.parquet}
+      aliases: [transitions.jsonl, transitions.parquet]
+      schema:
+        - {name: transition_id, label: 转移样本ID, type: string, primaryKey: true}
+        - {name: decision_id, label: 治理决策ID, type: string}
+        - {name: action_id, label: 治理动作ID, type: string}
+        - {name: policy_id, label: 策略ID, type: string}
+        - {name: strategy_id, label: 治理手段ID, type: string}
+        - {name: action_type, label: 动作类型, type: string}
+        - {name: is_no_op, label: 是否空动作, type: boolean}
+        - {name: observation, label: 决策时可见观测, type: json}
+        - {name: action, label: 实际执行动作, type: json}
+        - {name: next_observation, label: 下一轮观测, type: json}
+        - {name: reward_components, label: 奖励分项, type: json}
+        - {name: reward, label: 合成奖励, type: decimal}
+        - {name: done, label: 是否终止轮, type: boolean}
+        - {name: action_effective_step, label: 动作生效轮次, type: number}
+        - {name: action_applied_at_step, label: 动作实际执行轮次, type: number}
+        - {name: feedback_window_start, label: 反馈窗口起点, type: number}
+        - {name: feedback_window_end, label: 反馈窗口终点, type: number}
+        - {name: feedback_valid, label: 反馈窗口是否满足, type: boolean}
+        - {name: feedback, label: 反馈分项, type: json}
+        - {name: full_state_ref, label: 决策时完整状态引用, type: string}
+        - {name: next_full_state_ref, label: 下一轮完整状态引用, type: string}
+        - {name: metric_version, label: 指标公式版本, type: string}
+        - {name: model_version, label: 意见模型版本, type: string}
+        - {name: rule_version, label: 预警规则版本, type: string}
+        - {name: data_version, label: 数据集版本, type: string}
+        - {name: source, label: 数据来源, type: string}
+        - {name: observation_id, label: 决策观测ID, type: string}
+        - {name: next_observation_id, label: 下一轮观测ID, type: string}
+        - {name: state_id, label: 决策时状态ID, type: string}
+        - {name: next_state_id, label: 下一轮状态ID, type: string}
+    - tableCode: experiment_manifest
+      label: 每次运行的可复现性清单
+      primaryKey: [run_id]
+      extends: commonSchema
+      files: {jsonl: experiment_manifest.jsonl, parquet: null}
+      schema:
+        - {name: config_hash, label: 组合配置哈希, type: string}
+        - {name: design_hash, label: 实验设计哈希, type: string}
+        - {name: root_config_path, label: M01根配置路径, type: string}
+        - {name: config_snapshot, label: 完整配置快照, type: json}
+        - {name: persona_library_sha256, label: Persona库哈希, type: string}
+        - {name: dimension_schema_id, label: 意见维度SchemaID, type: string}
+        - {name: issue_id, label: 议题ID, type: string}
+        - {name: network_seed, label: 网络子流种子, type: number}
+        - {name: opinion_init_seed, label: 意见初始化子流种子, type: number}
+        - {name: feed_sampling_seed, label: Feed抽样子流种子, type: number}
+        - {name: governance_seed, label: 治理子流种子, type: number}
+        - {name: opinion_update_seed, label: 意见更新子流种子, type: number}
+        - {name: seed_derivation, label: 种子派生规则, type: string}
+        - {name: model_name, label: 意见模型名称, type: string}
+        - {name: model_version, label: 意见模型版本, type: string}
+        - {name: metric_versions, label: 指标公式版本表, type: json}
+        - {name: warning_model_version, label: 预警模型版本, type: string}
+        - {name: threshold_config_version, label: 预警阈值版本, type: string}
+        - {name: policy_versions, label: 策略版本表, type: json}
+        - {name: python_version, label: Python版本, type: string}
+        - {name: dependency_versions, label: 关键依赖版本, type: json}
+        - {name: code_commit, label: 代码commit, type: string}
+        - {name: started_at, label: 开始时间, type: datetime}
+        - {name: ended_at, label: 结束时间, type: datetime}
+        - {name: failures, label: 失败记录, type: json}
+        - {name: group_label_source, label: 群体标签来源, type: string}
+        - {name: random_stream_rule, label: 随机流使用口径, type: string}
+        - {name: run_count, label: 本清单对应运行数, type: number}
+        - {name: rounds, label: 总轮数, type: number}
+    - tableCode: agent_static_ref
+      label: Agent静态身份引用
+      extends: commonSchema
+      files: {jsonl: agent_static_ref.jsonl, parquet: null}
+      schema:
+        - {name: agent_id, label: AgentID, type: string}
+        - {name: persona_hash, label: Persona记录哈希, type: string}
+        - {name: persona_schema_version, label: PersonaSchema版本, type: string}
+        - {name: group_label, label: 预先注册群体标签, type: string}
+        - {name: source, label: 静态来源说明, type: string}
+    - tableCode: step_state
+      label: 逐轮状态索引与决策时观测
+      primaryKey: [run_id, step]
+      extends: commonSchema
+      files: {jsonl: step_state.jsonl, parquet: step_state.parquet}
+      schema:
+        - {name: state_id, label: 状态ID, type: string}
+        - {name: state_hash, label: 状态哈希, type: string}
+        - {name: snapshot_ref, label: 完整状态快照引用, type: string}
+        - {name: opinion_hash, label: 意见矩阵哈希, type: string}
+        - {name: network_version, label: 网络版本, type: string}
+        - {name: feed_version, label: Feed环境版本, type: string}
+        - {name: model_name, label: 意见模型名称, type: string}
+        - {name: model_version, label: 意见模型版本, type: string}
+        - {name: metric_versions, label: 指标公式版本表, type: json}
+        - {name: formula_refs, label: 公式引用表, type: json}
+        - {name: warning_state, label: 预警状态, type: string}
+        - {name: warning_score, label: 预警风险分, type: decimal}
+        - {name: warning_level, label: 预警等级, type: string}
+        - {name: warning_id, label: 预警ID, type: string}
+        - {name: action_id, label: 本轮决策对应动作ID, type: string}
+        - {name: decision_id, label: 本轮决策ID, type: string}
+        - {name: effective_from_step, label: 动作生效轮次, type: number}
+        - {name: environment_hash, label: 治理环境哈希, type: string}
+        - {name: active_action_ids, label: 生效中的动作ID, type: json}
+        - {name: observation, label: 决策时可见观测, type: json}
+        - {name: observation_id, label: 观测ID, type: string}
+        - {name: opinion_summary, label: 意见摘要, type: json}
+        - {name: network_summary, label: 网络摘要, type: json}
+        - {name: exposure_summary, label: 上一轮曝光摘要, type: json}
+        - {name: is_terminal, label: 是否终态轮, type: boolean}
+    - tableCode: agent_state
+      label: 逐轮逐Agent意见与度数
+      extends: commonSchema
+      files: {jsonl: agent_state.jsonl, parquet: agent_state.parquet}
+      schema:
+        - {name: agent_id, label: AgentID, type: string}
+        - {name: group_label, label: 群体标签, type: string}
+        - {name: opinion_vector, label: 意见向量, type: json}
+        - {name: opinion_hash, label: 意见矩阵哈希, type: string}
+        - {name: network_degree_in, label: 入度, type: number}
+        - {name: network_degree_out, label: 出度, type: number}
+        - {name: exposure_count, label: 上一轮曝光次数, type: number}
+        - {name: state_id, label: 状态ID, type: string}
+    - tableCode: network_edges
+      label: 逐轮生效的关注边
+      extends: commonSchema
+      files: {jsonl: network_edges.jsonl, parquet: network_edges.parquet}
+      schema:
+        - {name: network_version, label: 网络版本, type: string}
+        - {name: source_id, label: 源AgentID, type: string}
+        - {name: target_id, label: 目标AgentID, type: string}
+        - {name: edge_type, label: 边类型, type: string}
+        - {name: weight, label: 边权重, type: decimal}
+        - {name: active, label: 是否生效, type: boolean}
+        - {name: is_bridge, label: 是否治理桥接边, type: boolean}
+        - {name: state_id, label: 状态ID, type: string}
+    - tableCode: platform_posts
+      label: 平台内容记录
+      extends: commonSchema
+      files: {jsonl: platform_posts.jsonl, parquet: null}
+      schema:
+        - {name: content_id, label: 内容ID, type: string}
+        - {name: author_id, label: 作者AgentID, type: string}
+        - {name: content_type, label: 内容类型, type: string}
+        - {name: text, label: 内容正文, type: string}
+        - {name: sequence, label: 内容序号, type: number}
+        - {name: issue_id, label: 议题ID, type: string}
+        - {name: parent_id, label: 父内容ID, type: string}
+    - tableCode: platform_actions
+      label: 普通社交动作执行结果
+      extends: commonSchema
+      files: {jsonl: platform_actions.jsonl, parquet: null}
+      schema:
+        - {name: event_id, label: 平台事件ID, type: string}
+        - {name: source_action_id, label: 来源动作ID, type: string}
+        - {name: actor_id, label: 行动AgentID, type: string}
+        - {name: action_type, label: 动作类型, type: string}
+        - {name: status, label: 执行状态, type: string}
+        - {name: target_id, label: 目标ID, type: string}
+        - {name: content_id, label: 关联内容ID, type: string}
+        - {name: created_content_id, label: 新建内容ID, type: string}
+        - {name: reason, label: 拒绝或说明原因, type: string}
+    - tableCode: exposure_log
+      label: 逐条Feed曝光记录
+      extends: commonSchema
+      files: {jsonl: exposure_log.jsonl, parquet: exposure_log.parquet}
+      schema:
+        - {name: exposure_id, label: 曝光ID, type: string}
+        - {name: viewer_id, label: 观看AgentID, type: string}
+        - {name: content_id, label: 内容ID, type: string}
+        - {name: author_id, label: 作者AgentID, type: string}
+        - {name: source_type, label: 曝光来源类型, type: string}
+        - {name: rank_in_feed, label: Feed内位次, type: number}
+        - {name: intervention_id, label: 治理干预ID, type: string}
+        - {name: ranking_policy_version, label: 排序策略版本, type: string}
+        - {name: was_opened, label: 是否打开, type: boolean}
+        - {name: was_interacted, label: 是否互动, type: boolean}
+        - {name: cross_group, label: 是否跨群体曝光, type: boolean}
+        - {name: feed_environment_hash, label: Feed环境哈希, type: string}
+    - tableCode: opinion_trajectory
+      label: 逐轮意见更新日志
+      primaryKey: [run_id, step]
+      extends: commonSchema
+      files: {jsonl: opinion_trajectory.jsonl, parquet: opinion_trajectory.parquet}
+      schema:
+        - {name: state_id, label: 更新前状态ID, type: string}
+        - {name: input_hash, label: 输入状态哈希, type: string}
+        - {name: output_hash, label: 输出状态哈希, type: string}
+        - {name: model_name, label: 意见模型名称, type: string}
+        - {name: model_version, label: 意见模型版本, type: string}
+        - {name: parameters_hash, label: 模型参数哈希, type: string}
+        - {name: exposure_refs, label: 曝光引用ID, type: json}
+        - {name: interaction_refs, label: 互动引用ID, type: json}
+        - {name: diagnostics, label: 更新诊断, type: json}
+        - {name: projections, label: 范围投影记录, type: json}
+        - {name: status, label: 更新状态, type: string}
+        - {name: errors, label: 更新错误, type: json}
+    - tableCode: social_state
+      label: 逐轮Feed与曝光汇总
+      extends: commonSchema
+      files: {jsonl: social_state.jsonl, parquet: social_state.parquet}
+      schema:
+        - {name: state_id, label: 状态ID, type: string}
+        - {name: environment_hash, label: 治理环境哈希, type: string}
+        - {name: feed_count, label: Feed条数, type: number}
+        - {name: exposure_count, label: 曝光条数, type: number}
+        - {name: unique_viewers, label: 观看Agent数, type: number}
+        - {name: intervention_exposure_count, label: 干预曝光条数, type: number}
+        - {name: cross_group_exposure_rate, label: 跨群体曝光率, type: decimal}
+        - {name: unlabeled_exposure_count, label: 缺少群体标签曝光数, type: number}
+        - {name: bridge_edge_count, label: 生效桥接边数, type: number}
+        - {name: active_action_ids, label: 生效中的动作ID, type: json}
+        - {name: applied_action_ids, label: 本轮应用的动作ID, type: json}
+        - {name: snapshot_ref, label: 完整状态快照引用, type: string}
+    - tableCode: polarization_metrics
+      label: 逐轮极化指标长表
+      extends: commonSchema
+      files: {jsonl: polarization_metrics.jsonl, parquet: polarization_metrics.parquet}
+      schema:
+        - {name: metric_id, label: 指标ID, type: string}
+        - {name: key, label: 指标分项键, type: string}
+        - {name: value, label: 指标值, type: decimal}
+        - {name: version, label: 指标公式版本, type: string}
+        - {name: formula_ref, label: 公式引用, type: string}
+        - {name: state_id, label: 状态ID, type: string}
+    - tableCode: warning_log
+      label: 逐轮预警结果
+      primaryKey: [run_id, step]
+      extends: commonSchema
+      files: {jsonl: warning_log.jsonl, parquet: warning_log.parquet}
+      schema:
+        - {name: warning_id, label: 预警ID, type: string}
+        - {name: status, label: 预警状态, type: string}
+        - {name: risk_score, label: 风险分, type: decimal}
+        - {name: risk_level, label: 风险等级, type: string}
+        - {name: triggered_rules, label: 命中的规则, type: json}
+        - {name: feature_values, label: 滚动特征值, type: json}
+        - {name: reasons, label: 判定理由, type: json}
+        - {name: warning_model_version, label: 预警模型版本, type: string}
+        - {name: threshold_config_version, label: 阈值配置版本, type: string}
+        - {name: evidence_sufficiency, label: 证据充分度, type: decimal}
+        - {name: state_id, label: 状态ID, type: string}
+    - tableCode: governance_decisions
+      label: 逐轮治理决策
+      primaryKey: [run_id, step]
+      extends: commonSchema
+      files: {jsonl: governance_decisions.jsonl, parquet: governance_decisions.parquet}
+      schema:
+        - {name: decision_id, label: 决策ID, type: string}
+        - {name: action_id, label: 关联动作ID, type: string}
+        - {name: policy_id, label: 策略ID, type: string}
+        - {name: policy_version, label: 策略版本, type: string}
+        - {name: strategy_id, label: 治理手段ID, type: string}
+        - {name: strategy_version, label: 治理手段版本, type: string}
+        - {name: action_type, label: 动作类型, type: string}
+        - {name: action_source, label: 动作来源, type: string}
+        - {name: execution_status, label: 执行状态, type: string}
+        - {name: planned_at_step, label: 决策轮次, type: number}
+        - {name: effective_from_step, label: 生效轮次, type: number}
+        - {name: duration_steps, label: 持续轮数, type: number}
+        - {name: ended_at_step, label: 结束轮次, type: number}
+        - {name: parameters, label: 动作参数, type: json}
+        - {name: target_agent_ids, label: 目标AgentID, type: json}
+        - {name: target_group_ids, label: 目标群体ID, type: json}
+        - {name: target_content_ids, label: 目标内容ID, type: json}
+        - {name: observation, label: 决策时可见观测, type: json}
+        - {name: observation_id, label: 观测ID, type: string}
+        - {name: state_id, label: 决策时状态ID, type: string}
+        - {name: next_state_id, label: 下一轮状态ID, type: string}
+        - {name: next_observation_id, label: 下一轮观测ID, type: string}
+        - {name: next_round, label: 下一轮轮次, type: number}
+        - {name: warning_id, label: 触发预警ID, type: string}
+        - {name: trigger_rules, label: 触发规则, type: json}
+        - {name: triggered, label: 策略是否触发, type: boolean}
+        - {name: is_no_op, label: 是否空动作, type: boolean}
+        - {name: changed_fields, label: 实际改变的环境变量, type: json}
+        - {name: before_environment_hash, label: 执行前环境哈希, type: string}
+        - {name: after_environment_hash, label: 执行后环境哈希, type: string}
+        - {name: applied_at_step, label: 实际执行轮次, type: number}
+        - {name: suppressed_reason, label: 抑制原因, type: string}
+    - tableCode: intervention_log
+      label: 治理动作全生命周期日志
+      primaryKey: [run_id, action_id]
+      extends: commonSchema
+      files: {jsonl: intervention_log.jsonl, parquet: intervention_log.parquet}
+      schema:
+        - {name: action_id, label: 动作ID, type: string}
+        - {name: decision_id, label: 决策ID, type: string}
+        - {name: policy_id, label: 策略ID, type: string}
+        - {name: status, label: 最终状态, type: string}
+        - {name: planned_at_step, label: 计划轮次, type: number}
+        - {name: effective_from_step, label: 生效轮次, type: number}
+        - {name: duration_steps, label: 持续轮数, type: number}
+        - {name: ended_at_step, label: 结束轮次, type: number}
+        - {name: applied_at_step, label: 实际执行轮次, type: number}
+        - {name: expired_at_step, label: 还原轮次, type: number}
+        - {name: changed_fields, label: 实际改变的环境变量, type: json}
+        - {name: before_environment_hash, label: 执行前环境哈希, type: string}
+        - {name: after_environment_hash, label: 执行后环境哈希, type: string}
+        - {name: status_history, label: 状态迁移历史, type: json}
+        - {name: result_summary, label: 执行结果摘要, type: json}
+        - {name: notes, label: 备注, type: json}
+    - tableCode: feedback
+      label: 动作前后单轮反馈分项
+      primaryKey: [feedback_id]
+      extends: commonSchema
+      files: {jsonl: feedback.jsonl, parquet: feedback.parquet}
+      schema:
+        - {name: action_id, label: 动作ID, type: string}
+        - {name: feedback_id, label: 反馈ID, type: string, primaryKey: true}
+        - {name: feedback_window_start, label: 反馈窗口起点, type: number}
+        - {name: feedback_window_end, label: 反馈窗口终点, type: number}
+        - {name: components, label: 反馈分项, type: json}
+        - {name: feedback_valid, label: 反馈是否有效, type: boolean}
+        - {name: notes, label: 口径说明, type: json}
+    - tableCode: event_log
+      label: 全链路事件流水
+      primaryKey: [event_id]
+      extends: commonSchema
+      files: {jsonl: event_log.jsonl, parquet: event_log.parquet}
+      schema:
+        - {name: event_id, label: 事件ID, type: string, primaryKey: true}
+        - {name: event_type, label: 事件类型, type: string}
+        - {name: payload, label: 事件载荷, type: json}
+        - {name: action_id, label: 关联动作ID, type: string}
+        - {name: state_id, label: 关联状态ID, type: string}
+        - {name: ref_id, label: 关联引用ID, type: string}
+  # 除主表以外的物理产物
+  files:
+    - {path: "<tableCode>.jsonl", label: 追加式主存储, format: jsonl}
+    - {path: "<tableCode>.parquet", label: 大表分析副本, format: parquet}
+    - {path: "transitions.jsonl", label: 转移样本别名, format: jsonl}
+    - {path: "transitions.parquet", label: 转移样本别名, format: parquet}
+    - {path: "experiment_summary.json", label: 实验汇总与组间比较, format: json}
+    - {path: "snapshots/<run_id>/state_XXXX.json", label: 完整状态快照, format: json}
+  # 嵌套字段展开说明（json 类型字段的内部键）
+  nestedFields:
+    observation:
+      label: 决策时可见观测（不含 next_ 前缀的未来信息）
+      keys:
+        - {name: observation_id, label: 观测ID, type: string}
+        - {name: state_id, label: 状态ID, type: string}
+        - {name: round, label: 轮次, type: number}
+        - {name: issue_context_version, label: 议题维度Schema版本, type: string}
+        - {name: population_summary, label: 人口与分组规模, type: json}
+        - {name: network_summary, label: 网络摘要, type: json}
+        - {name: exposure_summary, label: 上一轮曝光摘要, type: json}
+        - {name: opinion_summary, label: 意见均值与标准差, type: json}
+        - {name: polarization_metrics, label: 当轮极化指标, type: json}
+        - {name: warning_features, label: 当轮预警特征, type: json}
+        - {name: warning_score, label: 预警风险分, type: decimal}
+        - {name: warning_level, label: 预警等级, type: string}
+        - {name: warning_status, label: 预警状态, type: string}
+        - {name: warning_id, label: 预警ID, type: string}
+        - {name: previous_interventions, label: 历史已执行动作ID, type: json}
+        - {name: available_strategy_ids, label: 可用策略ID, type: json}
+        - {name: action_mask, label: 动作可用掩码, type: json}
+        - {name: environment_hash, label: 治理环境哈希, type: string}
+        - {name: active_action_ids, label: 生效中的动作ID, type: json}
+    action:
+      label: 实际执行的治理动作
+      keys:
+        - {name: action_id, label: 动作ID, type: string}
+        - {name: decision_id, label: 决策ID, type: string}
+        - {name: strategy_id, label: 治理手段ID, type: string}
+        - {name: strategy_version, label: 治理手段版本, type: string}
+        - {name: policy_id, label: 策略ID, type: string}
+        - {name: action_type, label: 动作类型, type: string}
+        - {name: action_source, label: 动作来源, type: string}
+        - {name: execution_status, label: 执行状态, type: string}
+        - {name: target_agent_ids, label: 目标AgentID, type: json}
+        - {name: target_group_ids, label: 目标群体ID, type: json}
+        - {name: target_content_ids, label: 目标内容ID, type: json}
+        - {name: parameters, label: 动作参数, type: json}
+        - {name: start_round, label: 起始轮次, type: number}
+        - {name: duration_rounds, label: 持续轮数, type: number}
+        - {name: changed_fields, label: 实际改变的环境变量, type: json}
+        - {name: is_no_op, label: 是否空动作, type: boolean}
+    next_observation:
+      label: 下一轮观测（step_state 的 observation 加上下一轮标识）
+      keys:
+        - {name: next_round, label: 下一轮轮次, type: number}
+        - {name: next_observation_id, label: 下一轮观测ID, type: string}
+        - {name: next_state_id, label: 下一轮状态ID, type: string}
+        - {name: polarization_metrics, label: 下一轮极化指标, type: json}
+    reward_components:
+      label: 奖励分项（未预注册权重时 reward 为 null）
+      keys:
+        - {name: polarization_cost, label: 下一轮极化成本, type: decimal}
+        - {name: interaction_cost, label: 参与度变化, type: decimal}
+        - {name: intervention_cost, label: 干预执行成本, type: decimal}
+        - {name: backlash_cost, label: 反弹代理成本, type: decimal}
+        - {name: "window.*", label: 反馈窗口各项差值, type: decimal}
+    feedback:
+      label: 跨窗口反馈（窗口未满足时各差值写 null）
+      keys:
+        - {name: feedback_id, label: 反馈ID, type: string}
+        - {name: feedback_window_start, label: 反馈窗口起点, type: number}
+        - {name: feedback_window_end, label: 反馈窗口终点, type: number}
+        - {name: feedback_valid, label: 反馈窗口是否满足, type: boolean}
+        - {name: polarization_delta, label: 极化变化, type: decimal}
+        - {name: opinion_diversity_delta, label: 意见多样性变化, type: decimal}
+        - {name: between_group_gap_delta, label: 群体间差异变化, type: decimal}
+        - {name: cross_group_exposure_delta, label: 跨群体曝光变化, type: decimal}
+        - {name: participation_delta, label: 参与度变化, type: decimal}
+        - {name: backlash_proxy_delta, label: 反弹代理变化, type: decimal}
+        - {name: execution_cost, label: 执行成本, type: decimal}
+        - {name: runtime_components, label: M10单轮反馈分项, type: json}
+    full_state_ref:
+      label: 完整状态快照内部键（主表只存引用）
+      keys:
+        - {name: run_id, label: 运行ID, type: string}
+        - {name: round, label: 轮次, type: number}
+        - {name: state_id, label: 状态ID, type: string}
+        - {name: state_hash, label: 状态哈希, type: string}
+        - {name: opinions, label: 完整意见矩阵, type: json}
+        - {name: network_edges, label: 完整网络边列表, type: json}
+        - {name: environment, label: 治理环境指纹, type: json}
+        - {name: group_labels, label: 群体标签映射, type: json}
+        - {name: seed_plan, label: 随机子流清单, type: json}
+    config_snapshot:
+      label: 配置快照内部键
+      keys:
+        - {name: root_config_path, label: 根配置路径, type: string}
+        - {name: config_hash, label: 组合配置哈希, type: string}
+        - {name: input_manifest, label: M01输入清单, type: json}
+        - {name: design, label: M11实验设计, type: json}
+        - {name: governance_loop, label: M10闭环配置, type: json}
+        - {name: policy_configs, label: 策略参数配置, type: json}
+        - {name: seed_plans, label: 全部随机子流计划, type: json}
+  # experiment_summary.json 的顶层字段
+  summaryFields:
+    - {name: schema_version, label: 结构版本, type: string}
+    - {name: experiment_id, label: 实验ID, type: string}
+    - {name: design_id, label: 实验设计ID, type: string}
+    - {name: completion_flag, label: 完成标志, type: boolean}
+    - {name: run_count, label: 运行数, type: number}
+    - {name: transition_count, label: 转移样本数, type: number}
+    - {name: runs, label: 每个run的元数据, type: json}
+    - {name: comparison, label: 组间比较与配对差值, type: json}
+    - {name: dataset, label: 转移数据集导出信息, type: json}
+    - {name: validation, label: M12数据集校验报告, type: json}
+    - {name: transition_validation, label: M13转移样本校验报告, type: json}
+    - {name: metadata, label: 版本依赖与重复运行清单, type: json}
+  notes:
+    - "各表 schema 只列该表专有字段；完整字段 = commonSchema + schema，与 storage/schema.py 的 TABLE_COLUMNS 顺序一致。"
+    - "primaryKey 为表级主键；样例中的字段级 primaryKey: true 在单列主键字段上保留。"
+    - "P_t 在应用 effective_from_step == t 的动作后计算；A_t 在 t 轮决策、t+1 轮生效；第 T 轮只记录终态。"
+    - "只有 intervention_log.applied_at_step 非空的动作才形成完整转移；反馈窗口不满足时 feedback_valid=false 且分量写 null。"

@@ -1,0 +1,11 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000202
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Die Invalidenversicherung spricht bei nicht objektiv nachweisbaren Schmerzstörungen
+  (z.B. als Folge eines Schleudertraumas) keine IV-Renten mehr zu. Finden Sie dies
+  richtig?
+description: Die Invalidenversicherung spricht bei nicht objektiv nachweisbaren Schmerzstörungen
+  (z.B. als Folge eines Schleudertraumas) keine IV-Renten mehr zu. Finden Sie dies
+  richtig? | issue_key=ODIN-IS-F85187EF64 | source=XSTANCE | evidence_pairs=217 |
+  score=76.6 | B3=NA
+context_timeline: []

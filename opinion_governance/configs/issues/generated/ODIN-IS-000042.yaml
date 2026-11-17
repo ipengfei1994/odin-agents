@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000042
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Soll der Bund Ausländer/-innen bei der Integration stärker unterstützen?
+description: Soll der Bund Ausländer/-innen bei der Integration stärker unterstützen?
+  | issue_key=ODIN-IS-E293BE8737 | source=XSTANCE | evidence_pairs=426 | score=80.6
+  | B3=NA
+context_timeline: []

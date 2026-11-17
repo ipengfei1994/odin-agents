@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000060
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Soll der Bund den gemeinnützigen Wohnungsbau verstärkt fördern?
+description: Soll der Bund den gemeinnützigen Wohnungsbau verstärkt fördern? | issue_key=ODIN-IS-618B71372C
+  | source=XSTANCE | evidence_pairs=365 | score=80.6 | B3=NA
+context_timeline: []

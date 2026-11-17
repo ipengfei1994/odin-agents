@@ -1,0 +1,57 @@
+schema_version: "1.0"
+
+# M09 滑动窗口：至少 W 个有效观测才计算特征；窗口不足返回 insufficient_history。
+window_size: 5
+variance_ddof: 1                 # 样本方差固定口径，写入每条特征结果
+warning_model_version: "rule_based@1.0.0"
+threshold_config_version: "warn_thresholds@1.0.0"
+
+# 只分析这一个 P_t 扁平键；留空时按规则的 metric 自动解析。
+metric_keys:
+  - "polarization_score.score"
+
+# 基线来自固定预注册参数，不在运行期按当前轮次重算（仅工程模板，非校准结论）。
+baseline:
+  variance_zscore:
+    mean: 0.0
+    std: 0.001
+min_baseline_std: 1.0e-9
+lookback_rounds: 3
+
+rules:
+  # 单条件简易写法：直接对当前 P_t 取值判定。
+  - rule_id: "risk_high"
+    metric: "polarization_score.score"
+    operator: "gte"
+    threshold: 0.75
+    risk_level: "high"
+    min_consecutive_windows: 1
+    threshold_source: "configured"
+
+  # 对滚动趋势斜率判定；increase 表示窗口内上升幅度达到阈值。
+  - rule_id: "risk_rise"
+    metric: "polarization_score.score"
+    feature: "trend_slope"
+    operator: "increase"
+    threshold: 0.01
+    risk_level: "medium"
+    min_consecutive_windows: 2
+    threshold_source: "configured"
+
+  # 组合规则：AC1 + 方差基线 z 分数，标签只是「临界减速候选信号」。
+  # 0.3 是 demo 工程模板值，用于让单调下降的演示序列产生一条候选信号；
+  # 不是文献通用阈值，正式实验必须用基线分布 / 已知转变模拟重新校准。
+  - rule_id: "critical_slowing_candidate"
+    metric: "polarization_score.score"
+    all:
+      - feature: "ac1"
+        operator: "gte"
+        threshold: 0.3
+        threshold_source: "configured"
+      - feature: "variance_zscore"
+        operator: "gte"
+        threshold: 0.0
+        threshold_source: "baseline_zscore"
+    min_consecutive_windows: 2
+    risk_level: "medium"
+    threshold_source: "baseline_quantile"

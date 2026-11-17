@@ -1,0 +1,13 @@
+schema_version: "1.0"
+experiment_id: "exp_demo_001"
+issue_id: "issue_demo_001"
+dimension_schema_ref: "dim_econ_env_v1"
+title: "某城市公共政策讨论"
+description: "围绕经济管理与环境保护两类政策的意见演化演示议题"
+context_timeline:
+  - round: 0
+    event_type: "topic_introduced"
+    description: "议题进入公共讨论"
+  - round: 5
+    event_type: "external_news"
+    description: "外部媒体报道引入新信息"

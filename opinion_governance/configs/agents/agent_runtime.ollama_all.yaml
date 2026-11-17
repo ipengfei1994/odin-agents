@@ -1,0 +1,20 @@
+# 全员 LLM 行动实验：本机 Ollama Qwen3-4B + 上游提示词模板 odin.agent.v1
+# 200 个 Agent 每轮各调用一次；凭证不需要，端点须先 ollama serve。
+schema_version: "1.0"
+agent_adapter: "upstream"
+llm:
+  backend: "ollama"
+  model: "qwen3-4b-instruct-2507:latest"
+  base_url: "http://127.0.0.1:11434"
+  timeout: 120
+  options:
+    temperature: 0.7
+    # 单条帖子限制输出长度：本机 Ollama 串行推理，单次调用耗时随输出长度线性增长。
+    num_predict: 120
+  prompt_template_id: "odin.agent.v1"
+upstream_runtime_path: "../设计/agent_population"
+db_path: "data/intermediate/runtime_ollama_all.db"
+# 上游动作解析只回传 type/content，不带 target_id；reply/like/follow 无目标会被平台拒绝，
+# 因此本实验的普通 Agent 动作空间只开放 create_post，保证每条 LLM 输出都能落成帖子。
+action_space:
+  - "create_post"

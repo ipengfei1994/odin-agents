@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000308
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Les rentes de la caisse de pension doivent-elles être adaptées à l'allongement
+  de l'espérance de vie (réduction du taux de conversion)?
+description: Les rentes de la caisse de pension doivent-elles être adaptées à l'allongement
+  de l'espérance de vie (réduction du taux de conversion)? | issue_key=ODIN-IS-2079C295D1
+  | source=XSTANCE | evidence_pairs=163 | score=82.2 | B3=NA
+context_timeline: []

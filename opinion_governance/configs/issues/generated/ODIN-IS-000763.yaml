@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000763
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: All nations have a right to nuclear weapons
+description: 'Should the following proposition be accepted: "All nations have a right
+  to nuclear weapons"? | issue_key=ODIN-IS-A45C319E3D | source=PERSPECTRUM | evidence_pairs=51
+  | score=78.6 | B3=NA'
+context_timeline: []

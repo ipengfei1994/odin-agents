@@ -1,6 +1,0 @@
-# heihe_structure 运行依赖
-# 核心代码仅使用 Python 标准库（要求 Python >= 3.11）。
-# odin-foundation 为本地工作区包，不是 PyPI 依赖：
-#   pip install -e ../../odin-foundation
-# 或在运行时通过 --foundation-src <abs path to odin-foundation/src> 指定。
-# 可选：仅在需要 Parquet 输出时安装 pyarrow>=16；不安装时自动使用 CSV/JSONL，不静默降级语义。

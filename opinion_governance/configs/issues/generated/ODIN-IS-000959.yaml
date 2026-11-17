@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000959
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: We should restrict violent video games
+description: 'Should the following proposition be accepted: "We should restrict violent
+  video games"? | issue_key=ODIN-IS-FCF262C8D2 | source=PERSPECTRUM | evidence_pairs=24
+  | score=75.2 | B3=NA'
+context_timeline: []

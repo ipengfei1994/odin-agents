@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000818
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Should birth control pills be available over the counter?
+description: Should birth control pills be available over the counter? | issue_key=ODIN-IS-F56EF37BE8
+  | source=PROCON20 | evidence_pairs=39 | score=79.8 | B3=NA
+context_timeline: []

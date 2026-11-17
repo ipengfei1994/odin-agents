@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000938
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Instant Replay Should Be Used in Major League Baseball
+description: 'Should the following proposition be accepted: "Instant Replay Should
+  Be Used in Major League Baseball"? | issue_key=ODIN-IS-E536A03863 | source=PERSPECTRUM
+  | evidence_pairs=25 | score=75.0 | B3=NA'
+context_timeline: []

@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000165
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: The vow of celibacy should be abandoned
+description: 'Should the following proposition be accepted: "The vow of celibacy should
+  be abandoned"? | issue_key=ODIN-IS-0C82E85EE6 | source=IBM_ARGKP | evidence_pairs=234
+  | score=82.4 | B3=NA'
+context_timeline: []

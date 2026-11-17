@@ -1,0 +1,54 @@
+schema_version: "1.0"
+experiment_id: "issue_smoke_ollama"
+simulation_mode: "llm"
+rounds: 5
+repeat_count: 1
+persona_library_ref: "persona_manifest_v1"
+description: >-
+  初始冒烟运行：3 个演示 Agent、单峰初始分布、5 轮，使用本机 Ollama 的 Qwen 4B 预设
+  (configs/agents/agent_runtime.ollama.yaml, prompt_template_id=odin.agent.v1)。
+  这不是研究结论数据，只验证“议题 → S0 → LLM 行动 → 意见更新”的链路。
+seed_bundle:
+  network: 101
+  opinion_init: 202
+  feed_sampling: 303
+  governance: 404
+  extra:
+    opinion_update: 505
+persona_library:
+  path: "data/raw/persona_manifest.json"
+  version: "1.0"
+  source: "local_file"
+issue_spec:
+  path: "configs/issues/issue_odin_is_000156.yaml"
+  version: "1.0"
+dimension_schema:
+  path: "configs/issues/dimension_schema_abc_3d.yaml"
+  version: "1.0"
+initial_opinion:
+  path: "configs/opinions/presets/01_single_peak.yaml"
+  version: "1.0"
+network:
+  path: "configs/networks/network_config.yaml"
+  version: "1.0"
+platform:
+  path: "configs/platforms/platform_config.yaml"
+  version: "1.0"
+feed:
+  path: "configs/feeds/feed_config.yaml"
+  version: "1.0"
+opinion:
+  path: "configs/opinions/opinion_update_abc3d.yaml"
+  version: "1.0"
+metrics:
+  path: "configs/metrics/metric_abc3d_demo.yaml"
+  version: "1.0"
+warning:
+  path: "configs/warnings/warning_config.yaml"
+  version: "1.0"
+governance:
+  arms:
+    - arm_id: "control"
+      strategy_id: "none"
+      path: "configs/governance/control.yaml"
+      version: "1.0"

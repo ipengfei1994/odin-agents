@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000790
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Was Bill Clinton a Good President?
+description: Was Bill Clinton a Good President? | issue_key=ODIN-IS-7EA2C78864 | source=PROCON20
+  | evidence_pairs=45 | score=76.8 | B3=NA
+context_timeline: []

@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000124
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Würden Sie eine nationale Spitalplanung befürworten, die auch zur Schliessung
+  von Spitälern führen kann?
+description: Würden Sie eine nationale Spitalplanung befürworten, die auch zur Schliessung
+  von Spitälern führen kann? | issue_key=ODIN-IS-39E51846A5 | source=XSTANCE | evidence_pairs=265
+  | score=76.6 | B3=NA
+context_timeline: []

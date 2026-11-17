@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000323
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Der Schwangerschaftsabbruch ist in der Schweiz in den ersten zwölf Wochen der
+  Schwangerschaft straflos möglich. Finden Sie das richtig?
+description: Der Schwangerschaftsabbruch ist in der Schweiz in den ersten zwölf Wochen
+  der Schwangerschaft straflos möglich. Finden Sie das richtig? | issue_key=ODIN-IS-5C4AFF9324
+  | source=XSTANCE | evidence_pairs=158 | score=76.6 | B3=NA
+context_timeline: []

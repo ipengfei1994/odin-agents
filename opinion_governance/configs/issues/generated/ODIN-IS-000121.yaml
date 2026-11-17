@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000121
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Sollen Sans-Papiers einfacher einen geregelten Aufenthaltsstatus erhalten?
+description: Sollen Sans-Papiers einfacher einen geregelten Aufenthaltsstatus erhalten?
+  | issue_key=ODIN-IS-E0564FE249 | source=XSTANCE | evidence_pairs=269 | score=79.2
+  | B3=NA
+context_timeline: []

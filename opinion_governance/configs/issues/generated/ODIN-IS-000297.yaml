@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000297
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Die Entscheide des Europäischen Gerichtshofs für Menschenrechte (EGMR) sind
+  für die Schweiz verbindlich. Finden Sie dies richtig?
+description: Die Entscheide des Europäischen Gerichtshofs für Menschenrechte (EGMR)
+  sind für die Schweiz verbindlich. Finden Sie dies richtig? | issue_key=ODIN-IS-01839E9D10
+  | source=XSTANCE | evidence_pairs=167 | score=80.6 | B3=NA
+context_timeline: []

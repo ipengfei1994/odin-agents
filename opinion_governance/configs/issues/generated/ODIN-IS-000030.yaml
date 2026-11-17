@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000030
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Würden Sie es befürworten, wenn in der Schweiz die direkte aktive Sterbehilfe
+  durch einen Arzt straffrei möglich wäre?
+description: Würden Sie es befürworten, wenn in der Schweiz die direkte aktive Sterbehilfe
+  durch einen Arzt straffrei möglich wäre? | issue_key=ODIN-IS-C22274A8DD | source=XSTANCE
+  | evidence_pairs=469 | score=76.6 | B3=NA
+context_timeline: []

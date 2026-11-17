@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000394
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: We should end the use of economic sanctions
+description: 'Should the following proposition be accepted: "We should end the use
+  of economic sanctions"? | issue_key=ODIN-IS-078D458EE3 | source=IBM_ARGKP | evidence_pairs=138
+  | score=82.2 | B3=NA'
+context_timeline: []

@@ -1,0 +1,14 @@
+strategy_id: "bridge_contact"
+policy_id: "bridge_contact"
+strategy_version: "1.0.0"
+action_type: "network_intervention"
+intervention_surface: "network"
+trigger_on: "warning"
+duration_rounds: 3
+start_round: 0
+target_scope:
+  scope_type: "all"
+parameters:
+  # 每对群体添加的桥接 follow 边数；只改网络边，不在本策略里直接改 Feed 参数。
+  bridges_per_group_pair: 1
+  edge_weight: 1.0

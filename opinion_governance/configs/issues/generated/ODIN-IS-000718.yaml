@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000718
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Should the Federal Minimum Wage Be Increased?
+description: Should the Federal Minimum Wage Be Increased? | issue_key=ODIN-IS-9D0CFC88D4
+  | source=PROCON20 | evidence_pairs=62 | score=78.8 | B3=NA
+context_timeline: []

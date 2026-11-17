@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000338
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Sollen stark befahrene Autobahnabschnitte (z.B. Bern–Zürich oder Lausanne–Genf)
+  auf durchgehend drei Spuren ausgebaut werden?
+description: Sollen stark befahrene Autobahnabschnitte (z.B. Bern–Zürich oder Lausanne–Genf)
+  auf durchgehend drei Spuren ausgebaut werden? | issue_key=ODIN-IS-24EF389C2F | source=XSTANCE
+  | evidence_pairs=152 | score=76.6 | B3=NA
+context_timeline: []

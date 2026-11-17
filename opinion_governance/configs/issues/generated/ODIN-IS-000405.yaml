@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000405
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: We should abolish the three-strikes laws
+description: 'Should the following proposition be accepted: "We should abolish the
+  three-strikes laws"? | issue_key=ODIN-IS-CFD63CB78A | source=IBM_ARGKP | evidence_pairs=136
+  | score=82.4 | B3=NA'
+context_timeline: []

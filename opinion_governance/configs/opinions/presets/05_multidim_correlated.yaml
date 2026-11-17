@@ -1,0 +1,17 @@
+schema_version: "1.0"
+dimension_schema_ref: "ODIN-DS-ABC-3D"
+# 多维相关实验：每个混合成分使用 K×K 协方差矩阵，维度间相关约 0.8。
+distribution: "multivariate_gaussian_mixture"
+parameters:
+  dimensions: ["belief_stance", "affective_stance", "behavioral_stance"]
+  components: 2
+  weights: [0.5, 0.5]
+  means: [[-0.5, -0.45, -0.4], [0.5, 0.45, 0.4]]
+  covariances:
+    - [[0.0625, 0.0500, 0.0400],
+       [0.0500, 0.0625, 0.0400],
+       [0.0400, 0.0400, 0.0625]]
+    - [[0.0625, 0.0500, 0.0400],
+       [0.0500, 0.0625, 0.0400],
+       [0.0400, 0.0400, 0.0625]]
+  clip_to_schema_range: true

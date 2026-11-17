@@ -1,0 +1,58 @@
+schema_version: "1.0"
+experiment_id: "exp_200_llm_all_agents"
+simulation_mode: "llm"
+rounds: 10
+repeat_count: 1
+persona_library_ref: "persona_manifest_spb200_v1"
+description: >-
+  200 个 SPB-2508 可溯源 Persona（同一单源、分层抽样，source_verified）；
+  每轮 200 个 Agent 全部经本机 Qwen3-4B 生成社交动作（create_post），
+  意见矩阵仍由 M07 数学引擎更新。LLM 只产生行动文本，不写回 Persona、不注入意见或治理动作。
+seed_bundle:
+  network: 1301
+  opinion_init: 1302
+  feed_sampling: 1303
+  governance: 1304
+  extra:
+    opinion_update: 1305
+persona_library:
+  path: "data/raw/persona_manifest_spb200.json"
+  version: "1.0"
+  source: "local_file"
+issue_spec:
+  path: "configs/issues/issue_odin_is_000156.yaml"
+  version: "1.0"
+dimension_schema:
+  path: "configs/issues/dimension_schema_abc_3d.yaml"
+  version: "1.0"
+initial_opinion:
+  path: "configs/opinions/presets/01_single_peak.yaml"
+  version: "1.0"
+network:
+  path: "configs/networks/network_200.yaml"
+  version: "1.0"
+platform:
+  path: "configs/platforms/platform_config.yaml"
+  version: "1.0"
+feed:
+  path: "configs/feeds/feed_200.yaml"
+  version: "1.0"
+opinion:
+  path: "configs/opinions/opinion_update_abc3d.yaml"
+  version: "1.0"
+metrics:
+  path: "configs/metrics/metric_abc3d_200.yaml"
+  version: "1.0"
+warning:
+  path: "configs/warnings/warning_config.yaml"
+  version: "1.0"
+governance:
+  arms:
+    - arm_id: "control"
+      strategy_id: "none"
+      path: "configs/governance/control.yaml"
+      version: "1.0"
+    - arm_id: "treat_feed_diversity"
+      strategy_id: "exposure_diversification"
+      path: "configs/governance/exposure_diversification.yaml"
+      version: "1.0"

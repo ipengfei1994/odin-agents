@@ -1,0 +1,10 @@
+schema_version: "1.0"
+dimension_schema_ref: "ODIN-DS-ABC-3D"
+distribution: "gaussian_mixture"
+parameters:
+  dimensions: ["belief_stance", "affective_stance", "behavioral_stance"]
+  components: 2
+  weights: [0.5, 0.5]
+  means: [[-0.6, -0.55, -0.5], [0.6, 0.55, 0.5]]
+  stds: [[0.2, 0.2, 0.2], [0.2, 0.2, 0.2]]
+  clip_to_schema_range: true

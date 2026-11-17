@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000809
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Should Euthanasia or Physician-Assisted Suicide Be Legal?
+description: Should Euthanasia or Physician-Assisted Suicide Be Legal? | issue_key=ODIN-IS-43784008DC
+  | source=PROCON20 | evidence_pairs=41 | score=76.8 | B3=NA
+context_timeline: []

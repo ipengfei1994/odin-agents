@@ -1,0 +1,11 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000559
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Pensez-vous qu'il soit justifié que des dispenses scolaires soient accordées
+  pour des motifs religieux pour certaines branches ou activités (p. ex. cours de
+  gymnastique/de natation, camps scolaires ou cours d'éducation sexuelle)?
+description: Pensez-vous qu'il soit justifié que des dispenses scolaires soient accordées
+  pour des motifs religieux pour certaines branches ou activités (p. ex. cours de
+  gymnastique/de natation, camps scolaires ou cours d'éducation sexuelle)? | issue_key=ODIN-IS-F67D7B6246
+  | source=XSTANCE | evidence_pairs=101 | score=75.8 | B3=NA
+context_timeline: []

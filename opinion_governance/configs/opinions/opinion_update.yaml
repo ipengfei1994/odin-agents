@@ -1,0 +1,20 @@
+schema_version: "1.0"
+dimension_schema_ref: "dim_econ_env_v1"
+engine: "math"
+
+# 全局意见范围：与 DimensionSchema 的逐维范围取交集。
+# 代码其它位置不硬编码 -1 / 1（Sprint 4 专文 §3.1）。
+opinion_min: -1.0
+opinion_max: 1.0
+range_policy: "strict"   # strict | project
+
+parameters:
+  dimensions: ["economy", "environment"]
+  # bounded_confidence 是 multi_hk 的兼容别名；Sprint 4 MVP 为多维有界信任 HK。
+  model: "bounded_confidence"
+  # 演示配置：初始两簇意见距离较大，阈值 0.8 允许近邻趋同、
+  # 同时拒绝远端簇，便于观察有界信任下的分裂和 P_t 变化。
+  confidence_threshold: 0.8
+  convergence_rate: 0.15
+  dimension_weights: [0.5, 0.5]
+  include_self: true

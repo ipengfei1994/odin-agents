@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000292
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Würden Sie es begrüssen, wenn in der Schweiz die automatische Organspende (Widerspruchslösung)
+  eingeführt würde?
+description: Würden Sie es begrüssen, wenn in der Schweiz die automatische Organspende
+  (Widerspruchslösung) eingeführt würde? | issue_key=ODIN-IS-D0F3F9E264 | source=XSTANCE
+  | evidence_pairs=169 | score=76.6 | B3=NA
+context_timeline: []

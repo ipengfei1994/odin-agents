@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000848
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: the right to asylum should not be absolute
+description: 'Should the following proposition be accepted: "the right to asylum should
+  not be absolute"? | issue_key=ODIN-IS-9197A4426F | source=IBM_CLAIM_STANCE | evidence_pairs=35
+  | score=78.2 | B3=NA'
+context_timeline: []

@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000041
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Sollen die Befugnisse der Sicherheitsbehörden zur präventiven Überwachung des
+  Post-, Telefon- und E-Mail-Verkehrs ausgeweitet werden?
+description: Sollen die Befugnisse der Sicherheitsbehörden zur präventiven Überwachung
+  des Post-, Telefon- und E-Mail-Verkehrs ausgeweitet werden? | issue_key=ODIN-IS-61B3753862
+  | source=XSTANCE | evidence_pairs=427 | score=76.6 | B3=NA
+context_timeline: []

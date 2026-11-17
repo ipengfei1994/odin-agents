@@ -1,0 +1,19 @@
+# 初始冒烟预设：本机 Ollama 的 Qwen 4B 模型 + 上游提示词模板 odin.agent.v1
+# 先执行 ollama list 确认模型名；如本机名称不同，只改 model，不要改模板 ID。
+schema_version: "1.0"
+agent_adapter: "upstream"
+llm:
+  backend: "ollama"
+  model: "qwen3-4b-instruct-2507:latest"
+  base_url: "http://127.0.0.1:11434"
+  timeout: 120
+  options:
+    temperature: 0.7
+  prompt_template_id: "odin.agent.v1"
+upstream_runtime_path: "../设计/agent_population"
+db_path: "data/intermediate/runtime_ollama.db"
+action_space:
+  - "create_post"
+  - "reply"
+  - "like"
+  - "follow"

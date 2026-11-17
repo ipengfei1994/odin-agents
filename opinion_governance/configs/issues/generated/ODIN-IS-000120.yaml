@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000120
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Befürworten Sie eine vollständige Liberalisierung der Geschäftsöffnungszeiten?
+description: Befürworten Sie eine vollständige Liberalisierung der Geschäftsöffnungszeiten?
+  | issue_key=ODIN-IS-DD9AC73129 | source=XSTANCE | evidence_pairs=270 | score=75.2
+  | B3=NA
+context_timeline: []

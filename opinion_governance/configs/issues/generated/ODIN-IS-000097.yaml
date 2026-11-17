@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000097
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Soll der Bund das Service-Public-Angebot (z.B. ÖV-Verbindungen, Poststellen)
+  in den ländlichen Regionen stärker fördern?
+description: Soll der Bund das Service-Public-Angebot (z.B. ÖV-Verbindungen, Poststellen)
+  in den ländlichen Regionen stärker fördern? | issue_key=ODIN-IS-9DD915456A | source=XSTANCE
+  | evidence_pairs=302 | score=76.6 | B3=NA
+context_timeline: []

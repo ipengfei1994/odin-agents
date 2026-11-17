@@ -1,0 +1,39 @@
+schema_version: "1.0"
+
+# 第一版指标组：意见离散、群体分离、网络分隔、分布形态并列输出。
+# P_t 是这些指标组成的向量，不把「极化」压成唯一分数。
+metrics:
+  - "dimension_variance"
+  - "opinion_std"
+  - "group_between_variance"
+  - "group_center_distance"
+  - "cross_group_edge_ratio"
+  - "edge_opinion_distance"
+  - "modularity"
+  - "distribution_shape"
+  - "polarization_score"
+
+missing_value_policy: "strict"
+
+parameters:
+  dimension_weights: [0.5, 0.5]
+  histogram_bins: 8
+  # 群体标签来自实验设定（演示 Agent 固定分组），不是按当前意见事后划组。
+  group_label_source: "metric_config.parameters.group_labels"
+  group_labels:
+    odin-0302f284dff81a5e: "group_a"
+    odin-3b1017463f12649b: "group_a"
+    odin-88b26995171feb49: "group_b"
+  # 综合对照分数的固定基线：演示用预注册参数，逐轮保持不变，
+  # 禁止按当前轮次重算参考均值/标准差（Sprint 4 专文 §4.6）。
+  composite:
+    weights:
+      variance_weighted: 0.5
+      between_weighted: 0.5
+    reference:
+      variance_weighted:
+        mean: 0.0
+        std: 1.0
+      between_weighted:
+        mean: 0.0
+        std: 1.0

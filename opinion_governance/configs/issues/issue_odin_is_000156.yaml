@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000156
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: We should abandon the use of school uniform
+description: 'Should the following proposition be accepted: "We should abandon the
+  use of school uniform"? | issue_key=ODIN-IS-9AC800C7C6 | source=IBM_ARGKP | evidence_pairs=238
+  | score=83.8 | B3=NA'
+context_timeline: []

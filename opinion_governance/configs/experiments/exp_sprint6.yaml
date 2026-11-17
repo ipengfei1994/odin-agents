@@ -1,0 +1,56 @@
+schema_version: "1.0"
+experiment_id: "exp_sprint6_001"
+simulation_mode: "math"
+rounds: 30
+repeat_count: 5
+persona_library_ref: "persona_manifest_sprint6_v1"
+description: "Sprint 6 最小端到端验收：20 个合成 Agent、2 维意见、30 轮、5 个 seed；不是研究结论数据"
+seed_bundle:
+  network: 101
+  opinion_init: 202
+  feed_sampling: 303
+  governance: 404
+  extra:
+    opinion_update: 505
+persona_library:
+  path: "data/raw/persona_manifest_sprint6.json"
+  version: "1.0"
+  source: "local_file"
+issue_spec:
+  path: "configs/issues/issue_demo.yaml"
+  version: "1.0"
+dimension_schema:
+  path: "configs/issues/dimension_schema.yaml"
+  version: "1.0"
+initial_opinion:
+  path: "configs/opinions/initial_distribution.yaml"
+  version: "1.0"
+network:
+  path: "configs/networks/network_config.yaml"
+  version: "1.0"
+platform:
+  path: "configs/platforms/platform_config.yaml"
+  version: "1.0"
+feed:
+  path: "configs/feeds/feed_sprint6.yaml"
+  version: "1.0"
+opinion:
+  path: "configs/opinions/opinion_update.yaml"
+  version: "1.0"
+metrics:
+  path: "configs/metrics/metric_sprint6.yaml"
+  version: "1.0"
+warning:
+  path: "configs/warnings/warning_config.yaml"
+  version: "1.0"
+# M01 的 governance.arms 是既有输入契约；M11 实际实验组由 sprint6_design.yaml 定义。
+governance:
+  arms:
+    - arm_id: "control"
+      strategy_id: "none"
+      path: "configs/governance/control.yaml"
+      version: "1.0"
+    - arm_id: "treat_counterspeech"
+      strategy_id: "counter_speech"
+      path: "configs/governance/counter_speech.yaml"
+      version: "1.0"

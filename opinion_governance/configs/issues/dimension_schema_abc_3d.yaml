@@ -1,0 +1,18 @@
+schema_version: 1.0.0
+schema_id: ODIN-DS-ABC-3D
+dimensions:
+- name: belief_stance
+  label: 认知立场
+  description: 认为该议题主张是否成立/应采纳；-1 认为不成立，+1 认为成立
+  min_value: -1.0
+  max_value: 1.0
+- name: affective_stance
+  label: 情感立场
+  description: 对该议题对象的好恶；-1 强烈反感，+1 强烈认同
+  min_value: -1.0
+  max_value: 1.0
+- name: behavioral_stance
+  label: 行为立场
+  description: 是否愿意支持/参与/抵制；-1 强烈反对，+1 积极支持
+  min_value: -1.0
+  max_value: 1.0

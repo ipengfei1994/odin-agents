@@ -1,0 +1,54 @@
+schema_version: "1.0"
+
+# Sprint 6 小型端到端验收用指标配置。与 demo 使用同一组指标和公式版本，
+# 只是把群体标签换成 20 个合成 Agent 的固定实验分组。
+# 标签按 agent_id 后缀奇偶预先注册，不按当前意见事后划组。
+metrics:
+  - "dimension_variance"
+  - "opinion_std"
+  - "group_between_variance"
+  - "group_center_distance"
+  - "cross_group_edge_ratio"
+  - "edge_opinion_distance"
+  - "modularity"
+  - "distribution_shape"
+  - "polarization_score"
+
+missing_value_policy: "strict"
+
+parameters:
+  dimension_weights: [0.5, 0.5]
+  histogram_bins: 8
+  group_label_source: "metric_sprint6.yaml: agent_id suffix parity (pre-registered)"
+  group_labels:
+    sprint6_agent_00: "group_a"
+    sprint6_agent_01: "group_b"
+    sprint6_agent_02: "group_a"
+    sprint6_agent_03: "group_b"
+    sprint6_agent_04: "group_a"
+    sprint6_agent_05: "group_b"
+    sprint6_agent_06: "group_a"
+    sprint6_agent_07: "group_b"
+    sprint6_agent_08: "group_a"
+    sprint6_agent_09: "group_b"
+    sprint6_agent_10: "group_a"
+    sprint6_agent_11: "group_b"
+    sprint6_agent_12: "group_a"
+    sprint6_agent_13: "group_b"
+    sprint6_agent_14: "group_a"
+    sprint6_agent_15: "group_b"
+    sprint6_agent_16: "group_a"
+    sprint6_agent_17: "group_b"
+    sprint6_agent_18: "group_a"
+    sprint6_agent_19: "group_b"
+  composite:
+    weights:
+      variance_weighted: 0.5
+      between_weighted: 0.5
+    reference:
+      variance_weighted:
+        mean: 0.0
+        std: 1.0
+      between_weighted:
+        mean: 0.0
+        std: 1.0

@@ -1,0 +1,6 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000156-ZH
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: 是否应取消校服制度？
+description: 是否应取消校服制度？（由 ODIN-IS-000156 派生的人工翻译表述；证据统计仍来自英文语料，不声称中文独立标注）
+context_timeline: []

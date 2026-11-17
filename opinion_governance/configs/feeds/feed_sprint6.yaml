@@ -1,0 +1,6 @@
+schema_version: "1.0"
+
+# Sprint 6 流水线验收：控制每轮曝光规模，保持候选与排序规则可复现。
+candidate_pool_size: 40
+feed_size: 5
+ranking: "chronological"

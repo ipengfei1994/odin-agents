@@ -1,0 +1,12 @@
+# 联调用：上游 AgentRuntime + 离线确定性 Mock LLM（无需模型端点）
+schema_version: "1.0"
+agent_adapter: "upstream"
+llm:
+  backend: "mock"
+upstream_runtime_path: "../设计/agent_population"
+db_path: "data/intermediate/runtime_upstream_mock.db"
+action_space:
+  - "create_post"
+  - "reply"
+  - "like"
+  - "follow"

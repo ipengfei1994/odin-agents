@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000554
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Abortion is a selfish action to alleviate an undesirable consequence
+description: 'Should the following proposition be accepted: "Abortion is a selfish
+  action to alleviate an undesirable consequence"? | issue_key=ODIN-IS-FAEC523A59
+  | source=CREATEDEBATE | evidence_pairs=102 | score=75.8 | B3=NA'
+context_timeline: []

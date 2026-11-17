@@ -1,0 +1,10 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000589
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Sollen die Haftungsregeln für Unternehmen aus der Schweiz in Bezug auf die
+  Einhaltung von Menschenrechten und Umweltstandards im Ausland verschärft werden?
+description: Sollen die Haftungsregeln für Unternehmen aus der Schweiz in Bezug auf
+  die Einhaltung von Menschenrechten und Umweltstandards im Ausland verschärft werden?
+  | issue_key=ODIN-IS-D9EFFBC3DC | source=XSTANCE | evidence_pairs=97 | score=78.6
+  | B3=NA
+context_timeline: []

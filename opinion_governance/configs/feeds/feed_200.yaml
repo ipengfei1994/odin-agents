@@ -1,0 +1,6 @@
+schema_version: "1.0"
+
+# 200 人全员 LLM 行动：候选池覆盖全体作者，每人每轮 10 条帖子的关注流。
+candidate_pool_size: 200
+feed_size: 10
+ranking: "chronological"

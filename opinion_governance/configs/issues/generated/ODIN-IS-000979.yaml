@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000979
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Holocaust denial should be a criminal offence
+description: 'Should the following proposition be accepted: "Holocaust denial should
+  be a criminal offence"? | issue_key=ODIN-IS-EEEABA833C | source=IBM_CLAIM_STANCE
+  | evidence_pairs=22 | score=75.2 | B3=NA'
+context_timeline: []

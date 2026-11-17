@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000739
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Should the Drinking Age Be Lowered from 21 to a Younger Age?
+description: Should the Drinking Age Be Lowered from 21 to a Younger Age? | issue_key=ODIN-IS-910893330B
+  | source=PROCON20 | evidence_pairs=57 | score=80.2 | B3=NA
+context_timeline: []

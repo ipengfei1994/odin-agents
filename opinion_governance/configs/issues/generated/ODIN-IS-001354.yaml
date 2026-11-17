@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-001354
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Does insider trading harm public confidence in the market?
+description: Does insider trading harm public confidence in the market? | issue_key=ODIN-IS-3F67990BE0
+  | source=PROCON20 | evidence_pairs=10 | score=75.8 | B3=NA
+context_timeline: []

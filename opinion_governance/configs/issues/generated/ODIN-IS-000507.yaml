@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000507
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: build hydroelectric dams
+description: 'Should the following proposition be accepted: "build hydroelectric dams"?
+  | issue_key=ODIN-IS-CBD1DB61D1 | source=IBM_CLAIM_STANCE | evidence_pairs=110 |
+  score=80.8 | B3=NA'
+context_timeline: []

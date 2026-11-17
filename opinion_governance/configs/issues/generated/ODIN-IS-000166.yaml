@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000166
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: We should adopt an austerity regime
+description: 'Should the following proposition be accepted: "We should adopt an austerity
+  regime"? | issue_key=ODIN-IS-6C0E2E3DAC | source=IBM_ARGKP | evidence_pairs=234
+  | score=82.4 | B3=NA'
+context_timeline: []

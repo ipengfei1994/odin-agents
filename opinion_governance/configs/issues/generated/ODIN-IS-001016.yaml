@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-001016
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Abolish all collective bargaining rights claimed by trades unions
+description: 'Should the following proposition be accepted: "Abolish all collective
+  bargaining rights claimed by trades unions"? | issue_key=ODIN-IS-2395A714B2 | source=PERSPECTRUM
+  | evidence_pairs=20 | score=76.6 | B3=NA'
+context_timeline: []

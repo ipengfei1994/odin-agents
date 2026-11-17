@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000213
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: The USA is a good country to live in
+description: 'Should the following proposition be accepted: "The USA is a good country
+  to live in"? | issue_key=ODIN-IS-7837726059 | source=IBM_ARGKP | evidence_pairs=210
+  | score=76.2 | B3=NA'
+context_timeline: []

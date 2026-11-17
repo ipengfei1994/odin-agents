@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000008
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Befürworten Sie eine Erhöhung des Rentenalters (z.B. auf 67 Jahre)?
+description: Befürworten Sie eine Erhöhung des Rentenalters (z.B. auf 67 Jahre)? |
+  issue_key=ODIN-IS-EE4EEE4EC1 | source=XSTANCE | evidence_pairs=876 | score=76.6
+  | B3=NA
+context_timeline: []

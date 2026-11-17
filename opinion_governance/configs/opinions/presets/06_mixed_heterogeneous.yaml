@@ -1,0 +1,27 @@
+schema_version: "1.0"
+dimension_schema_ref: "ODIN-DS-ABC-3D"
+# 混合异质实验：高斯 / 均匀 / Beta 三种分布族混合，代表不同 Agent 群体的
+# 态度生成机制不同；不是把多个实验混在一次运行里。
+distribution: "heterogeneous_mixture"
+parameters:
+  dimensions: ["belief_stance", "affective_stance", "behavioral_stance"]
+  components:
+    - weight: 0.45
+      distribution: "gaussian"
+      means: [0.6, 0.5, 0.4]
+      stds: [0.15, 0.15, 0.15]
+    - weight: 0.30
+      distribution: "gaussian"
+      means: [-0.6, -0.5, -0.4]
+      stds: [0.20, 0.20, 0.20]
+    - weight: 0.15
+      distribution: "uniform"
+      low: [-0.9, -0.9, -0.9]
+      high: [-0.2, -0.2, -0.2]
+    - weight: 0.10
+      distribution: "beta"
+      a: [2.0, 2.0, 2.0]
+      b: [5.0, 5.0, 5.0]
+      low: [0.0, 0.0, 0.0]
+      high: [1.0, 1.0, 1.0]
+  clip_to_schema_range: true

@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000022
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Sollen die Renten der Pensionskasse durch eine Senkung des Umwandlungssatzes
+  gekürzt und an die gestiegene Lebenserwartung angepasst werden?
+description: Sollen die Renten der Pensionskasse durch eine Senkung des Umwandlungssatzes
+  gekürzt und an die gestiegene Lebenserwartung angepasst werden? | issue_key=ODIN-IS-837A4DDA42
+  | source=XSTANCE | evidence_pairs=532 | score=76.6 | B3=NA
+context_timeline: []

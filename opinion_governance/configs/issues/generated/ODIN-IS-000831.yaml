@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000831
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Can Alternative Energy Effectively Replace Fossil Fuels?
+description: Can Alternative Energy Effectively Replace Fossil Fuels? | issue_key=ODIN-IS-848A06F29D
+  | source=PROCON20 | evidence_pairs=37 | score=76.8 | B3=NA
+context_timeline: []

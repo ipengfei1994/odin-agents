@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000037
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Befürworten Sie eine Erhöhung des Rentenalters für Frauen und Männer (z.B.
+  auf 67 Jahre)?
+description: Befürworten Sie eine Erhöhung des Rentenalters für Frauen und Männer
+  (z.B. auf 67 Jahre)? | issue_key=ODIN-IS-DBB255AF02 | source=XSTANCE | evidence_pairs=439
+  | score=76.6 | B3=NA
+context_timeline: []

@@ -1,0 +1,10 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000189
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Eine Volksinitiative möchte die Zuwanderung regulieren und das migrationsbedingte
+  Bevölkerungswachstum auf 0.2% pro Jahr beschränken. Unterstützen Sie diese Initiative?
+description: Eine Volksinitiative möchte die Zuwanderung regulieren und das migrationsbedingte
+  Bevölkerungswachstum auf 0.2% pro Jahr beschränken. Unterstützen Sie diese Initiative?
+  | issue_key=ODIN-IS-66291940FD | source=XSTANCE | evidence_pairs=224 | score=76.2
+  | B3=NA
+context_timeline: []

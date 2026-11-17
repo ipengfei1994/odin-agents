@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000108
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Ist die Begrenzung der Einwanderung für Sie wichtiger als der Erhalt der Bilateralen
+  Verträge mit der EU?
+description: Ist die Begrenzung der Einwanderung für Sie wichtiger als der Erhalt
+  der Bilateralen Verträge mit der EU? | issue_key=ODIN-IS-B0C081F368 | source=XSTANCE
+  | evidence_pairs=282 | score=78.2 | B3=NA
+context_timeline: []

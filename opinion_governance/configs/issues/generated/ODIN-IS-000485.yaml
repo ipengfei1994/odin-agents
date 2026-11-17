@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000485
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: In den letzten Jahren wurden die Regeln zum Erwerb und Besitz von Waffen verschärft.
+  Befürworten Sie diese Entwicklung?
+description: In den letzten Jahren wurden die Regeln zum Erwerb und Besitz von Waffen
+  verschärft. Befürworten Sie diese Entwicklung? | issue_key=ODIN-IS-8CD7DC3FA1 |
+  source=XSTANCE | evidence_pairs=115 | score=76.6 | B3=NA
+context_timeline: []

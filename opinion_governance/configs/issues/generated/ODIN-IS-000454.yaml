@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000454
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Befürworten Sie die Einführung einer Kapitalgewinnsteuer auf Wertschriften?
+description: Befürworten Sie die Einführung einer Kapitalgewinnsteuer auf Wertschriften?
+  | issue_key=ODIN-IS-EDFAEC9FA0 | source=XSTANCE | evidence_pairs=122 | score=80.6
+  | B3=NA
+context_timeline: []

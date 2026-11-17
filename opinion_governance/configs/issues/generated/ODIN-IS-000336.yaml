@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000336
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Soll in der Schweiz anstelle des freien Milchmarktes wieder eine zentrale Mengensteuerung
+  der Milchproduktion eingeführt werden?
+description: Soll in der Schweiz anstelle des freien Milchmarktes wieder eine zentrale
+  Mengensteuerung der Milchproduktion eingeführt werden? | issue_key=ODIN-IS-EF222F7BA6
+  | source=XSTANCE | evidence_pairs=153 | score=80.6 | B3=NA
+context_timeline: []

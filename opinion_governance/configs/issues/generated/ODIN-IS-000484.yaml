@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000484
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: atheism is the only way
+description: 'Should the following proposition be accepted: "atheism is the only way"?
+  | issue_key=ODIN-IS-68CA098325 | source=IBM_CLAIM_STANCE | evidence_pairs=116 |
+  score=76.8 | B3=NA'
+context_timeline: []

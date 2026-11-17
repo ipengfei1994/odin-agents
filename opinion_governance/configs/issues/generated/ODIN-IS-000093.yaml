@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000093
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Is the school uniform a good or bad idea?
+description: Is the school uniform a good or bad idea? | issue_key=ODIN-IS-123463C67D
+  | source=CREATEDEBATE | evidence_pairs=307 | score=75.8 | B3=NA
+context_timeline: []

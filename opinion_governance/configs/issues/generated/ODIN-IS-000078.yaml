@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000078
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Sollen stark befahrene Autobahnabschnitte auf sechs Spuren ausgebaut werden?
+description: Sollen stark befahrene Autobahnabschnitte auf sechs Spuren ausgebaut
+  werden? | issue_key=ODIN-IS-630853478D | source=XSTANCE | evidence_pairs=320 | score=76.6
+  | B3=NA
+context_timeline: []

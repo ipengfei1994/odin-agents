@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000171
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: We should fight urbanization
+description: 'Should the following proposition be accepted: "We should fight urbanization"?
+  | issue_key=ODIN-IS-856DADC58C | source=IBM_ARGKP | evidence_pairs=233 | score=80.8
+  | B3=NA'
+context_timeline: []

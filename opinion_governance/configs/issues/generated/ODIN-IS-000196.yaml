@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000196
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Sind Sie für eine vollständige Liberalisierung der Ladenöffnungszeiten (Geschäfte
+  können die Öffnungszeiten nach freiem Ermessen festlegen)?
+description: Sind Sie für eine vollständige Liberalisierung der Ladenöffnungszeiten
+  (Geschäfte können die Öffnungszeiten nach freiem Ermessen festlegen)? | issue_key=ODIN-IS-FF856D74B8
+  | source=XSTANCE | evidence_pairs=219 | score=76.6 | B3=NA
+context_timeline: []

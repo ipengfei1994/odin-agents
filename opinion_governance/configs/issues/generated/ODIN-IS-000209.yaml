@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000209
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Would the world be a better place without religions
+description: 'Should the following proposition be accepted: "Would the world be a
+  better place without religions"? | issue_key=ODIN-IS-171DCABF27 | source=CREATEDEBATE
+  | evidence_pairs=213 | score=75.8 | B3=NA'
+context_timeline: []

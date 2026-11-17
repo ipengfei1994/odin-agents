@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000130
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Soll in allen Kantonen in der Primarschule eine zweite Landessprache unterrichtet
+  werden?
+description: Soll in allen Kantonen in der Primarschule eine zweite Landessprache
+  unterrichtet werden? | issue_key=ODIN-IS-BC2A68CB50 | source=XSTANCE | evidence_pairs=251
+  | score=76.6 | B3=NA
+context_timeline: []

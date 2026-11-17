@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000788
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Is the ACLU Good for America?
+description: Is the ACLU Good for America? | issue_key=ODIN-IS-1CE881FC1A | source=PROCON20
+  | evidence_pairs=45 | score=76.8 | B3=NA
+context_timeline: []

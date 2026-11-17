@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000382
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: The use of public defenders should be mandatory
+description: 'Should the following proposition be accepted: "The use of public defenders
+  should be mandatory"? | issue_key=ODIN-IS-772A5E7E93 | source=IBM_ARGKP | evidence_pairs=142
+  | score=79.8 | B3=NA'
+context_timeline: []

@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000368
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Foster care brings more harm than good
+description: 'What position (favor / against / neutral) is taken toward: "Foster care
+  brings more harm than good"? | issue_key=ODIN-IS-0E1DF7BECE | source=IBM_ARGKP |
+  evidence_pairs=145 | score=78.4 | B3=NA'
+context_timeline: []

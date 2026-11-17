@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000931
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: National service should be re-introduced
+description: 'Should the following proposition be accepted: "National service should
+  be re-introduced"? | issue_key=ODIN-IS-118A5B369C | source=PERSPECTRUM | evidence_pairs=26
+  | score=75.2 | B3=NA'
+context_timeline: []

@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000431
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Junk food should be banned from public schools
+description: 'Should the following proposition be accepted: "Junk food should be banned
+  from public schools"? | issue_key=ODIN-IS-8E3E6ED47B | source=CREATEDEBATE | evidence_pairs=127
+  | score=75.8 | B3=NA'
+context_timeline: []

@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000194
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: We should subsidize vocational education
+description: 'Should the following proposition be accepted: "We should subsidize vocational
+  education"? | issue_key=ODIN-IS-8B28E30BEA | source=IBM_ARGKP | evidence_pairs=223
+  | score=78.4 | B3=NA'
+context_timeline: []

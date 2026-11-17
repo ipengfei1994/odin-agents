@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000666
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Do Standardized Tests Improve Education in America?
+description: Do Standardized Tests Improve Education in America? | issue_key=ODIN-IS-234208E918
+  | source=PROCON20 | evidence_pairs=82 | score=78.8 | B3=NA
+context_timeline: []

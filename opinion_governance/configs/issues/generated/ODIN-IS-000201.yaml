@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000201
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Sollen Unternehmen mit mehr als 250 Beschäftigten verpflichtet werden, behinderten
+  Personen Arbeitsplätze anzubieten?
+description: Sollen Unternehmen mit mehr als 250 Beschäftigten verpflichtet werden,
+  behinderten Personen Arbeitsplätze anzubieten? | issue_key=ODIN-IS-79205B2A23 |
+  source=XSTANCE | evidence_pairs=217 | score=80.6 | B3=NA
+context_timeline: []

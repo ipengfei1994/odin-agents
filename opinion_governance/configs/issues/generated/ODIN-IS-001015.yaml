@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-001015
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Should Baseball Players Who Have Used Banned Substances Be Voted into the Hall
+  of Fame?
+description: Should Baseball Players Who Have Used Banned Substances Be Voted into
+  the Hall of Fame? | issue_key=ODIN-IS-56DCAD7F78 | source=PROCON20 | evidence_pairs=20
+  | score=78.2 | B3=NA
+context_timeline: []

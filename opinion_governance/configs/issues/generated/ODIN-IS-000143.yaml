@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000143
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: We should subsidize space exploration
+description: 'Should the following proposition be accepted: "We should subsidize space
+  exploration"? | issue_key=ODIN-IS-CA40AF8FB1 | source=IBM_ARGKP | evidence_pairs=247
+  | score=82.4 | B3=NA'
+context_timeline: []

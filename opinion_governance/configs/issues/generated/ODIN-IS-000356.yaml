@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000356
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Soll die Möglichkeit der Pauschalbesteuerung von ausländischen Bürger/innen
+  in allen Kantonen abgeschafft werden?
+description: Soll die Möglichkeit der Pauschalbesteuerung von ausländischen Bürger/innen
+  in allen Kantonen abgeschafft werden? | issue_key=ODIN-IS-198AD2263D | source=XSTANCE
+  | evidence_pairs=147 | score=76.6 | B3=NA
+context_timeline: []

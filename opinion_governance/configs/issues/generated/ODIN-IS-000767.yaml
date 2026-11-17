@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000767
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Should the United States Maintain Its Embargo against Cuba?
+description: Should the United States Maintain Its Embargo against Cuba? | issue_key=ODIN-IS-34BC8AD6A2
+  | source=PROCON20 | evidence_pairs=50 | score=80.2 | B3=NA
+context_timeline: []

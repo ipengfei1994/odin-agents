@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000096
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Befürworten Sie eine weitere Verschärfung des Asylrechts?
+description: Befürworten Sie eine weitere Verschärfung des Asylrechts? | issue_key=ODIN-IS-14EDC939B0
+  | source=XSTANCE | evidence_pairs=302 | score=75.2 | B3=NA
+context_timeline: []

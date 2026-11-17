@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000068
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Sollen in der Schweiz vermehrt Spitäler geschlossen werden, um die Kosten im
+  Gesundheitsbereich zu senken?
+description: Sollen in der Schweiz vermehrt Spitäler geschlossen werden, um die Kosten
+  im Gesundheitsbereich zu senken? | issue_key=ODIN-IS-705F7BF99A | source=XSTANCE
+  | evidence_pairs=344 | score=80.6 | B3=NA
+context_timeline: []

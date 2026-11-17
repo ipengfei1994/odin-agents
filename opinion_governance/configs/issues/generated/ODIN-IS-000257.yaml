@@ -1,0 +1,15 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000257
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Eine Volksinitiative möchte die Benachteiligung von Ehepaaren im Vergleich
+  zu anderen Formen des Zusammenlebens bei Steuern und Renten (Heiratsstrafe) abschaffen.
+  Dabei sollen Ehepaare weiterhin als Wirtschaftsgemeinschaft betrachtet werden und
+  ihr Einkommen gemeinsam versteuern (bspw. nach dem "Splitting-Modell"). Unterstützen
+  Sie dies?
+description: Eine Volksinitiative möchte die Benachteiligung von Ehepaaren im Vergleich
+  zu anderen Formen des Zusammenlebens bei Steuern und Renten (Heiratsstrafe) abschaffen.
+  Dabei sollen Ehepaare weiterhin als Wirtschaftsgemeinschaft betrachtet werden und
+  ihr Einkommen gemeinsam versteuern (bspw. nach dem "Splitting-Modell"). Unterstützen
+  Sie dies? | issue_key=ODIN-IS-967E51D414 | source=XSTANCE | evidence_pairs=186 |
+  score=80.6 | B3=NA
+context_timeline: []

@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000887
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: build high rises for housing
+description: 'Should the following proposition be accepted: "build high rises for
+  housing"? | issue_key=ODIN-IS-5C66953434 | source=IBM_CLAIM_STANCE | evidence_pairs=30
+  | score=76.8 | B3=NA'
+context_timeline: []

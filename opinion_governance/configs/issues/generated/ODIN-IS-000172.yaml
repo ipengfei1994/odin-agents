@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000172
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Social media platforms should be regulated by the government
+description: 'Should the following proposition be accepted: "Social media platforms
+  should be regulated by the government"? | issue_key=ODIN-IS-D5996801AD | source=IBM_ARGKP
+  | evidence_pairs=233 | score=79.8 | B3=NA'
+context_timeline: []

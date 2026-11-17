@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000681
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: promote democratization
+description: 'Should the following proposition be accepted: "promote democratization"?
+  | issue_key=ODIN-IS-335A4C96C3 | source=IBM_CLAIM_STANCE | evidence_pairs=76 | score=76.8
+  | B3=NA'
+context_timeline: []

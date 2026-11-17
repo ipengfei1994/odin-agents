@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000927
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Is Drinking Milk Healthy for Humans?
+description: Is Drinking Milk Healthy for Humans? | issue_key=ODIN-IS-25A5E4BE45 |
+  source=PROCON20 | evidence_pairs=26 | score=76.8 | B3=NA
+context_timeline: []

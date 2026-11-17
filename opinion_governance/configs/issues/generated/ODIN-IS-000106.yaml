@@ -1,0 +1,11 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000106
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Eine Initiative fordert, dass die Haftungsregeln für Unternehmen mit Sitz in
+  der Schweiz in Bezug auf die Einhaltung von Menschenrechten und Umweltstandards
+  im Ausland verschärft werden. Befürworten Sie dies?
+description: Eine Initiative fordert, dass die Haftungsregeln für Unternehmen mit
+  Sitz in der Schweiz in Bezug auf die Einhaltung von Menschenrechten und Umweltstandards
+  im Ausland verschärft werden. Befürworten Sie dies? | issue_key=ODIN-IS-655A53C1DF
+  | source=XSTANCE | evidence_pairs=287 | score=80.6 | B3=NA
+context_timeline: []

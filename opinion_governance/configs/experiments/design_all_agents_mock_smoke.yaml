@@ -1,0 +1,31 @@
+schema_version: "1.0"
+design_id: "all_agents_mock_smoke"
+
+# 全员行动的离线回归：沿用 Sprint 6 的 20 个工程验收 Agent + mock 适配器，
+# 只验证「每轮全部 Agent 行动 → Feed/曝光 → 意见更新」链路，不产生研究结论。
+rounds: 4
+seeds: [7001]
+repeat_count: 1
+master_seed: 2026
+
+loop_config: "configs/governance/loop_config.yaml"
+runtime_config: "configs/agents/agent_runtime.mock.yaml"
+agent_act_mode: "all"
+primary_metric: "polarization_score.score"
+
+feedback_window_steps: 0
+reward_weights: null
+
+output_dir: "data/output/all_agents_mock_smoke"
+effective_offset: 1
+
+arms:
+  - arm_id: "control"
+    policy_id: "no_op"
+    role: "control"
+    description: "无治理对照，全员 mock 行动"
+  - arm_id: "feed_diversity"
+    policy_id: "exposure_diversification"
+    role: "treatment"
+    trigger_on: "always"
+    description: "只改变 feed.* 环境变量"

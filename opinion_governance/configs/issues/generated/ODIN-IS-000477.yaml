@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000477
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Do you think a fertilized egg is a person?
+description: Do you think a fertilized egg is a person? | issue_key=ODIN-IS-0E42F5150F
+  | source=CREATEDEBATE | evidence_pairs=117 | score=75.8 | B3=NA
+context_timeline: []

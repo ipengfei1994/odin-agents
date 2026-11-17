@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000075
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Sollen Online-Vermittlungsdienste (z.B. "Airbnb"-Unterkünfte, "Uber"-Taxidienste)
+  stärker reguliert werden?
+description: Sollen Online-Vermittlungsdienste (z.B. "Airbnb"-Unterkünfte, "Uber"-Taxidienste)
+  stärker reguliert werden? | issue_key=ODIN-IS-E57CE4083C | source=XSTANCE | evidence_pairs=330
+  | score=76.6 | B3=NA
+context_timeline: []

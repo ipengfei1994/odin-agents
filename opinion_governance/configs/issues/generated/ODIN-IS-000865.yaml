@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000865
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: We should make education compulsory to degree level
+description: 'Should the following proposition be accepted: "We should make education
+  compulsory to degree level"? | issue_key=ODIN-IS-AB2CA5165D | source=PERSPECTRUM
+  | evidence_pairs=33 | score=76.6 | B3=NA'
+context_timeline: []

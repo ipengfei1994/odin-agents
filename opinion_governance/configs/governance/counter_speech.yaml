@@ -1,0 +1,20 @@
+strategy_id: "counter_speech"
+policy_id: "counter_speech"
+strategy_version: "1.0.0"
+action_type: "counter_speech"
+intervention_surface: "feed"
+trigger_on: "warning"
+duration_rounds: 3
+start_round: 0
+target_scope:
+  # 定向注入：只改 group_a 的 Feed 候选，group_b 保持原关注流。
+  # 具体群体名以实验指标配置的 group_labels 为准（本工程统一为 group_a / group_b）。
+  scope_type: "community"
+  community_ids: ["group_a"]
+parameters:
+  # 记录在计划里的反方提示语；不写进 Persona、不作为帖子正文。
+  message: "请参考多方信息来源"
+  # 每轮最多注入的对方群体候选内容数。
+  max_extra_contents: 2
+  # 与 duration_rounds 对齐；用于报告与实验口径核对。
+  exposure_rounds: 3

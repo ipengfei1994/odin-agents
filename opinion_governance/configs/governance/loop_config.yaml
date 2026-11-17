@@ -1,0 +1,24 @@
+schema_version: "1.0"
+
+# 全局唯一生效轮次口径：第 t 轮决策，第 t+1 轮生效；不允许各策略各用一套口径。
+effective_from: "next_round"
+default_policy_id: "exposure_diversification"
+fallback_policy_id: "no_op"
+
+policies:
+  - policy_id: "no_op"
+    strategy_id: "none"
+    path: "configs/governance/control.yaml"
+    version: "1.0"
+  - policy_id: "exposure_diversification"
+    strategy_id: "exposure_diversification"
+    path: "configs/governance/exposure_diversification.yaml"
+    version: "1.0"
+  - policy_id: "bridge_contact"
+    strategy_id: "bridge_contact"
+    path: "configs/governance/bridge_contact.yaml"
+    version: "1.0"
+  - policy_id: "counter_speech"
+    strategy_id: "counter_speech"
+    path: "configs/governance/counter_speech.yaml"
+    version: "1.0"

@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000025
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Sollen sich die Versicherten stärker an den Gesundheitskosten beteiligen (z.B.
+  Erhöhung der Mindestfranchise)?
+description: Sollen sich die Versicherten stärker an den Gesundheitskosten beteiligen
+  (z.B. Erhöhung der Mindestfranchise)? | issue_key=ODIN-IS-A3A884E3A6 | source=XSTANCE
+  | evidence_pairs=499 | score=80.6 | B3=NA
+context_timeline: []

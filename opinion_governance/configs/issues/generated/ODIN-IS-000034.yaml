@@ -1,0 +1,11 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000034
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Würden Sie es befürworten, wenn für Ausländer/innen, die seit mindestens zehn
+  Jahren in der Schweiz leben, gesamtschweizerisch das Stimm- und Wahlrecht auf Gemeindeebene
+  eingeführt würde?
+description: Würden Sie es befürworten, wenn für Ausländer/innen, die seit mindestens
+  zehn Jahren in der Schweiz leben, gesamtschweizerisch das Stimm- und Wahlrecht auf
+  Gemeindeebene eingeführt würde? | issue_key=ODIN-IS-7BC64A45BD | source=XSTANCE
+  | evidence_pairs=448 | score=76.6 | B3=NA
+context_timeline: []

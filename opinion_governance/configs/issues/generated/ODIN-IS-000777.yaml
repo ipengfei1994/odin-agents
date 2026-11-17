@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000777
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Was Ronald Reagan a Good President?
+description: Was Ronald Reagan a Good President? | issue_key=ODIN-IS-FFD9F79F77 |
+  source=PROCON20 | evidence_pairs=48 | score=76.8 | B3=NA
+context_timeline: []

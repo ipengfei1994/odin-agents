@@ -1,0 +1,53 @@
+schema_version: "1.0"
+
+# 三维态度向量的指标组：离散程度、群体分离、网络分隔、分布形态并列输出。
+metrics:
+  - "dimension_variance"
+  - "opinion_std"
+  - "group_between_variance"
+  - "group_center_distance"
+  - "cross_group_edge_ratio"
+  - "edge_opinion_distance"
+  - "modularity"
+  - "distribution_shape"
+  - "polarization_score"
+
+missing_value_policy: "strict"
+
+parameters:
+  dimension_weights: [0.4, 0.3, 0.3]
+  histogram_bins: 8
+  group_label_source: "metric_abc3d_20.yaml: sprint6 agent suffix parity (pre-registered)"
+  # 群体标签来自实验设定（20 个合成 Agent 的固定奇偶分组），不是按当前意见事后划组。
+  group_labels:
+    sprint6_agent_00: "group_a"
+    sprint6_agent_01: "group_b"
+    sprint6_agent_02: "group_a"
+    sprint6_agent_03: "group_b"
+    sprint6_agent_04: "group_a"
+    sprint6_agent_05: "group_b"
+    sprint6_agent_06: "group_a"
+    sprint6_agent_07: "group_b"
+    sprint6_agent_08: "group_a"
+    sprint6_agent_09: "group_b"
+    sprint6_agent_10: "group_a"
+    sprint6_agent_11: "group_b"
+    sprint6_agent_12: "group_a"
+    sprint6_agent_13: "group_b"
+    sprint6_agent_14: "group_a"
+    sprint6_agent_15: "group_b"
+    sprint6_agent_16: "group_a"
+    sprint6_agent_17: "group_b"
+    sprint6_agent_18: "group_a"
+    sprint6_agent_19: "group_b"
+  composite:
+    weights:
+      variance_weighted: 0.5
+      between_weighted: 0.5
+    reference:
+      variance_weighted:
+        mean: 0.0
+        std: 1.0
+      between_weighted:
+        mean: 0.0
+        std: 1.0

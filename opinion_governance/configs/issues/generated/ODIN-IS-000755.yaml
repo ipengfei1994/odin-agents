@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000755
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Should the US have attacked Iraq?
+description: Should the US have attacked Iraq? | issue_key=ODIN-IS-EC64CA1EB4 | source=PROCON20
+  | evidence_pairs=53 | score=78.8 | B3=NA
+context_timeline: []

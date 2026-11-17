@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000760
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Should Churches (Including Mosques, Synagogues, etc.) Remain Tax-Exempt?
+description: Should Churches (Including Mosques, Synagogues, etc.) Remain Tax-Exempt?
+  | issue_key=ODIN-IS-47A4FC2A42 | source=PROCON20 | evidence_pairs=52 | score=80.2
+  | B3=NA
+context_timeline: []

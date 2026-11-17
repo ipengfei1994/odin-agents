@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000307
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Should creationism and intelligent design be taught alongside evolution?
+description: Should creationism and intelligent design be taught alongside evolution?
+  | issue_key=ODIN-IS-C3D2FB2CDA | source=CREATEDEBATE | evidence_pairs=164 | score=75.8
+  | B3=NA
+context_timeline: []

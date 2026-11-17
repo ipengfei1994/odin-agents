@@ -1,0 +1,3 @@
+schema_version: "1.0"
+max_actions_per_round: 2
+allowed_action_types: ["create_post", "reply", "repost", "like", "follow"]

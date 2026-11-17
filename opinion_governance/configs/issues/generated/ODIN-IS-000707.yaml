@@ -1,0 +1,11 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000707
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Würden Sie es befürworten, wenn der Kanton Zürich anerkannte Flüchtlinge direkt
+  aus Krisengebieten (sog. Kontingenzflüchtlinge des UN-Flüchtlingshilfswerks) aufnehmen
+  würde?
+description: Würden Sie es befürworten, wenn der Kanton Zürich anerkannte Flüchtlinge
+  direkt aus Krisengebieten (sog. Kontingenzflüchtlinge des UN-Flüchtlingshilfswerks)
+  aufnehmen würde? | issue_key=ODIN-IS-53D2257441 | source=XSTANCE | evidence_pairs=68
+  | score=78.6 | B3=NA
+context_timeline: []

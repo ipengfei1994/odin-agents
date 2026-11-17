@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000685
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Tablets should replace textbooks in K-12 schools
+description: 'Should the following proposition be accepted: "Tablets should replace
+  textbooks in K-12 schools"? | issue_key=ODIN-IS-2D6535F03F | source=PERSPECTRUM
+  | evidence_pairs=75 | score=77.2 | B3=NA'
+context_timeline: []

@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000145
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Assisted suicide should be a criminal offence
+description: 'Should the following proposition be accepted: "Assisted suicide should
+  be a criminal offence"? | issue_key=ODIN-IS-943AFB0571 | source=IBM_ARGKP | evidence_pairs=246
+  | score=82.4 | B3=NA'
+context_timeline: []

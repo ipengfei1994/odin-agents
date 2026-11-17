@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000408
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Die Schweiz hat eines der strengsten Gesetze betreffend Geschwindigkeitsübertretungen
+  im Strassenverkehr ("Raser"-Gesetzgebung). Sollte dieses gelockert werden?
+description: Die Schweiz hat eines der strengsten Gesetze betreffend Geschwindigkeitsübertretungen
+  im Strassenverkehr ("Raser"-Gesetzgebung). Sollte dieses gelockert werden? | issue_key=ODIN-IS-19FC5AFF22
+  | source=XSTANCE | evidence_pairs=134 | score=80.6 | B3=NA
+context_timeline: []

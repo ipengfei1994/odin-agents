@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000937
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Is Sexual Orientation Determined at Birth?
+description: Is Sexual Orientation Determined at Birth? | issue_key=ODIN-IS-39C0ABC8DE
+  | source=PROCON20 | evidence_pairs=25 | score=76.8 | B3=NA
+context_timeline: []

@@ -1,0 +1,18 @@
+# 方案 2：其他 OpenAI Chat Completions 兼容模型（凭证从环境变量读取）
+schema_version: "1.0"
+agent_adapter: "upstream"
+llm:
+  backend: "openai_compat"
+  model: "gpt-4o-mini"
+  base_url: "https://api.openai.com/v1"
+  api_key_env: "ODIN_LLM_API_KEY"
+  timeout: 120
+  options:
+    temperature: 0.7
+upstream_runtime_path: "../设计/agent_population"
+db_path: "data/intermediate/runtime_openai.db"
+action_space:
+  - "create_post"
+  - "reply"
+  - "like"
+  - "follow"

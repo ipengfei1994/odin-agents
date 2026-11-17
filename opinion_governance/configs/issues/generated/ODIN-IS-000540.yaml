@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000540
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Die Schweiz kennt relativ strenge Regelungen bei der Fortpflanzungsmedizin.
+  Sollten diese gelockert werden?
+description: Die Schweiz kennt relativ strenge Regelungen bei der Fortpflanzungsmedizin.
+  Sollten diese gelockert werden? | issue_key=ODIN-IS-8CA114D9A9 | source=XSTANCE
+  | evidence_pairs=104 | score=76.6 | B3=NA
+context_timeline: []

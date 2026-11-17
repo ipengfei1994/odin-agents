@@ -1,0 +1,6 @@
+strategy_id: "none"
+action_type: "no_op"
+target_scope:
+  scope_type: "all"
+parameters: {}
+start_round: 0

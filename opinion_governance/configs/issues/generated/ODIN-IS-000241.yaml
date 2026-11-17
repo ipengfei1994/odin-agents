@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000241
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Soll zusätzlich zur bestehenden Mutterschaftsversicherung ein 24-wöchiger Elternurlaub
+  ("Elternzeit") eingeführt werden?
+description: Soll zusätzlich zur bestehenden Mutterschaftsversicherung ein 24-wöchiger
+  Elternurlaub ("Elternzeit") eingeführt werden? | issue_key=ODIN-IS-4CB1C3235C |
+  source=XSTANCE | evidence_pairs=194 | score=80.6 | B3=NA
+context_timeline: []

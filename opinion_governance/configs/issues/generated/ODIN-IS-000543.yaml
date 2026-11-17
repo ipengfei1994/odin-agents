@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000543
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Is there an appropriate age to stop breast feeding?
+description: Is there an appropriate age to stop breast feeding? | issue_key=ODIN-IS-62BA1C9E3F
+  | source=CREATEDEBATE | evidence_pairs=104 | score=75.8 | B3=NA
+context_timeline: []

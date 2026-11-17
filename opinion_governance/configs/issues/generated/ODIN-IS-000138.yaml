@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000138
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Sollen Ehepaare getrennt als Einzelpersonen besteuert werden (Individualbesteuerung)?
+description: Sollen Ehepaare getrennt als Einzelpersonen besteuert werden (Individualbesteuerung)?
+  | issue_key=ODIN-IS-C0BD92BF73 | source=XSTANCE | evidence_pairs=248 | score=76.6
+  | B3=NA
+context_timeline: []

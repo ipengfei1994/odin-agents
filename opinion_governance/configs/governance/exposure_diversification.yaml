@@ -1,0 +1,15 @@
+strategy_id: "exposure_diversification"
+policy_id: "exposure_diversification"
+strategy_version: "1.0.0"
+action_type: "exposure_adjustment"
+intervention_surface: "feed"
+trigger_on: "warning"
+duration_rounds: 4
+start_round: 0
+target_scope:
+  scope_type: "all"
+parameters:
+  # rho：跨群体曝光混合强度，只改变 Feed 候选集 / 曝光，不直接改意见值或网络边。
+  exposure_mix: 0.3
+  max_extra_contents: 2
+  top_k: 10

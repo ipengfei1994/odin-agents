@@ -1,0 +1,47 @@
+schema_version: "1.0"
+design_id: "exp_200_llm_all_agents_design"
+
+# 200 Agent / 全员 LLM 行动：每组每轮 200 次真实模型调用（只开放 create_post）。
+# 本文件登记全部治理策略（feed / network / 定向 feed 三个作用点），但**单次实验只执行一种**：
+# 运行时必须用 --policy-id 指定，control 与选中的 treatment 从同一 S0 复制、共享种子（CRN）。
+rounds: 10
+seeds: [9001]
+repeat_count: 1
+master_seed: 3026
+
+loop_config: "configs/governance/loop_config.yaml"
+runtime_config: "configs/agents/agent_runtime.ollama_all.yaml"
+agent_act_mode: "all"
+primary_metric: "polarization_score.score"
+
+feedback_window_steps: 0
+reward_weights: null
+
+output_dir: "data/output/exp_200_llm"
+effective_offset: 1
+
+arms:
+  - arm_id: "control"
+    policy_id: "no_op"
+    role: "control"
+    description: "无治理对照；每轮仍生成 NO_OP 决策与转移记录，200 个 Agent 全部 LLM 行动"
+  - arm_id: "feed_diversity"
+    policy_id: "exposure_diversification"
+    role: "treatment"
+    trigger_on: "always"
+    description: "只改变 feed.* 环境变量（跨群曝光），验证 200 人规模下的曝光作用点"
+  - arm_id: "bridge_contact"
+    policy_id: "bridge_contact"
+    role: "treatment"
+    trigger_on: "warning"
+    # 默认 1 条桥接边在 200 人网络里剂量过小，这里提高到每对群体 4 条（写入 manifest）。
+    parameters:
+      bridges_per_group_pair: 4
+      edge_weight: 1.0
+    description: "只增加跨群 follow 边（网络作用点），不改 Feed 参数"
+  - arm_id: "counter_speech"
+    policy_id: "counter_speech"
+    role: "treatment"
+    trigger_on: "warning"
+    description: "只向目标群体 Agent 的 Feed 定向注入对方群体内容，不改全体曝光分布"
+

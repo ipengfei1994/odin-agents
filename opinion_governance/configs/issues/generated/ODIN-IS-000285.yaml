@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000285
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Würden Sie die Einführung des automatischen Austausches von Bankkundendaten
+  zwischen der Schweiz und ausländischen Steuerbehörden befürworten?
+description: Würden Sie die Einführung des automatischen Austausches von Bankkundendaten
+  zwischen der Schweiz und ausländischen Steuerbehörden befürworten? | issue_key=ODIN-IS-BB0793683A
+  | source=XSTANCE | evidence_pairs=171 | score=76.6 | B3=NA
+context_timeline: []

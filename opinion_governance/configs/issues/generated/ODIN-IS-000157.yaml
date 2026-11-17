@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000157
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: We should adopt libertarianism
+description: 'Should the following proposition be accepted: "We should adopt libertarianism"?
+  | issue_key=ODIN-IS-766387A1DC | source=IBM_ARGKP | evidence_pairs=237 | score=82.4
+  | B3=NA'
+context_timeline: []

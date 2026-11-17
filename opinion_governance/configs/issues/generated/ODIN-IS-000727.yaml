@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000727
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Should Marijuana Be a Medical Option?
+description: Should Marijuana Be a Medical Option? | issue_key=ODIN-IS-410635CD7D
+  | source=PROCON20 | evidence_pairs=60 | score=78.8 | B3=NA
+context_timeline: []

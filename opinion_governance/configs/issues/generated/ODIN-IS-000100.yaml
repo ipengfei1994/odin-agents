@@ -1,0 +1,11 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000100
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Eine Volksinitiative will festlegen, dass innerhalb eines Unternehmens der
+  höchste Lohn maximal dem Zwölffachen des kleinsten Lohnes entsprechen darf (1:12-Initiative).
+  Unterstützen Sie dieses Anliegen?
+description: Eine Volksinitiative will festlegen, dass innerhalb eines Unternehmens
+  der höchste Lohn maximal dem Zwölffachen des kleinsten Lohnes entsprechen darf (1:12-Initiative).
+  Unterstützen Sie dieses Anliegen? | issue_key=ODIN-IS-301D30B4B3 | source=XSTANCE
+  | evidence_pairs=297 | score=76.6 | B3=NA
+context_timeline: []

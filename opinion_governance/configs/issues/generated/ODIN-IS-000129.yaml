@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000129
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Sollen die Regeln der Fortpflanzungsmedizin weiter gelockert werden?
+description: Sollen die Regeln der Fortpflanzungsmedizin weiter gelockert werden?
+  | issue_key=ODIN-IS-6664C311D0 | source=XSTANCE | evidence_pairs=251 | score=80.6
+  | B3=NA
+context_timeline: []

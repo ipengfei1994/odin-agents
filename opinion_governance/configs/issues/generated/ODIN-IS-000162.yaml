@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000162
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Soll die Post verpflichtet werden, ein flächendeckendes Poststellennetz aufrechtzuerhalten?
+description: Soll die Post verpflichtet werden, ein flächendeckendes Poststellennetz
+  aufrechtzuerhalten? | issue_key=ODIN-IS-4DA7AEFA3C | source=XSTANCE | evidence_pairs=234
+  | score=76.6 | B3=NA
+context_timeline: []

@@ -1,0 +1,57 @@
+schema_version: "1.0"
+experiment_id: "issue04_multimodal"
+simulation_mode: "math"
+rounds: 30
+repeat_count: 2
+persona_library_ref: "persona_manifest_sprint6_v1"
+description: >-
+  议题实验 04：四峰初始分布（四个不同态度簇，权重 0.3/0.3/0.2/0.2）。
+  与实验 01/02/03/05/06 共享 Persona、网络与随机种子，只改变初始分布。
+seed_bundle:
+  network: 101
+  opinion_init: 202
+  feed_sampling: 303
+  governance: 404
+  extra:
+    opinion_update: 505
+persona_library:
+  path: "data/raw/persona_manifest_sprint6.json"
+  version: "1.0"
+  source: "local_file"
+issue_spec:
+  path: "configs/issues/issue_odin_is_000156.yaml"
+  version: "1.0"
+dimension_schema:
+  path: "configs/issues/dimension_schema_abc_3d.yaml"
+  version: "1.0"
+initial_opinion:
+  path: "configs/opinions/presets/04_multimodal.yaml"
+  version: "1.0"
+network:
+  path: "configs/networks/network_config.yaml"
+  version: "1.0"
+platform:
+  path: "configs/platforms/platform_config.yaml"
+  version: "1.0"
+feed:
+  path: "configs/feeds/feed_sprint6.yaml"
+  version: "1.0"
+opinion:
+  path: "configs/opinions/opinion_update_abc3d.yaml"
+  version: "1.0"
+metrics:
+  path: "configs/metrics/metric_abc3d_20.yaml"
+  version: "1.0"
+warning:
+  path: "configs/warnings/warning_config.yaml"
+  version: "1.0"
+governance:
+  arms:
+    - arm_id: "control"
+      strategy_id: "none"
+      path: "configs/governance/control.yaml"
+      version: "1.0"
+    - arm_id: "treat_counterspeech"
+      strategy_id: "counter_speech"
+      path: "configs/governance/counter_speech.yaml"
+      version: "1.0"

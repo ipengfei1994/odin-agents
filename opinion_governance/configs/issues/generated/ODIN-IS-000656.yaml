@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000656
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: embrace multiculturalism
+description: 'Should the following proposition be accepted: "embrace multiculturalism"?
+  | issue_key=ODIN-IS-DFA0A9462A | source=IBM_CLAIM_STANCE | evidence_pairs=84 | score=76.8
+  | B3=NA'
+context_timeline: []

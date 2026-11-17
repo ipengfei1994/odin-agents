@@ -1,0 +1,10 @@
+schema_version: "1.0"
+dimension_schema_ref: "dim_econ_env_v1"
+distribution: "gaussian_mixture"
+parameters:
+  dimensions: ["economy", "environment"]
+  components: 2
+  weights: [0.5, 0.5]
+  means: [[-0.5, -0.4], [0.5, 0.4]]
+  stds: [[0.2, 0.2], [0.2, 0.2]]
+  clip_to_schema_range: true

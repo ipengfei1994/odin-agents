@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000826
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: All countries should have the right to pursue a nuclear defence
+description: 'Should the following proposition be accepted: "All countries should
+  have the right to pursue a nuclear defence"? | issue_key=ODIN-IS-5799E66900 | source=PERSPECTRUM
+  | evidence_pairs=38 | score=76.6 | B3=NA'
+context_timeline: []

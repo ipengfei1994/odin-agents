@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000150
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Homeschooling should be banned
+description: 'What position (favor / against / neutral) is taken toward: "Homeschooling
+  should be banned"? | issue_key=ODIN-IS-B07B6619B7 | source=IBM_ARGKP | evidence_pairs=244
+  | score=76.4 | B3=NA'
+context_timeline: []

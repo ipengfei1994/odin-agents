@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000789
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Should the Death Penalty Be Allowed?
+description: Should the Death Penalty Be Allowed? | issue_key=ODIN-IS-7C4397FB3A |
+  source=PROCON20 | evidence_pairs=45 | score=76.8 | B3=NA
+context_timeline: []

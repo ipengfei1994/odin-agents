@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000206
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Soll die Schweiz ein Agrarfreihandelsabkommen mit der EU abschliessen?
+description: Soll die Schweiz ein Agrarfreihandelsabkommen mit der EU abschliessen?
+  | issue_key=ODIN-IS-51E5AC9045 | source=XSTANCE | evidence_pairs=215 | score=76.6
+  | B3=NA
+context_timeline: []

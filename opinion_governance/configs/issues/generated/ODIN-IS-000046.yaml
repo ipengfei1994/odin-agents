@@ -1,0 +1,11 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000046
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Eine Initiative fordert, dass die Prämienverbilligung so ausgestaltet wird,
+  dass niemand mehr als zehn Prozent des verfügbaren Einkommens für die Krankenkassenprämien
+  aufwenden muss. Befürworten Sie dies?
+description: Eine Initiative fordert, dass die Prämienverbilligung so ausgestaltet
+  wird, dass niemand mehr als zehn Prozent des verfügbaren Einkommens für die Krankenkassenprämien
+  aufwenden muss. Befürworten Sie dies? | issue_key=ODIN-IS-5A43089610 | source=XSTANCE
+  | evidence_pairs=404 | score=76.6 | B3=NA
+context_timeline: []

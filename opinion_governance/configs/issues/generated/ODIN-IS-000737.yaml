@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000737
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Should Animals Be Used for Scientific or Commercial Testing?
+description: Should Animals Be Used for Scientific or Commercial Testing? | issue_key=ODIN-IS-A2A234A685
+  | source=PROCON20 | evidence_pairs=58 | score=80.2 | B3=NA
+context_timeline: []

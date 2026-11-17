@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000032
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Haben für Sie Steuersenkungen auf Bundesebene in den nächsten vier Jahren Priorität?
+description: Haben für Sie Steuersenkungen auf Bundesebene in den nächsten vier Jahren
+  Priorität? | issue_key=ODIN-IS-6C2F401FF4 | source=XSTANCE | evidence_pairs=457
+  | score=76.6 | B3=NA
+context_timeline: []

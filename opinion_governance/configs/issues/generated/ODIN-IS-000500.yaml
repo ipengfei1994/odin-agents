@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000500
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Soll der Zugang zur erleichterten Einbürgerung durch den Bund erschwert werden?
+description: Soll der Zugang zur erleichterten Einbürgerung durch den Bund erschwert
+  werden? | issue_key=ODIN-IS-34BFF78BE1 | source=XSTANCE | evidence_pairs=112 | score=76.6
+  | B3=NA
+context_timeline: []

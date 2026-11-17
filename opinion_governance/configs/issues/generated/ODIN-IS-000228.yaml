@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000228
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Sollen Behandlungen mit Methoden der komplementären (alternativen) Medizin
+  nach 2017 weiterhin durch die Grundversicherung (KVG) bezahlt werden?
+description: Sollen Behandlungen mit Methoden der komplementären (alternativen) Medizin
+  nach 2017 weiterhin durch die Grundversicherung (KVG) bezahlt werden? | issue_key=ODIN-IS-8010B594EE
+  | source=XSTANCE | evidence_pairs=199 | score=76.2 | B3=NA
+context_timeline: []

@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000345
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Würden Sie es begrüssen, wenn der Steuerwettbewerb zwischen den Kantonen grundsätzlich
+  stärker beschränkt würde?
+description: Würden Sie es begrüssen, wenn der Steuerwettbewerb zwischen den Kantonen
+  grundsätzlich stärker beschränkt würde? | issue_key=ODIN-IS-AFA0A27B14 | source=XSTANCE
+  | evidence_pairs=150 | score=76.6 | B3=NA
+context_timeline: []

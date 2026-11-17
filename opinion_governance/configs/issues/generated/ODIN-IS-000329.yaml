@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000329
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Befürworten Sie eine deutliche Reduktion des aktuellen Armeebestands auf höchstens
+  100'000 Soldaten?
+description: Befürworten Sie eine deutliche Reduktion des aktuellen Armeebestands
+  auf höchstens 100'000 Soldaten? | issue_key=ODIN-IS-6651B6B0F8 | source=XSTANCE
+  | evidence_pairs=156 | score=80.6 | B3=NA
+context_timeline: []

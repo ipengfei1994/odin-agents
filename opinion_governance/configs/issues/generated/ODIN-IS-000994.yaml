@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000994
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Does Illegal Immigration Relate to Higher Crime Incidence?
+description: Does Illegal Immigration Relate to Higher Crime Incidence? | issue_key=ODIN-IS-03F7FCBEDB
+  | source=PROCON20 | evidence_pairs=21 | score=78.2 | B3=NA
+context_timeline: []

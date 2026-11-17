@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000205
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: We should prohibit flag burning
+description: 'Should the following proposition be accepted: "We should prohibit flag
+  burning"? | issue_key=ODIN-IS-BD07775EBF | source=IBM_ARGKP | evidence_pairs=217
+  | score=80.8 | B3=NA'
+context_timeline: []

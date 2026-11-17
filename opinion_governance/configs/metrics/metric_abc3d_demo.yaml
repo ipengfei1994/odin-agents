@@ -1,0 +1,35 @@
+schema_version: "1.0"
+
+# 3 个演示 Agent 的三维指标配置：用于 Ollama 冒烟运行。
+metrics:
+  - "dimension_variance"
+  - "opinion_std"
+  - "group_between_variance"
+  - "group_center_distance"
+  - "cross_group_edge_ratio"
+  - "edge_opinion_distance"
+  - "modularity"
+  - "distribution_shape"
+  - "polarization_score"
+
+missing_value_policy: "strict"
+
+parameters:
+  dimension_weights: [0.4, 0.3, 0.3]
+  histogram_bins: 6
+  group_label_source: "metric_abc3d_demo.yaml: demo agent fixed groups"
+  group_labels:
+    odin-0302f284dff81a5e: "group_a"
+    odin-3b1017463f12649b: "group_a"
+    odin-88b26995171feb49: "group_b"
+  composite:
+    weights:
+      variance_weighted: 0.5
+      between_weighted: 0.5
+    reference:
+      variance_weighted:
+        mean: 0.0
+        std: 1.0
+      between_weighted:
+        mean: 0.0
+        std: 1.0

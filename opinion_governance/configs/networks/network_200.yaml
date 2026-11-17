@@ -1,0 +1,8 @@
+schema_version: "1.0"
+
+# 200 人实验网络：BA 无标度 + 2 个社群，保证跨群桥接边只由治理动作产生。
+graph_type: "barabasi_albert"
+parameters:
+  m: 3
+  directed: true
+  community_count: 2

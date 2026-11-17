@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000916
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Should the United States Authorize the Keystone XL Pipeline to Import Tar Sand
+  Oil from Canada?
+description: Should the United States Authorize the Keystone XL Pipeline to Import
+  Tar Sand Oil from Canada? | issue_key=ODIN-IS-338C79CF8F | source=PROCON20 | evidence_pairs=27
+  | score=78.2 | B3=NA
+context_timeline: []

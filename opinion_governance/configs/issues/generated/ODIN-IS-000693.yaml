@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000693
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: wind power should be a primary focus of future energy supply
+description: 'Should the following proposition be accepted: "wind power should be
+  a primary focus of future energy supply"? | issue_key=ODIN-IS-B8B5D37B1D | source=IBM_CLAIM_STANCE
+  | evidence_pairs=72 | score=76.2 | B3=NA'
+context_timeline: []

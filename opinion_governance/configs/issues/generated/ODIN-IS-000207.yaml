@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000207
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: We should abolish intellectual property rights
+description: 'Should the following proposition be accepted: "We should abolish intellectual
+  property rights"? | issue_key=ODIN-IS-CE7078187E | source=IBM_ARGKP | evidence_pairs=214
+  | score=78.4 | B3=NA'
+context_timeline: []

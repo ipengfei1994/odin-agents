@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000754
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Performing tests on animals must be banned
+description: 'Should the following proposition be accepted: "Performing tests on animals
+  must be banned"? | issue_key=ODIN-IS-115FECAE4D | source=PERSPECTRUM | evidence_pairs=54
+  | score=77.2 | B3=NA'
+context_timeline: []

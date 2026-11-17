@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000278
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Würden Sie eine Erhöhung der Mindestfranchise bei der obligatorischen Krankenversicherung
+  (KVG) von 300 auf 500 CHF befürworten?
+description: Würden Sie eine Erhöhung der Mindestfranchise bei der obligatorischen
+  Krankenversicherung (KVG) von 300 auf 500 CHF befürworten? | issue_key=ODIN-IS-D5F7230899
+  | source=XSTANCE | evidence_pairs=177 | score=78.6 | B3=NA
+context_timeline: []

@@ -1,0 +1,9 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000232
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Befürworten Sie einen Ausbau des Landschaftsschutzes (z.B. strengere Regeln
+  zum Bauen ausserhalb bestehender Bauzonen)?
+description: Befürworten Sie einen Ausbau des Landschaftsschutzes (z.B. strengere
+  Regeln zum Bauen ausserhalb bestehender Bauzonen)? | issue_key=ODIN-IS-7414422E8C
+  | source=XSTANCE | evidence_pairs=198 | score=80.6 | B3=NA
+context_timeline: []

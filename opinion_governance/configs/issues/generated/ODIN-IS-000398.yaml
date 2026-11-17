@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000398
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Is it better to have a lousy father or to be fatherless?
+description: Is it better to have a lousy father or to be fatherless? | issue_key=ODIN-IS-3050DE00A4
+  | source=CREATEDEBATE | evidence_pairs=137 | score=75.8 | B3=NA
+context_timeline: []

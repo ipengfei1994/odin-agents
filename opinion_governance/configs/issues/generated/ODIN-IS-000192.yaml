@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000192
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Soll der Bundesrat ein Freihandelsabkommen mit den USA anstreben?
+description: Soll der Bundesrat ein Freihandelsabkommen mit den USA anstreben? | issue_key=ODIN-IS-77B0388E68
+  | source=XSTANCE | evidence_pairs=223 | score=76.6 | B3=NA
+context_timeline: []

@@ -1,0 +1,48 @@
+schema_version: "1.0"
+design_id: "sprint6_min_e2e"
+
+# 小型端到端验收（Sprint 6 专文 §13）：20 Agent / 2 维 / 30 轮 / 5 seeds。
+# 正式研究结论需要更多重复与功效/精度评估，这里只验证数据链路。
+rounds: 30
+seeds: [7001, 7002, 7003, 7004, 7005]
+repeat_count: 5
+master_seed: 2026
+
+loop_config: "configs/governance/loop_config.yaml"
+runtime_config: "configs/agents/agent_runtime.mock.yaml"
+primary_metric: "polarization_score.score"
+
+# 反馈窗口默认覆盖动作持续期；权重为空表示只导出分项，不合成唯一奖励。
+feedback_window_steps: 0
+reward_weights: null
+
+# Sprint 6 链路验收设计：一次同跑两种治理策略只为覆盖 M10 的 feed / network
+# 两个作用点，不用于策略效果归因。正式治理实验（design_200_llm.yaml）默认
+# 单次只执行一种策略，必须用 --policy-id 指定。
+allow_multi_treatment: true
+
+output_dir: "data/output/sprint6"
+effective_offset: 1
+
+arms:
+  - arm_id: "control"
+    policy_id: "no_op"
+    role: "control"
+    description: "无治理对照；每轮仍生成 NO_OP 决策与转移记录"
+  - arm_id: "feed_diversity"
+    policy_id: "exposure_diversification"
+    role: "treatment"
+    # 演示用强制触发，保证流水线数据集中包含真实生效的治理动作；
+    # 正式实验应改回 warning 触发并用基线分布校准阈值。
+    trigger_on: "always"
+    description: "只改变 feed.* 环境变量，验证跨群体曝光作用点"
+  - arm_id: "bridge"
+    policy_id: "bridge_contact"
+    role: "treatment"
+    trigger_on: "always"
+    # Sprint 5 默认只加 1 条桥接边，在演示网络里可能与已有 follow 边重合。
+    # 实验设计层提高剂量，保证至少新增若干条真实可接触边（数值写入 manifest）。
+    parameters:
+      bridges_per_group_pair: 6
+      edge_weight: 1.0
+    description: "只改变 network.bridge_edges，验证网络作用点"

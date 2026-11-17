@@ -1,0 +1,11 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000215
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Die finanzstarken Kantone möchten ihre Beitragszahlungen an die finanzschwachen
+  Kantone im Rahmen des Finanzausgleichs (NFA) deutlich reduzieren. Unterstützen Sie
+  dieses Anliegen?
+description: Die finanzstarken Kantone möchten ihre Beitragszahlungen an die finanzschwachen
+  Kantone im Rahmen des Finanzausgleichs (NFA) deutlich reduzieren. Unterstützen Sie
+  dieses Anliegen? | issue_key=ODIN-IS-3B869E8852 | source=XSTANCE | evidence_pairs=208
+  | score=76.6 | B3=NA
+context_timeline: []

@@ -1,0 +1,6 @@
+schema_version: "1.0"
+graph_type: "barabasi_albert"
+parameters:
+  m: 2
+  directed: true
+  community_count: 2

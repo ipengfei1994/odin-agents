@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000746
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: it is sometimes right for the government to restrict freedom of speech
+description: 'Should the following proposition be accepted: "it is sometimes right
+  for the government to restrict freedom of speech"? | issue_key=ODIN-IS-B9952E2495
+  | source=IBM_CLAIM_STANCE | evidence_pairs=55 | score=76.2 | B3=NA'
+context_timeline: []

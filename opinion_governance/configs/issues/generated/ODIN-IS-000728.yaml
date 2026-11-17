@@ -1,0 +1,7 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000728
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: Do Violent Video Games Contribute to Youth Violence?
+description: Do Violent Video Games Contribute to Youth Violence? | issue_key=ODIN-IS-24B00821EF
+  | source=PROCON20 | evidence_pairs=60 | score=80.2 | B3=NA
+context_timeline: []

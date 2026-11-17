@@ -1,0 +1,8 @@
+schema_version: '1.0'
+issue_id: ODIN-IS-000413
+dimension_schema_ref: ODIN-DS-ABC-3D
+title: We should subsidize student loans
+description: 'Should the following proposition be accepted: "We should subsidize student
+  loans"? | issue_key=ODIN-IS-412FD24A28 | source=IBM_ARGKP | evidence_pairs=133 |
+  score=78.4 | B3=NA'
+context_timeline: []
